@@ -1,0 +1,27 @@
+{
+ "numero": 17,
+ "titolo": "La crociera di Geremia",
+ "data": "2026-11-29",
+ "saga": {"titolo": "La crociera di Geremia", "parte": 2, "di": 5},
+ "tipo_aggancio": "urlo",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "L'aria di mare si PAGA?! Allora non respiro!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Sulla nave c'è il cartello: aria di mare, si paga a respiro!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Trattengo il fiato fino al ritorno! Ce la faccio!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ti ho inventato il barattolo d'aria! L'ho riempito qui al bar!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Ma sa di cipolla fritta! E di calzini!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Eh, l'ho riempito vicino alla cucina. Aria di casa!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te, l'aria der bar mio la pagheresti? Sì o no, scrivilo!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il barattolo d'aria del bar: respiri gratis... ma sa di cipolla fritta 🫙🧅\n\nAL BANCONE DI BRONCO 🍸 Ep. 17 · La crociera di Geremia (parte 2 di 5)\nIeri la valigia è volata via col biglietto. Oggi a bordo si paga anche l'aria di mare, e Bartolomeo ha portato la sua da casa.\n\nE tu, l'aria del bar di Bronco la pagheresti? Sì o no, scrivilo qui 👇\n\nSegui @marconicreation: la parte 3 esce domani alle 13 🚢\n\n☕ Ultimi giorni per averla a Natale: la tazza di Geremia, 19,90 € con spedizione gratis, ordina entro il 6/12 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #cartonianimati #crociera #animazione #risate #comicità #marconicreation"
+}
