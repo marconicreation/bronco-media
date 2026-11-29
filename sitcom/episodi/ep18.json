@@ -1,0 +1,27 @@
+{
+ "numero": 18,
+ "titolo": "La crociera di Geremia",
+ "data": "2026-11-30",
+ "saga": {"titolo": "La crociera di Geremia", "parte": 3, "di": 5},
+ "tipo_aggancio": "assurdo",
+ "aggancio": {
+  "img": "pose/bartolomeo_invenzione.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il piatto bucato: al buffet a peso paghi zero!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Sulla nave c'è il buffet... ma si paga a peso. Piatto per piatto!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "A PESO?! A fine mese?! Allora mangio solo il prezzemolo!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ti ho inventato il piatto bucato! La bilancia segna sempre zero!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Zero?! Riempimelo fino al soffitto! Lasagne, arrosto, tutto!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Ehm... è caduto tutto dal buco, sulla bilancia. Paghi tutto e il piatto è vuoto!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Te ar buffet a peso che ce mettevi ner piatto? Scrivilo qua sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il piatto bucato: al buffet a peso paghi zero... ma resti a digiuno 🍽️🕳️\n\n🎲 GIOCO DELLA SETTIMANA: Bartolomeo cerca il nome per la sua prossima invenzione, una macchina che incarta i regali da sola. Scrivetelo nei commenti: il più divertente entra nella puntata di giovedì!\n\nAL BANCONE DI BRONCO 🍸 Ep. 18 · La crociera di Geremia (parte 3 di 5)\nIeri l'aria di mare sapeva di cipolla fritta. Oggi a bordo c'è il buffet a peso, e Bartolomeo ha un piatto speciale.\n\nE tu, al buffet a peso, cosa ti metteresti nel piatto? Scrivilo qui 👇\n\nSegui @marconicreation: la parte 4 esce domani alle 13 🚢\n\n☕ Ultimi giorni per averla a Natale: la tazza di Bartolomeo, 19,90 € con spedizione gratis, ordina entro il 6/12 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #cartonianimati #buffet #crociera #animazione #risate #marconicreation"
+}
