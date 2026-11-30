@@ -1,0 +1,28 @@
+{
+ "numero": 19,
+ "titolo": "🎄 -24 a Natale · La crociera di Geremia",
+ "data": "2026-12-01",
+ "saga": {"titolo": "La crociera di Geremia", "parte": 4, "di": 5},
+ "avvento": 1,
+ "tipo_aggancio": "bronco",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Geremia scende a nuoto pe' nun pagà lo sbarco!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Siamo arrivati! Ma per scendere dalla nave si paga lo sbarco. Pure il gradino!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Pagare per SCENDERE?! Io mi butto in acqua e vado a nuoto!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ecco il salvagente a lamentele: più brontoli, più si gonfia!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Allora sono inaffondabile! Le bollette, le tasse, il caffè caro...", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Si è gonfiato così tanto che ti ha riportato sulla nave. E risalire costa doppio!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te, de che te lamenteresti pe' gonfià er salvagente? Dimmelo nei commenti!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 1 del calendario dell'Avvento di Bronco: -24 a Natale!\nGeremia scende a nuoto pur di non pagare lo sbarco 🏊‍♂️🛟\n\nAL BANCONE DI BRONCO 🍸 Ep. 19 · La crociera di Geremia (parte 4 di 5)\nIeri il piatto bucato l'ha lasciato a digiuno. Oggi si scende dalla nave, ma lo sbarco si paga: Bartolomeo inventa il salvagente a lamentele.\n\nE tu, di cosa ti lamenteresti per gonfiare il salvagente? Scrivilo qui 👇\n\nAnche tu hai un amico che si lamenta di tutto come Geremia? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 2 con il finale della crociera 🚢\n\n☕ Regala la tazza di Geremia: 19,90 € con spedizione gratis, ordina entro il 6/12 per averla a Natale 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #natale #crociera #animazione #risate #marconicreation"
+}
