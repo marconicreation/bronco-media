@@ -24,6 +24,10 @@ un solo link diretto e un'azione sola (per esempio "premi il pulsante verde").
 Preferisci sempre strade che Claude gestisce da solo, con Robi che dice solo sì o no.
 
 ## 4. Fumetti e scritte dei personaggi
-Il font dei fumetti e delle scritte dei personaggi è Pricedown (quello di GTA),
-in tutti i video e le immagini: testo bianco con contorno nero spesso, mai
-liscio. File del font: `/mnt/project-files/fonts/Pricedown_Bl.otf`.
+Dal 1/12/2026 (scelta di Robi) il font dei fumetti, dei sottotitoli e delle
+scritte dei personaggi è Luckiest Guy (gratuito, licenza Apache 2.0), in tutti
+i video e le immagini: testo bianco con contorno nero spesso, mai liscio
+(parola gialla a tempo nei sottotitoli stile TikTok). File del font:
+`fonts/LuckiestGuy-Regular.ttf` nel repo (copia in
+`/mnt/project-files/fonts/LuckiestGuy-Regular.ttf`). Pricedown non si usa più,
+resta solo come riserva negli script. Le tazze già in vendita restano com'erano.

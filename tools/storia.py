@@ -4,11 +4,11 @@
 Due modi:
   python3 tools/storia.py card SFONDO.jpg OUT.jpg "TITOLO" "riga 1" "riga 2" ...
       Immagine: sfondo a tutto schermo (ritagliato 9:16), titolo grande in
-      Pricedown bianco con contorno nero spesso, righe sotto, firma in basso.
+      Luckiest Guy bianco con contorno nero spesso, righe sotto, firma in basso.
   python3 tools/storia.py clip PUNTATA.mp4 OUT.mp4 "TITOLO" ["riga"]
       Video: i primi 55 secondi della puntata con il titolo in alto.
 
-Scritte SEMPRE Pricedown col contorno nero (regola di Robi, CLAUDE.md).
+Scritte SEMPRE Luckiest Guy col contorno nero (regola di Robi 1/12, CLAUDE.md).
 Le scritte stanno nella fascia sicura (niente nei 250 px in alto e in basso,
 dove Instagram mette nome e barra delle risposte).
 """
@@ -16,7 +16,7 @@ import os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H = 1080, 1920
-FONT = "/mnt/project-files/fonts/Pricedown_Bl.otf"
+FONT = os.path.join(os.path.dirname(__file__), "..", "fonts", "LuckiestGuy-Regular.ttf")
 RISERVA = os.path.join(os.path.dirname(__file__), "..", "Bangers-Regular.ttf")
 FIRMA = "AL BANCONE DI BRONCO  ·  @marconicreation"
 

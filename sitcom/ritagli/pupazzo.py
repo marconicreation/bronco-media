@@ -13,7 +13,7 @@ from PIL import ImageFont, Image, ImageDraw, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import ritagli as R          # sfondo del bar di carta, fumetto Pricedown, ombre
+import ritagli as R          # sfondo del bar di carta, fumetto Luckiest Guy, ombre
 
 S, W, H, FPS, IMG_Y = R.S, R.W, R.H, R.FPS, R.IMG_Y
 POSE_FPS = 12
@@ -260,7 +260,7 @@ def scena_trio(dur, tmp, k0, testata, cache):
     return n
 
 def scena_cartello(dur, tmp, k0, righe, sotto, cache):
-    """Cartello finale: scritta grande Pricedown che cade dall'alto sul bar di plastilina sfocato."""
+    """Cartello finale: scritta grande Luckiest Guy che cade dall'alto sul bar di plastilina sfocato."""
     if 'cartello_bg' not in cache:
         plast = PERSONAGGI['BRONCO'].get('sfondo') == 'plastilina'
         bg, ban = sfondo_plastilina() if plast else R.sfondo_bar()

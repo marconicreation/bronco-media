@@ -17,7 +17,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-FONT = os.path.join(R, "fonts", "Pricedown Bl.otf")  # Pricedown: regola Robi 20/11/2026
+FONT = os.path.join(R, "fonts", "LuckiestGuy-Regular.ttf")  # Luckiest Guy: regola Robi 1/12/2026
 W, H, FPS = 1080, 1920, 30
 BG = (38, 22, 14); YEL = (255, 255, 255); CREAM = (255, 255, 255)
 SR = 44100

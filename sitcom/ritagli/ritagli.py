@@ -15,7 +15,8 @@ S = 1264                      # lato della posa originale: si lavora qui e si RI
 W, H, FPS = 1080, 1920, 30
 IMG_Y = 560
 POSE_FPS = 12                 # i pezzi cambiano posizione 12 volte al secondo: movimento "a scatti" di carta
-_F = ['/mnt/project-files/fonts/Pricedown_Bl.otf', os.path.join(SITCOM, '..', 'fonts', 'Pricedown_Bl.otf')]
+# FONT DEI FUMETTI (Robi 1/12): Luckiest Guy; Pricedown solo di riserva
+_F = [os.path.join(SITCOM, '..', 'fonts', 'LuckiestGuy-Regular.ttf'), '/mnt/project-files/fonts/LuckiestGuy-Regular.ttf', '/mnt/project-files/fonts/Pricedown_Bl.otf', os.path.join(SITCOM, '..', 'fonts', 'Pricedown_Bl.otf')]
 FONT = next(f for f in _F if os.path.exists(f))
 BG = (38, 22, 14); CREAM = (255, 246, 228); INK = (20, 12, 8); GOLD = (255, 214, 90)
 
@@ -142,7 +143,7 @@ def grana(seed=7):
     n = cv2.GaussianBlur(n, (0, 0), 1.1)
     return n
 
-# ---------------------------------------------------------------- fumetto Pricedown (bianco, contorno nero spesso)
+# ---------------------------------------------------------------- fumetto Luckiest Guy (bianco, contorno nero spesso)
 def wrap(d, text, font, maxw):
     out, line = [], ''
     for w in text.split():
