@@ -19,9 +19,10 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
    (trio_bancone viene saltato), voci +18% più svelte senza pause interne, ogni scena dura quanto la voce + 0,3 s.
    ATTENZIONE: con --veloce i numeri dei file cambiano (il trio non conta), quindi usa SEMPRE --veloce anche in a).
    a) python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce sitcom/episodi/epNN.json
-      stampa le battute da registrare: nome file, personaggio, voice_id, testo ("Sciabadù!" è già registrato; "Vai col tango!" esce nella lista finché non c'è il file della voce nuova di Bronco).
+      stampa le battute da registrare: nome file, personaggio, voice_id, testo ("Sciabadù!" e "Vai col tango!", quando ci sono, sono già registrati e non escono nella lista).
       Voce di Bronco dal 24/11 sera (Robi): "Bronco cagnolone" xHMnzwnNGu6rNUfNTXmY (voce profonda e simpatica, non leccaculo, parla con qualche parola romana).
       "Vai col tango!" con questa voce è già in sitcom/ritagli/voci_fisse/bronco_vai_col_tango_xHMnzwnNGu6rNUfNTXmY.mp3 (non si paga più).
+   Dal 2/12 lo script lo mette in chiusura SOLO se nel json c'è "finale": true (vedi TORMENTONI qui sotto).
    b) Per ogni riga: ElevenLabs creative_generate_speech con model_id "eleven_v3", quel voice_id, generations_count 1,
       prompt = "[tono in inglese] testo" (es. "[angry, shouting] ...", "[dreamy, excited] ...", "[dry, deadpan] ...").
       UNA chiamata per battuta, mai ripetere (ogni chiamata costa crediti). Aspetta con creative_get_flow_run_status
@@ -34,7 +35,7 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
    d) Controlla 4 fotogrammi con Read (ffmpeg -ss 1 / 10 / 20 / 30 -i video -frames:v 1 f.jpg) e il volume
       (ffmpeg -i video -af volumedetect -f null - : mean_volume intorno a -17 dB, mai -91 = muto).
    Effetti comici e risate finte (Robi 20/11) li mette lo script da solo dalla libreria sitcom/ritagli/effetti/ (gratis, niente da generare):
-   swoosh sugli stacchi, boing sull'invenzione, colpo quando Geremia urla, cassa sui soldi, grilli sul "...", risate dopo Sciabadù, Bronco e Vai col tango.
+   swoosh sugli stacchi, boing sull'invenzione, colpo quando Geremia urla, cassa sui soldi, grilli sul "...", risate dopo Sciabadù e Vai col tango (quando ci sono) e dopo l'ultima battuta di Bronco.
    e) Se ElevenLabs non è disponibile nella sessione o le voci falliscono: monta la puntata con i pupazzi SENZA voci
       (stesso comando con --veloce, senza l'ultima cartella), pubblicala lo stesso e avvisa Robi.
    Nel json "voci": true. Le pose ("img") servono solo per capire chi parla (bronco_/geremia_/bartolomeo_...) o il campo "chi";
@@ -76,12 +77,12 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   2) Geremia si offre come socio di Bartolomeo... al 90%. Bartolomeo accetta perché "non sa contare oltre il 50".
   3) Il prototipo: la macchina che prepara i cocktail da sola. Li prepara al contrario (prima il bicchiere rotto, poi il ghiaccio sciolto).
   4) Geremia prova a presentare l'invenzione da solo. La giuria gli chiede la tassa d'iscrizione: lui sviene.
-  5) Il verdetto: vince... il Broncospasmo di Bronco, che non era nemmeno in gara. Il premio va diviso fra tutti al bancone. Sciabadù.
+  5) Il verdetto: vince... il Broncospasmo di Bronco, che non era nemmeno in gara. Il premio va diviso fra tutti al bancone.
   Poi SAGA 2: proponila tu a Robi nel messaggio serale dell'ultima parte (2 idee, lui sceglie).
 - SAGA 2 (Robi ha scelto la B il 26/11): "La crociera di Geremia", 5 parti dal 28/11 al 2/12 (il 27/11 resta la puntata speciale "Black Friday al bancone", fuori saga).
   Geremia vince per sbaglio una crociera "gratis", ma a bordo si paga tutto; ogni parte Bartolomeo gli inventa un aggeggio assurdo per risparmiare, che si rivolta contro (ricetta Ep. 8/9).
   Traccia: 1) la crociera "gratis" e la prima sorpresa a pagamento; 2) a bordo si paga anche l'aria di mare, invenzione di Bartolomeo; 3) il buffet a pagamento a peso;
-  4) Geremia prova a scendere a nuoto per non pagare lo sbarco; 5) finale: si scopre che la nave non è mai partita, era tutto al bancone di Bronco. Sciabadù.
+  4) Geremia prova a scendere a nuoto per non pagare lo sbarco; 5) finale: si scopre che la nave non è mai partita, era tutto al bancone di Bronco.
   Le parti del 1/12 e 2/12 hanno anche "avvento" (casella 1 e 2). Le saghe di dicembre quindi slittano: 3-7/12, 8-12/12, 13-17/12, 18-21/12 (4 parti), poi il finale di Natale 22-24/12.
 
 ## RITMO E MUSICA dal 20/11 (Robi 19/11: "a tempo con la musica, ogni due battute per fotogramma", niente sgranature, musica meno ritmata)
@@ -89,17 +90,18 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   presa dalla battuta 14 (30,55 s) dove è già piena. Suona continua sotto puntata + sigla (monta.sh lo fa da solo). Parametri in sitcom/musica/canzone.py.
   La base sintetica sitcom/lounge.py resta solo di riserva (SITCOM_MUSICA=lounge).
 - Ogni epNN.json ha "ritmo": true (automatico dalla data 2026-11-20). Le durate NON si scrivono in secondi ma in battute:
-  "battute": 2 (4,4 s) per ogni inquadratura con una battuta di dialogo; "battute": 1 (2,2 s) solo per trio_bancone, "Sciabadù!" e la reazione muta "...".
+  "battute": 2 (4,4 s) per ogni inquadratura con una battuta di dialogo; "battute": 1 (2,2 s) solo per trio_bancone, "Sciabadù!" (quando c'è) e la reazione muta "...".
   Una battuta di dialogo = UNA inquadratura (niente liste "inq" con 3-4 tagli). Aggancio = 2 battute. Totale puntata ~33 s + sigla 11 s (la canzone dura 74 s dal punto di partenza: la puntata intera deve restare sotto i 70 s).
 - Niente zoom: sitcom.py ritaglia la posa originale senza mai ingrandirla (lato minimo 1080 px veri su 1264): un "box" stretto viene allargato da solo.
   Meglio usare le pose intere. Le pose MORBIDE (geremia_dito, bronco_shaker, bartolomeo_quaderno) evitale proprio finché non sono rifatte con Canva (dall'11/12).
-- Niente tazza né regalo in fondo al video: la puntata chiude con "Vai col tango!", poi "CONTINUA..." (saga) o "DOMANI ALLE 13", poi la sigla.
+- Niente tazza né regalo in fondo al video: la puntata chiude con la domanda di Bronco ("Vai col tango!" solo se Bronco è il protagonista, vedi TORMENTONI),
+  poi "CONTINUA..." (saga) o "DOMANI ALLE 13", poi la sigla.
   La didascalia può tenere la riga con il link (regalo o tazza come prima).
 - Esempi da copiare: sitcom/episodi/ep08.json e ep09.json.
 
 ## DOMANDA SECCA DI BRONCO IN CHIUSURA (Robi sì 24/11, dal bilancio della settimana)
 Su Instagram zero condivisioni, salvati e commenti: da ora OGNI puntata chiude con Bronco che fa UNA domanda secca al pubblico, a voce.
-- È l'ULTIMA battuta di Bronco (quella prima di "Vai col tango!"): la domanda PRENDE IL POSTO della sua battuta finale, non si aggiunge.
+- È l'ULTIMA battuta di Bronco (l'ultima della puntata, prima dell'eventuale "Vai col tango!"): la domanda PRENDE IL POSTO della sua battuta finale, non si aggiunge.
   Così le battute restano le stesse di numero e i crediti ElevenLabs non salgono.
 - Corta (max ~6 secondi di parlato), in romanesco leggero, guardando il pubblico, e legata all'invenzione della puntata.
   Deve avere una risposta facile da scrivere in una parola o una riga. Esempi:
@@ -139,12 +141,22 @@ Piano: https://claude.ai/artifact/8myW2xrNwV9LwKERX8T81E
    27/11 puntata speciale "Black Friday al bancone" (Geremia vuole lo sconto sul caffè; satira generica, niente marchi né cifre).
 4. VOCI: dal 22/11 tutte le puntate hanno le voci fisse (punto 4 della routine serale).
 
+## TORMENTONI SOLO OGNI TANTO (Robi 1/12/2026, REGOLA FISSA: sostituisce "Sciabadù sempre" e "Vai col tango sempre")
+Robi: "leva lo sciabadù... ai personaggi fagli dire la battuta solo ogni tanto, quando sono loro protagonisti".
+- Il tormentone lo dice SOLO il personaggio protagonista della puntata, e non tutte le volte che è protagonista (circa una puntata su 2-3 in cui è al centro).
+  Mai due tormentoni nella stessa puntata. Nelle altre puntate niente tormentoni.
+- BARTOLOMEO protagonista: si può mettere la scena separata con solo "Sciabadù!" su bartolomeo_sciabadu.jpg ("battute": 1) dopo la sua battuta finale.
+- GEREMIA protagonista: si può fargli urlare "ORO!" dentro una sua battuta.
+- BRONCO protagonista (es. "tipo_aggancio": "bronco", o la storia gira intorno a lui): si può mettere "finale": true nel json,
+  e lo script aggiunge da solo "Vai col tango!" in chiusura dopo la sua domanda. Senza "finale": true (dal 2/12) la puntata chiude con la domanda di Bronco.
+- Nel copione da mandare a Robi (punto 7) scrivi se c'è un tormentone e di chi.
+
 ## REGOLE (scelte di Robi, da rispettare sempre)
 - Personaggi: BARTOLOMEO (vecchio cavallo inventore sognatore, fan di Bronco, storpia le parole), GEREMIA (vecchio scimpanzé arrabbiato e tirchio,
-  occhialini tondi, urla "ORO!"), BRONCO (bulldog barista, chiude con calma e ironia). Paese inventato: Kavod.
+  occhialini tondi, ogni tanto urla "ORO!"), BRONCO (bulldog barista, chiude con calma e ironia). Paese inventato: Kavod.
 - Schema: AGGANCIO (battuta forte, 2,5 s) -> i tre al bancone (trio_bancone, 1 s) -> Bartolomeo presenta o storpia un'invenzione (3-4 inquadrature) -> Geremia esplode ->
-  battuta finale di Bartolomeo (senza "Sciabadù") -> scena SEPARATA con solo "Sciabadù!" su bartolomeo_sciabadu.jpg, inquadratura unica fissa ->
-  reazione muta di Geremia ("...") -> battuta di Bronco = DOMANDA SECCA al pubblico (dal 24/11, vedi sopra). "Vai col tango!" lo aggiunge da solo sitcom.py nella scena finale: MAI scriverlo nelle battute.
+  battuta finale di Bartolomeo -> reazione muta di Geremia ("...") -> battuta di Bronco = DOMANDA SECCA al pubblico (dal 24/11, vedi sopra).
+  I tormentoni ("Sciabadù!", "ORO!", "Vai col tango!") NON sono più fissi: vedi TORMENTONI qui sopra. "Vai col tango!" MAI scriverlo nelle battute.
 - Dal 20/11 una inquadratura per battuta di dialogo, lunga 2 battute di musica (vedi RITMO). Varia le pose da una battuta all'altra.
 - Scritte: niente nomi dei personaggi, testo breve (max ~90 caratteri). Dal 21/11 voci fisse ElevenLabs (vedi punto 4) e scritte stile TikTok. Musica = Torso Stufo (automatica).
 - Battute dette ad alta voce: scrivile come si parlano (niente sigle o simboli strani; i numeri in lettere se brevi), max ~8 secondi di parlato a battuta.

@@ -36,6 +36,11 @@ def chi_di(sc):
         if nome.startswith(c): return c.upper()
     return 'TRIO'
 
+def tango_finale(ep):
+    """Robi 1/12/2026: i tormentoni non sono piu' fissi. "Vai col tango!" in chiusura solo se il json ha "finale": true
+    (puntate dove Bronco e' il protagonista). Le puntate fino al 1/12 restano come erano (finale sempre)."""
+    return ep.get('finale', ep.get('data', '') <= '2026-12-01')
+
 def scene_da_json(ep):
     out = []
     for sc in ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']:
@@ -47,9 +52,10 @@ def scene_da_json(ep):
         if testo in ('...', '…'): s['parla'] = []                     # reazione muta
         if testo.lower().startswith('sciabad'): s['tango'] = True        # braccio al cielo
         out.append(s)
-    finale = {'chi': 'BRONCO', 'testo': 'Vai col tango!', 'battute': 1, 'tango': True, 'finale': True}
-    if os.path.exists(os.path.join(FISSE, TANGO)): finale['fissa'] = TANGO
-    out.append(finale)
+    if tango_finale(ep):
+        finale = {'chi': 'BRONCO', 'testo': 'Vai col tango!', 'battute': 1, 'tango': True, 'finale': True}
+        if os.path.exists(os.path.join(FISSE, TANGO)): finale['fissa'] = TANGO
+        out.append(finale)
     for s in out:
         if s['testo'].lower().startswith('sciabad'): s['fissa'] = 'bartolomeo_sciabadu.mp3'
     sg = ep.get('saga')   # mini-saga: cartello "continua" / "fine"; altrimenti l'invito per domani

@@ -31,3 +31,8 @@ i video e le immagini: testo bianco con contorno nero spesso, mai liscio
 `fonts/LuckiestGuy-Regular.ttf` nel repo (copia in
 `/mnt/project-files/fonts/LuckiestGuy-Regular.ttf`). Pricedown non si usa più,
 resta solo come riserva negli script. Le tazze già in vendita restano com'erano.
+
+## 5. Tormentoni dei personaggi solo ogni tanto
+Dal 1/12/2026 (scelta di Robi) "Sciabadù!" di Bartolomeo, "ORO!" di Geremia e "Vai col tango!" di Bronco
+NON sono più fissi in ogni puntata: li dice solo ogni tanto il personaggio protagonista della puntata,
+mai due nella stessa. Dettagli in `sitcom/TASK_SITCOM.md` (sezione TORMENTONI).
