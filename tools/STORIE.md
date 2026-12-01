@@ -5,7 +5,7 @@ pubblicate in automatico da tre attività programmate: 13:10, 18:20, 21:00 (Euro
 Costo zero: niente crediti Make, niente ElevenLabs. Valgono anche dall'11 al 24/12 quando Robi è via.
 
 Regole fisse:
-- Leggi prima `CLAUDE.md`. Scritte SEMPRE in Pricedown col contorno nero: usa solo `tools/storia.py`.
+- Leggi prima `CLAUDE.md`. Scritte SEMPRE in Luckiest Guy col contorno nero: usa solo `tools/storia.py`.
 - Instagram non permette da programma sondaggi, domande o link cliccabili: scrivi "Rispondi a questa storia"
   o "link in bio" nel testo. Mai inventare recensioni, finte urgenze o numeri di vendita.
 - Satira: niente persone, partiti, cifre precise o fatti inventati. Niente La Spezia.

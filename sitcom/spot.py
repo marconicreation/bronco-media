@@ -15,8 +15,8 @@ sys.path.insert(0, os.path.join(HERE, 'musica')); import canzone  # dal 20/11 la
 
 W, H, FPS = 1080, 1920, 30
 BG = (38, 22, 14); CREAM = (255, 246, 228); INK = (20, 12, 8); GOLD = (255, 214, 90)
-# FONT (Robi 20/11): Pricedown stile GTA ovunque parlino i personaggi. Il file NON sta nel repo (licenza): sta nei file del progetto.
-_F = ['/mnt/project-files/fonts/Pricedown_Bl.otf', os.path.join(ROOT, 'fonts', 'Pricedown_Bl.otf'), os.path.join(ROOT, 'Bangers-Regular.ttf')]
+# FONT (Robi 1/12): Luckiest Guy ovunque parlino i personaggi (in fonts/ del repo). Pricedown solo di riserva.
+_F = [os.path.join(ROOT, 'fonts', 'LuckiestGuy-Regular.ttf'), '/mnt/project-files/fonts/LuckiestGuy-Regular.ttf', '/mnt/project-files/fonts/Pricedown_Bl.otf', os.path.join(ROOT, 'fonts', 'Pricedown_Bl.otf'), os.path.join(ROOT, 'Bangers-Regular.ttf')]
 FONT = next(f for f in _F if os.path.exists(f))
 f_big = ImageFont.truetype(FONT, 118); f_mid = ImageFont.truetype(FONT, 76); f_bub = ImageFont.truetype(FONT, 78); f_tag = ImageFont.truetype(FONT, 50)
 BAR = 240 / canzone.BPM if canzone.ATTIVA else lounge.BAR; NB = int(round(BAR * FPS))
