@@ -1,5 +1,7 @@
 # Sitcom "Al bancone di Bronco": una puntata al giorno (Robi, 13/11/2026)
 
+> ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
+
 Ogni giorno alle 13:00 (Europe/Rome) lo scenario Make "Puntata sitcom 13:00" pubblica la puntata del giorno come REEL su
 Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere), leggendo la cassetta di Make
 (data store 233472, key "puntata": date = AAAA-MM-GG, v1 = URL del video, m1 = didascalia). Metricool NON si usa (limite 20 post/mese).
@@ -28,8 +30,11 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
       e scarica l'mp3 dall'url del risultato: curl -sL -o /tmp/voci_epNN/NN.mp3 "URL". Le voci NON vanno nel repo.
       Costo atteso: circa 400-500 crediti a puntata. Budget ElevenLabs (Robi sì 22/11): tutti i 38.777 crediti del piano Starter al mese
       (reset il 20 del mese), cioè circa 850 al giorno per tutto. Se una puntata supererebbe 600 crediti, accorcia le battute.
-   c) python3 sitcom/ritagli/episodio_pupazzi.py --veloce sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN   (circa 8-11 minuti)
-      (prima: pip install opencv-python-headless)
+   c) CARTONE ANIMATO 2D (Robi 1/12/2026 "si fa il cartone animato"): dal 2/12 le puntate si montano a cartone, non più a pupazzi:
+      python3 cartone/episodio_cartone.py --veloce sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN   (circa 8-12 minuti)
+      (prima: pip install opencv-python-headless scipy; Rhubarb per le bocche si scarica da solo in /tmp/rhubarb)
+      Stesse voci, effetti, canzone e sigla. Se il cartone fallisce, riserva: python3 sitcom/ritagli/episodio_pupazzi.py --veloce (stessi argomenti) e avvisa Robi.
+      Nelle battute NON scrivere "pure" (ElevenLabs lo legge "piur" all'inglese): usa "anche" / "anch'io".
       Se manca una voce lo script lo scrive (ATTENZIONE: mancano...): quella scena esce muta, avvisa Robi.
    d) Controlla 4 fotogrammi con Read (ffmpeg -ss 1 / 10 / 20 / 30 -i video -frames:v 1 f.jpg) e il volume
       (ffmpeg -i video -af volumedetect -f null - : mean_volume intorno a -17 dB, mai -91 = muto).
