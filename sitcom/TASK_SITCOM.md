@@ -1,5 +1,7 @@
 # Sitcom "Al bancone di Bronco": una puntata al giorno (Robi, 13/11/2026)
 
+> ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
+
 Ogni giorno alle 13:00 (Europe/Rome) lo scenario Make "Puntata sitcom 13:00" pubblica la puntata del giorno come REEL su
 Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere), leggendo la cassetta di Make
 (data store 233472, key "puntata": date = AAAA-MM-GG, v1 = URL del video, m1 = didascalia). Metricool NON si usa (limite 20 post/mese).
