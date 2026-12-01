@@ -36,6 +36,9 @@ def chi_di(sc):
         if nome.startswith(c): return c.upper()
     return 'TRIO'
 
+def con_tango(ep):
+    """'Vai col tango!' in coda solo se il json lo chiede ("finale": true) o se il protagonista e' Bronco."""
+    return ep.get('finale', ep.get('protagonista', '').upper() == 'BRONCO')
 def scene_da_json(ep):
     out = []
     for sc in ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']:
@@ -47,9 +50,10 @@ def scene_da_json(ep):
         if testo in ('...', '…'): s['parla'] = []                     # reazione muta
         if testo.lower().startswith('sciabad'): s['tango'] = True        # braccio al cielo
         out.append(s)
-    finale = {'chi': 'BRONCO', 'testo': 'Vai col tango!', 'battute': 1, 'tango': True, 'finale': True}
-    if os.path.exists(os.path.join(FISSE, TANGO)): finale['fissa'] = TANGO
-    out.append(finale)
+    if con_tango(ep):  # Robi 1/12: tormentoni solo quando il personaggio e' protagonista
+        finale = {'chi': 'BRONCO', 'testo': 'Vai col tango!', 'battute': 1, 'tango': True, 'finale': True}
+        if os.path.exists(os.path.join(FISSE, TANGO)): finale['fissa'] = TANGO
+        out.append(finale)
     for s in out:
         if s['testo'].lower().startswith('sciabad'): s['fissa'] = 'bartolomeo_sciabadu.mp3'
     sg = ep.get('saga')   # mini-saga: cartello "continua" / "fine"; altrimenti l'invito per domani

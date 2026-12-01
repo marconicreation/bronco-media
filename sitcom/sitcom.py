@@ -34,7 +34,7 @@ if RITMO:
 _FATTE = [0]  # battute gia' montate: i fotogrammi si contano sul tempo totale, cosi' gli stacchi non scivolano
 def fotogrammi(battute):
     a = round(_FATTE[0] * BAR * FPS); _FATTE[0] += battute; return round(_FATTE[0] * BAR * FPS) - a
-if ep.get('finale', True):
+if ep.get('finale', ep.get('protagonista', '').upper() == 'BRONCO'):  # Robi 1/12: tango solo se Bronco protagonista
     ep['scene'].append({'img': ep.get('finale_img', FINALE_IMG), 'chi': 'BRONCO', 'testo': 'Vai col tango!', 'durata': 2.6, 'battute': 1})
 # voci dei personaggi (Robi 13/11): una per battuta, la scena dura almeno quanto la voce
 VOCI = []

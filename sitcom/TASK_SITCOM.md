@@ -19,7 +19,7 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
    (trio_bancone viene saltato), voci +18% più svelte senza pause interne, ogni scena dura quanto la voce + 0,3 s.
    ATTENZIONE: con --veloce i numeri dei file cambiano (il trio non conta), quindi usa SEMPRE --veloce anche in a).
    a) python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce sitcom/episodi/epNN.json
-      stampa le battute da registrare: nome file, personaggio, voice_id, testo ("Sciabadù!" è già registrato; "Vai col tango!" esce nella lista finché non c'è il file della voce nuova di Bronco).
+      stampa le battute da registrare: nome file, personaggio, voice_id, testo ("Sciabadù!" è già registrato, ma si usa solo se Bartolomeo è protagonista; "Vai col tango!" esce nella lista finché non c'è il file della voce nuova di Bronco).
       Voce di Bronco dal 24/11 sera (Robi): "Bronco cagnolone" xHMnzwnNGu6rNUfNTXmY (voce profonda e simpatica, non leccaculo, parla con qualche parola romana).
       "Vai col tango!" con questa voce è già in sitcom/ritagli/voci_fisse/bronco_vai_col_tango_xHMnzwnNGu6rNUfNTXmY.mp3 (non si paga più).
    b) Per ogni riga: ElevenLabs creative_generate_speech con model_id "eleven_v3", quel voice_id, generations_count 1,
@@ -34,7 +34,7 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
    d) Controlla 4 fotogrammi con Read (ffmpeg -ss 1 / 10 / 20 / 30 -i video -frames:v 1 f.jpg) e il volume
       (ffmpeg -i video -af volumedetect -f null - : mean_volume intorno a -17 dB, mai -91 = muto).
    Effetti comici e risate finte (Robi 20/11) li mette lo script da solo dalla libreria sitcom/ritagli/effetti/ (gratis, niente da generare):
-   swoosh sugli stacchi, boing sull'invenzione, colpo quando Geremia urla, cassa sui soldi, grilli sul "...", risate dopo Sciabadù, Bronco e Vai col tango.
+   swoosh sugli stacchi, boing sull'invenzione, colpo quando Geremia urla, cassa sui soldi, grilli sul "...", risate dopo Bronco e dopo il tormentone del protagonista (Sciabadù o Vai col tango, se c'è).
    e) Se ElevenLabs non è disponibile nella sessione o le voci falliscono: monta la puntata con i pupazzi SENZA voci
       (stesso comando con --veloce, senza l'ultima cartella), pubblicala lo stesso e avvisa Robi.
    Nel json "voci": true. Le pose ("img") servono solo per capire chi parla (bronco_/geremia_/bartolomeo_...) o il campo "chi";
@@ -93,7 +93,7 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   Una battuta di dialogo = UNA inquadratura (niente liste "inq" con 3-4 tagli). Aggancio = 2 battute. Totale puntata ~33 s + sigla 11 s (la canzone dura 74 s dal punto di partenza: la puntata intera deve restare sotto i 70 s).
 - Niente zoom: sitcom.py ritaglia la posa originale senza mai ingrandirla (lato minimo 1080 px veri su 1264): un "box" stretto viene allargato da solo.
   Meglio usare le pose intere. Le pose MORBIDE (geremia_dito, bronco_shaker, bartolomeo_quaderno) evitale proprio finché non sono rifatte con Canva (dall'11/12).
-- Niente tazza né regalo in fondo al video: la puntata chiude con "Vai col tango!", poi "CONTINUA..." (saga) o "DOMANI ALLE 13", poi la sigla.
+- Niente tazza né regalo in fondo al video: la puntata chiude con "Vai col tango!" (solo se Bronco è protagonista, regola TORMENTONI), poi "CONTINUA..." (saga) o "DOMANI ALLE 13", poi la sigla.
   La didascalia può tenere la riga con il link (regalo o tazza come prima).
 - Esempi da copiare: sitcom/episodi/ep08.json e ep09.json.
 
@@ -143,8 +143,11 @@ Piano: https://claude.ai/artifact/8myW2xrNwV9LwKERX8T81E
 - Personaggi: BARTOLOMEO (vecchio cavallo inventore sognatore, fan di Bronco, storpia le parole), GEREMIA (vecchio scimpanzé arrabbiato e tirchio,
   occhialini tondi, urla "ORO!"), BRONCO (bulldog barista, chiude con calma e ironia). Paese inventato: Kavod.
 - Schema: AGGANCIO (battuta forte, 2,5 s) -> i tre al bancone (trio_bancone, 1 s) -> Bartolomeo presenta o storpia un'invenzione (3-4 inquadrature) -> Geremia esplode ->
-  battuta finale di Bartolomeo (senza "Sciabadù") -> scena SEPARATA con solo "Sciabadù!" su bartolomeo_sciabadu.jpg, inquadratura unica fissa ->
-  reazione muta di Geremia ("...") -> battuta di Bronco = DOMANDA SECCA al pubblico (dal 24/11, vedi sopra). "Vai col tango!" lo aggiunge da solo sitcom.py nella scena finale: MAI scriverlo nelle battute.
+  battuta finale di Bartolomeo -> reazione muta di Geremia ("...") -> battuta di Bronco = DOMANDA SECCA al pubblico (dal 24/11, vedi sopra).
+- TORMENTONI (Robi 1/12, sostituisce la regola fissa del 13/11): "Sciabadù!", "Oro!" e "Vai col tango!" NON sono più fissi in ogni puntata.
+  Si usano solo ogni tanto e SOLO dal personaggio protagonista della puntata. Nel json metti "protagonista": "BRONCO" | "GEREMIA" | "BARTOLOMEO":
+  "Vai col tango!" (scena finale fissa col papillon) lo aggiunge da solo episodio_pupazzi.py solo se il protagonista è Bronco (o con "finale": true);
+  MAI scriverlo nelle battute. "Sciabadù!" va scritto come scena separata (inquadratura fissa) solo se il protagonista è Bartolomeo, e non in tutte le sue puntate.
 - Dal 20/11 una inquadratura per battuta di dialogo, lunga 2 battute di musica (vedi RITMO). Varia le pose da una battuta all'altra.
 - Scritte: niente nomi dei personaggi, testo breve (max ~90 caratteri). Dal 21/11 voci fisse ElevenLabs (vedi punto 4) e scritte stile TikTok. Musica = Torso Stufo (automatica).
 - Battute dette ad alta voce: scrivile come si parlano (niente sigle o simboli strani; i numeri in lettere se brevi), max ~8 secondi di parlato a battuta.

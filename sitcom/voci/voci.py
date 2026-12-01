@@ -25,7 +25,8 @@ def voce(chi, testo, out):
     return out
 def battute(ep):
     sc = ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']
-    if ep.get('finale', True): sc = sc + [{'chi': 'BRONCO', 'testo': 'Vai col tango!'}]
+    if ep.get('finale', ep.get('protagonista', '').upper() == 'BRONCO'):  # Robi 1/12: tango solo se Bronco protagonista
+        sc = sc + [{'chi': 'BRONCO', 'testo': 'Vai col tango!'}]
     return [s for s in sc if s.get('chi', '').upper() in VOCI and testo_parlato(s.get('testo', ''))]
 if __name__ == '__main__':
     ep = json.load(open(sys.argv[1])); visti = set()
