@@ -1,0 +1,251 @@
+"""Monta una puntata (sitcom/episodi/epNN.json) come CARTONE ANIMATO 2D (strada A, Robi 1/12/2026):
+personaggi ridisegnati a pezzi nello stile dei disegni originali, bocca che segue i fonemi della voce (Rhubarb Lip Sync),
+piu' inquadrature per battuta (mezzo busto, primo piano, primissimo con scatto, due clienti insieme), braccia che si alzano
+DAVANTI al corpo, scritte stile TikTok in Luckiest Guy, stesse voci/effetti/canzone/sigla delle puntate a pupazzi.
+
+Uso (stesso giro della routine):
+  python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce ep.json        -> battute da registrare (NN.mp3)
+  python3 cartone/episodio_cartone.py --veloce ep.json uscita.mp4 cartella_voci
+Set: Bronco da solo dietro al bancone (bar.png); Geremia e Bartolomeo dal lato clienti (clienti.png, controcampo).
+Rhubarb (gratis, licenza MIT) si scarica da solo in /tmp/rhubarb se manca."""
+import sys, os, json, math, random, subprocess, tempfile, zipfile, urllib.request, shutil
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
+sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'ritagli')); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'musica'))
+import rig
+import episodio_pupazzi as E
+
+S = rig.S; W, H = int(1080 * S), int(1920 * S); FPS = 24
+FONT = os.path.join(REPO, 'fonts', 'LuckiestGuy-Regular.ttf')
+GIALLO = (255, 214, 40)
+# posizione dei personaggi (centro alto del busto, scala 1080)
+POS = {'BRONCO': (540, 850), 'GEREMIA': (300, 895), 'BARTOLOMEO': (780, 915)}
+# espressione per le reazioni mute ("...") e per la risata dopo la battuta finale
+REAZIONE = {'BRONCO': 12, 'GEREMIA': 12, 'BARTOLOMEO': 11}
+# inquadrature: (zoom, centro x, centro y) a scala 1080. Zoom massimo 1.5 = risoluzione vera della tela (mai sgranato)
+BANCO = {'WIDE': (1.0, 540, 960), 'MED': (1.22, 540, 860), 'CU': (1.42, 540, 720), 'ECU': (1.5, 540, 690)}
+def CLIENTI(tipo, chi):
+    x = POS.get(chi, (540, 0))[0]
+    return {'DUE': (1.12, 540, 900), 'CU': (1.42, x, 780), 'ECU': (1.5, x, 750)}[tipo]
+
+# ------------------------------------------------------------------ Rhubarb (bocche dai fonemi)
+RH_URL = 'https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip'
+RHUB = {'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7, 'H': 8, 'X': 9}
+def rhubarb():
+    for p in (os.environ.get('RHUBARB'), shutil.which('rhubarb'), '/tmp/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb',
+              '/tmp/claude-0/rh/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb'):
+        if p and os.path.exists(p): return p
+    os.makedirs('/tmp/rhubarb', exist_ok=True); z = '/tmp/rhubarb/rh.zip'
+    subprocess.run(['curl', '-sL', '-o', z, RH_URL], check=True)
+    zipfile.ZipFile(z).extractall('/tmp/rhubarb')
+    p = '/tmp/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb'; os.chmod(p, 0o755)
+    return p
+def bocche(mp3, t0, tmp):
+    """[(inizio, fine, numero testa)] in secondi assoluti (t0 = quando parte la voce)."""
+    wav = os.path.join(tmp, os.path.basename(mp3) + '.wav'); js = wav + '.json'
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', '16000', wav], check=True)
+    subprocess.run([rhubarb(), '-q', '-r', 'phonetic', '-f', 'json', '-o', js, wav], check=True)
+    return [(t0 + c['start'], t0 + c['end'], RHUB[c['value']]) for c in json.load(open(js))['mouthCues']]
+
+# ------------------------------------------------------------------ set (sfondo + bancone davanti)
+def carica_set():
+    bar = Image.open(os.path.join(HERE, 'bronco', 'bar.png')).convert('RGBA').resize((W, H), Image.LANCZOS)
+    m = np.zeros((H, W), np.uint8)
+    for x in range(W):
+        m[int((1251 + 8 * ((x / S - 540) / 540) ** 2) * S):, x] = 255
+    bar_fg = bar.copy(); bar_fg.putalpha(Image.fromarray(m))
+    cli = Image.open(os.path.join(HERE, 'clienti.png')).convert('RGBA').resize((W, H), Image.LANCZOS)
+    mk = Image.new('L', (W, H), 0); d = ImageDraw.Draw(mk); d.rectangle((0, int(1192 * S), W, H), fill=255)
+    for poly in ([(0, 1068), (80, 1068), (76, 1192), (0, 1192)], [(80, 1095), (186, 1095), (172, 1245), (98, 1245)],
+                 [(870, 1098), (984, 1098), (970, 1245), (888, 1245)], [(985, 1068), (1080, 1068), (1080, 1200), (992, 1200)],
+                 [(0, 1180), (86, 1180), (86, 1200), (0, 1200)], [(990, 1180), (1080, 1180), (1080, 1200), (990, 1200)]):
+        d.polygon([(x * S, y * S) for x, y in poly], fill=255)   # bicchieri e zuccheriere sul bancone stanno davanti
+    cli_fg = cli.copy(); cli_fg.putalpha(mk)
+    return {'BANCO': (bar, bar_fg, int(1240 * S)), 'CLIENTI': (cli, cli_fg, int(1060 * S))}
+
+# ------------------------------------------------------------------ regia
+def urla(testo): return '!' in testo or any(w.isupper() and len(w) > 2 for w in testo.split())
+def regia(scene):
+    """Lista di inquadrature [(t, set, tipo, chi)]: almeno un cambio per battuta, due se la battuta e' lunga."""
+    out, nb, nc = [], 0, 0
+    for i, s in enumerate(scene):
+        t0, d, chi, testo = s['_t0'], s['_dur'], s['chi'], s.get('testo') or ''
+        if chi == 'CARTELLO': out.append((t0, 'CARTELLO', None, None)); continue
+        if chi in ('BRONCO', 'TRIO'):
+            if s.get('tango') or chi == 'TRIO': out.append((t0, 'BANCO', 'WIDE', 'BRONCO')); continue
+            if s.get('parla') == []: out.append((t0, 'BANCO', 'CU', 'BRONCO')); continue
+            a = 'CU' if i == 0 else ['MED', 'CU'][nb % 2]; nb += 1
+            out.append((t0, 'BANCO', a, 'BRONCO'))
+            if d > 2.6: out.append((t0 + d * 0.52, 'BANCO', 'ECU' if urla(testo) else ('CU' if a == 'MED' else 'MED'), 'BRONCO'))
+        else:
+            if s.get('parla') == []: out.append((t0, 'CLIENTI', 'CU', chi)); continue
+            a = 'CU' if i == 0 else ['DUE', 'CU'][nc % 2]; nc += 1
+            out.append((t0, 'CLIENTI', a, chi))
+            if d > 2.6: out.append((t0 + d * 0.52, 'CLIENTI', 'ECU' if urla(testo) else ('CU' if a == 'DUE' else 'DUE'), chi))
+    return out
+
+def liscio(t, a, b, ramp=0.18):
+    if t < a or t > b: return 0.0
+    u = min(1, (t - a) / ramp, (b - t) / ramp); return 0.5 - 0.5 * math.cos(math.pi * max(0, u))
+
+# ------------------------------------------------------------------ scritte
+_F = {}
+def font(sz):
+    if sz not in _F: _F[sz] = ImageFont.truetype(FONT, sz)
+    return _F[sz]
+def parole_a_tempo(scene):
+    """[(t0, t1, gruppo di parole, indice parola attiva, urla)]: parole distribuite (per lettere) mentre la bocca si muove."""
+    out = []
+    for s in scene:
+        cues = [c for c in s.get('_bocche', []) if c[2] != 9]
+        testo = (s.get('testo') or '').split()
+        if not cues or not testo or s['chi'] not in E.VOCI_ID: continue
+        a, b = cues[0][0], cues[-1][1]; pesi = [len(w) + 2 for w in testo]; tot = sum(pesi); t = a; tempi = []
+        for p in pesi: tempi.append((t, t + (b - a) * p / tot)); t += (b - a) * p / tot
+        u = urla(s['testo'])
+        for g0 in range(0, len(testo), 3):
+            g = list(range(g0, min(g0 + 3, len(testo))))
+            for k in g:
+                fine = tempi[k][1] if k != g[-1] else min(tempi[k][1] + 0.3, s['_t0'] + s['_dur'])
+                out.append((tempi[k][0], fine, [testo[j] for j in g], g.index(k), u))
+    return out
+def scritta(d, xy, testo, f, col, stroke):
+    d.text(xy, testo, font=f, fill=col, anchor='mm', stroke_width=stroke, stroke_fill='black')
+def sottotitoli(img, t, PAROLE):
+    d = ImageDraw.Draw(img); rnd = random.Random(int(t * FPS))
+    for a, b, gruppo, idx, u in PAROLE:
+        if not (a <= t < b): continue
+        sp = 44; fs0 = font(100); sz = [fs0.getbbox(w)[2] for w in gruppo]; tot = sum(sz) + sp * (len(gruppo) - 1)
+        k = 1.0 if tot < 900 else 900 / tot
+        fs, fa = font(int(100 * k)), font(int(118 * k))
+        pop = min(1, (t - a) / 0.08); fa = font(int(118 * k * (0.85 + 0.15 * pop)))
+        ff = [fa if j == idx else fs for j in range(len(gruppo))]
+        sz = [ff[j].getbbox(w)[2] for j, w in enumerate(gruppo)]; tot = sum(sz) + sp * (len(gruppo) - 1); x = (1080 - tot) / 2
+        for j, w in enumerate(gruppo):
+            att = j == idx; tr = 4 if (att and u) else (2 if att else 1)
+            dx, dy = rnd.randint(-tr, tr), rnd.randint(-tr, tr); f = ff[j]
+            scritta(d, (x + sz[j] / 2 + dx, 1480 + dy), w, f, GIALLO if att else 'white', 11 if att else 9)
+            x += sz[j] + sp
+        break
+def testata_e_bollino(img, testata, avvento):
+    d = ImageDraw.Draw(img)
+    scritta(d, (540, 92), testata, font(44), 'white', 6)
+    if avvento:
+        k = 25 - int(avvento); txt = 'VIGILIA!' if k == 1 else f'-{k} A NATALE'; f = font(46)
+        tw = d.textlength(txt, font=f) + 50
+        d.rounded_rectangle((1080 - 28 - tw, 140, 1052, 214), 36, fill=(194, 30, 36), outline=(255, 240, 215), width=5)
+        scritta(d, (1080 - 28 - tw / 2, 179), txt, f, 'white', 3)
+
+# ------------------------------------------------------------------ fotogrammi
+def stato(chi, t, scene, gesti, tango_t):
+    """(testa, parla, gesto) del personaggio al tempo t."""
+    for s in scene:
+        if s['chi'] == chi:
+            for a, b, v in s.get('_bocche', []):
+                if a <= t < b: return v, v != 9, gesto_al(chi, t, gesti)
+    for s in scene:
+        if s['chi'] == chi and s.get('parla') == [] and s['_t0'] <= t < s['_t0'] + s['_dur']:
+            return REAZIONE[chi], False, (0, 0)
+    for a, b in tango_t:
+        if a <= t < b and chi != 'BRONCO': return 11, False, (0, 0)    # gli altri ridono dopo la battuta finale
+    fase = {'BRONCO': 0.0, 'GEREMIA': 1.1, 'BARTOLOMEO': 2.0}[chi]
+    if ((t + fase) % 3.1) < 0.13: return 10, False, gesto_al(chi, t, gesti)
+    return 9, False, gesto_al(chi, t, gesti)
+def gesto_al(chi, t, gesti):
+    gD = gS = 0.0
+    for c, a, b, lato, amax in gesti:
+        if c != chi: continue
+        v = amax * liscio(t, a, b)
+        if lato in ('D', 'E'): gD = max(gD, v)
+        if lato in ('S', 'E'): gS = max(gS, v)
+    return gD, gS
+def piano_gesti(scene):
+    """Braccio alzato sulle battute con ! o ? o lunghe: Bronco alterna i lati, Geremia punta il dito, Bartolomeo alza lo zoccolo."""
+    out, nb = [], 0
+    for s in scene:
+        chi = s['chi']; cues = [c for c in s.get('_bocche', []) if c[2] != 9]
+        if chi not in E.VOCI_ID or not cues: continue
+        a, b = cues[0][0] + 0.1, cues[-1][1]; testo = s.get('testo') or ''
+        if s.get('tango'): out.append((chi, a - 0.1, b + 0.8, 'E', 160)); continue
+        if not ('!' in testo or '?' in testo or len(testo) > 34): continue
+        if chi == 'BRONCO': out.append((chi, a, b, 'DS'[nb % 2], 150)); nb += 1
+        elif chi == 'GEREMIA': out.append((chi, a, b, 'D', 150))
+        else: out.append((chi, a, b, 'S', 140))
+    return out
+
+def render_video(scene, out_mp4, testata, avvento, voce):
+    SET = carica_set(); INQ = regia(scene); PAROLE = parole_a_tempo(scene); GESTI = piano_gesti(scene)
+    fin = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_bocche') and not s.get('finale')]
+    tango_t = [(fin[-1]['_bocche'][-1][1] + 0.2, fin[-1]['_bocche'][-1][1] + 2.2)] if fin else []
+    TOT = sum(s['_dur'] for s in scene); N = int(round(TOT * FPS))
+    cartello_bg = Image.open(os.path.join(HERE, 'bronco', 'bar.png')).convert('RGB').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
+    cartello_bg = Image.blend(cartello_bg, Image.new('RGB', cartello_bg.size, (40, 22, 12)), 0.4)
+    tmp_mp4 = out_mp4 + '.video.mp4'
+    enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
+                            '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', tmp_mp4], stdin=subprocess.PIPE)
+    for fr in range(N):
+        t = fr / FPS
+        cur = INQ[0]
+        for q in INQ:
+            if q[0] <= t + 1e-6: cur = q
+        ts, set_, tipo, chi_q = cur
+        if set_ == 'CARTELLO':
+            s = next(x for x in scene if x['chi'] == 'CARTELLO' and abs(x['_t0'] - ts) < 1e-3)
+            img = cartello_bg.copy(); d = ImageDraw.Draw(img); u = t - ts
+            e = min(1, u / 0.35); dy = int((1 - e) ** 2 * -300)
+            d.multiline_text((540, 820 + dy), '\n'.join(s['righe']), font=font(150), fill=GIALLO, anchor='mm', align='center', stroke_width=12, stroke_fill='black', spacing=10)
+            if s.get('sotto'): d.multiline_text((540, 1180), s['sotto'], font=font(70), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=12)
+            scritta(d, (540, 1790), '@marconicreation', font(52), (255, 230, 190), 5)
+            testata_e_bollino(img, testata, avvento)
+        else:
+            bg, fg, ytop = SET[set_]; c = bg.copy()
+            for chi in (('BRONCO',) if set_ == 'BANCO' else ('GEREMIA', 'BARTOLOMEO')):
+                v, parla, g = stato(chi, t, scene, GESTI, tango_t)
+                rig.disegna(c, chi, POS[chi][0], POS[chi][1], t, testa=v, parla=parla, gesto=g)
+            c.alpha_composite(fg, (0, ytop), (0, ytop))
+            z, fx, fy = BANCO[tipo] if set_ == 'BANCO' else CLIENTI(tipo, chi_q)
+            if tipo == 'ECU': z = 1.3 + 0.2 * min(1, (t - ts) / 0.1)        # piccolo scatto in avanti
+            sh = 0
+            sc_now = next((s for s in scene if s['_t0'] <= t < s['_t0'] + s['_dur']), None)
+            if sc_now and sc_now['chi'] == 'GEREMIA' and urla(sc_now.get('testo') or '') and t - sc_now['_t0'] < 0.3:
+                sh = (1 - (t - sc_now['_t0']) / 0.3) * 14 * S                 # scossone quando Geremia urla
+            cw, ch = W / z, H / z
+            x0 = max(0, min(W - cw, fx * S - cw / 2 + math.sin(t * 90) * sh)); y0 = max(0, min(H - ch, fy * S - ch / 2 + math.cos(t * 77) * sh))
+            img = c.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).convert('RGB').resize((1080, 1920), Image.LANCZOS)
+            testata_e_bollino(img, testata, avvento)
+            sottotitoli(img, t, PAROLE)
+        enc.stdin.write(img.tobytes())
+        if fr % 96 == 0: print(f'{fr}/{N}', flush=True)
+    enc.stdin.close(); enc.wait()
+    # audio: voci + canzone di Robi abbassata quando parlano (come le puntate a pupazzi)
+    import canzone
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp_mp4]
+    if voce:
+        cmd += ['-i', voce, '-ss', str(canzone.INIZIO), '-i', canzone.FILE, '-filter_complex',
+                '[1:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=1.6,asplit[v1][v2];'
+                '[2:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=0.35[m];'
+                '[m][v1]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[md][v2]amix=inputs=2:normalize=0,'
+                f'afade=t=out:st={TOT - 1.2:.2f}:d=1.2[a]', '-map', '0:v', '-map', '[a]']
+    else:
+        cmd += ['-ss', str(canzone.INIZIO), '-i', canzone.FILE, '-map', '0:v', '-map', '1:a', '-af', f'afade=t=out:st={TOT - 1.2:.2f}:d=1.2']
+    cmd += ['-t', f'{TOT:.3f}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out_mp4]
+    subprocess.run(cmd, check=True); os.remove(tmp_mp4)
+
+if __name__ == '__main__':
+    if '--veloce' in sys.argv: E.VELOCE['attivo'] = True; sys.argv.remove('--veloce')
+    J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 else None
+    ep = json.load(open(J)); scene = E.scene_da_json(ep); T = tempfile.mkdtemp()
+    if VOCI: VOCI = E.prepara_voci(scene, VOCI, os.path.join(T, 'voci')); E.adatta_battute(scene, VOCI)
+    t = 0.0
+    for s in scene:
+        s['_t0'] = t; s['_dur'] = s['battute'] * E.BAR; t += s['_dur']
+        if s.get('_voce'): s['_bocche'] = bocche(s['_voce'], s['_t0'] + E.attacco(), T)
+    voce = E.voce_unica(scene, VOCI, os.path.join(T, 'voci.mp3')) if VOCI else None
+    testata = f"AL BANCONE DI BRONCO · EP. {ep['numero']}"
+    if ep.get('saga'): testata += f" · PARTE {ep['saga']['parte']}/{ep['saga']['di']}"
+    render_video(scene, os.path.join(T, 'ep0.mp4'), testata, ep.get('avvento'), voce)
+    E.mixa_effetti(os.path.join(T, 'ep0.mp4'), E.effetti(scene), os.path.join(T, 'ep.mp4'))
+    subprocess.run(['python3', os.path.join(REPO, 'sitcom', 'sigla', 'sigla.py'), '--accoda', os.path.join(T, 'ep.mp4'), os.path.join(T, 'full.mp4')], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(T, 'full.mp4'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', OUT], check=True)
+    print(OUT)
