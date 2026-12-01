@@ -1,0 +1,28 @@
+{
+ "numero": 20,
+ "titolo": "🎄 -23 a Natale · La crociera di Geremia",
+ "data": "2026-12-02",
+ "saga": {"titolo": "La crociera di Geremia", "parte": 5, "di": 5},
+ "avvento": 2,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Ho pagato tutta la crociera... e siamo al BAR?!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Sorpresa! La nave non è mai partita: era il mio sgabello a dondolo con l'onda incorporata!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "E il mare? E il vento? E il buffet a peso?!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Il mare? Il lavandino. Il vento? Il ventilatore. Il buffet? Le noccioline del bancone!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Allora tutti i soldi che ho pagato a bordo li rivoglio INDIETRO!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Troppo tardi: li hai messi tutti nel barattolo delle mance!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E a te, 'na crociera ar bancone te basterebbe? Sì o no, scrivilo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 2 del calendario dell'Avvento di Bronco: -23 a Natale!\nHa pagato tutta la crociera... ma la nave non è mai partita 🚢🪑\n\nAL BANCONE DI BRONCO 🍸 Ep. 20 · La crociera di Geremia (parte 5 di 5, FINALE)\nIeri il salvagente a lamentele l'ha riportato a bordo. Oggi la verità: il mare era il lavandino, il vento il ventilatore e la nave lo sgabello a dondolo di Bartolomeo.\n\nE a te, una crociera al bancone basterebbe? Sì o no, scrivilo qui 👇\n\nAnche tu hai un amico che paga tutto pur di non spendere niente, come Geremia? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 3 con una saga nuova 🎁\n\n☕ Ultimi giorni per averla a Natale: la tazza di Bronco, 19,90 € con spedizione gratis, ordina entro il 6/12 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #natale #crociera #cartonianimati #comicità #marconicreation"
+}
