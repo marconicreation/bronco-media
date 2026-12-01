@@ -116,8 +116,8 @@ def sottotitoli(img, t, PAROLE):
     d = ImageDraw.Draw(img); rnd = random.Random(int(t * FPS))
     for a, b, gruppo, idx, u in PAROLE:
         if not (a <= t < b): continue
-        sp = 44; fs0 = font(100); sz = [fs0.getbbox(w)[2] for w in gruppo]; tot = sum(sz) + sp * (len(gruppo) - 1)
-        k = 1.0 if tot < 900 else 900 / tot
+        sp = 44; fs0 = font(100); sz = [fs0.getbbox(w)[2] for w in gruppo]; tot = sum(sz) + sp * (len(gruppo) - 1) + 0.18 * max(sz)
+        k = 1.0 if tot < 1000 else 1000 / tot
         fs, fa = font(int(100 * k)), font(int(118 * k))
         pop = min(1, (t - a) / 0.08); fa = font(int(118 * k * (0.85 + 0.15 * pop)))
         ff = [fa if j == idx else fs for j in range(len(gruppo))]
