@@ -88,6 +88,12 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   Traccia: 1) la crociera "gratis" e la prima sorpresa a pagamento; 2) a bordo si paga anche l'aria di mare, invenzione di Bartolomeo; 3) il buffet a pagamento a peso;
   4) Geremia prova a scendere a nuoto per non pagare lo sbarco; 5) finale: si scopre che la nave non è mai partita, era tutto al bancone di Bronco. Sciabadù.
   Le parti del 1/12 e 2/12 hanno anche "avvento" (casella 1 e 2). Le saghe di dicembre quindi slittano: 3-7/12, 8-12/12, 13-17/12, 18-21/12 (4 parti), poi il finale di Natale 22-24/12.
+- SAGA 3 (Robi ha scelto la A il 2/12): "Il regalo perfetto per chi ha tutto", 5 parti dal 3/12 al 7/12, caselle dell'Avvento 3-7.
+  Geremia deve fare un regalo a chi ha già tutto ma non vuole spendere; ogni parte Bartolomeo inventa un regalo assurdo "perfetto" che si rivolta contro (ricetta Ep. 8/9).
+  Traccia: 1) Geremia scopre che deve fare un regalo (giovedì 3/12: dentro anche il GIOCO DELLA SETTIMANA, il nome della macchina che incarta i regali da sola);
+  2) la macchina che incarta i regali da sola incarta anche Geremia; 3) il regalo riciclato col radar anti-riciclo; 4) il biglietto d'auguri a gettoni;
+  5) finale: il regalo perfetto per chi ha tutto è... niente, in una scatola bellissima, e Geremia si tiene la scatola. Protagonista a rotazione, tormentoni solo ogni tanto.
+  Nel messaggio serale del 6/12 (parte 4) o 7/12 (parte 5) proponi a Robi 2 idee per la saga dell'8-12/12 (una sul cenone).
 
 ## RITMO E MUSICA dal 20/11 (Robi 19/11: "a tempo con la musica, ogni due battute per fotogramma", niente sgranature, musica meno ritmata)
 - Musica (Robi 19/11 sera): "Torso Stufo", la canzone di Robi (sitcom/musica/torso_stufo.m4a, sua, niente diritti), 110 bpm, 1 battuta = 2,18 s,
