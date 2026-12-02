@@ -1,0 +1,27 @@
+{
+ "numero": 21,
+ "titolo": "🎄 -22 a Natale · Il regalo perfetto per chi ha tutto",
+ "data": "2026-12-03",
+ "saga": {"titolo": "Il regalo perfetto per chi ha tutto", "parte": 1, "di": 5},
+ "avvento": 3,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_invenzione.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Ecco l'Incartatutto: incarta i regali da sola!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Regali?! Chi ha parlato di REGALI? Io non ne faccio!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Tuo cugino ti ha già mandato il suo pacco. Adesso tocca a te ricambiare!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Ma mio cugino ha già TUTTO! Che gli regalo, un'altra cosa che ha già?", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Tranquillo: con l'Incartatutto basta la carta. Il regalo dentro è facoltativo!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, a chi c'ha già tutto, che je regali? Dimmelo nei commenti!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 3 del calendario dell'Avvento di Bronco: -22 a Natale!\nL'Incartatutto: la macchina che incarta i regali da sola... anche quelli che non ci sono 🎁🤖\n\nAL BANCONE DI BRONCO 🍸 Ep. 21 · Il regalo perfetto per chi ha tutto (parte 1 di 5)\nGeremia scopre che deve ricambiare un regalo a chi ha già tutto, ma non vuole spendere niente. Bartolomeo ha la soluzione... o quasi.\n\nE tu, a chi ha già tutto, cosa regali? Dimmelo nei commenti 👇\n\n🎲 Il gioco della settimana è chiuso: la macchina che incarta i regali da sola si chiama \"l'Incartatutto\". Lunedì un nuovo gioco!\n\nAnche tu hai un parente che ha già tutto e ti fa impazzire coi regali? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 4 🎄\n\n☕ Ultimi giorni per averla a Natale: la tazza di Bartolomeo, 19,90 € con spedizione gratis, ordina entro il 6/12 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regalidinatale #natale #cartonianimati #comicità #marconicreation"
+}
