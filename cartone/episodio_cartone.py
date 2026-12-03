@@ -6,6 +6,10 @@ DAVANTI al corpo, scritte stile TikTok in Luckiest Guy, stesse voci/effetti/canz
 Uso (stesso giro della routine):
   python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce ep.json        -> battute da registrare (NN.mp3)
   python3 cartone/episodio_cartone.py --veloce ep.json uscita.mp4 cartella_voci
+Giorni SENZA VOCI (Robi 3/12/2026, risparmio crediti ElevenLabs):
+  python3 cartone/episodio_cartone.py --veloce --senza-voci ep.json uscita.mp4
+  niente ElevenLabs: le scritte Luckiest Guy restano (a tempo di lettura), la bocca si muove mentre compaiono le parole,
+  sotto c'e' la canzone; le voci fisse gia' registrate ("Vai col tango!", "Sciabadu'!") si sentono lo stesso (non costano).
 Set: Bronco da solo dietro al bancone (bar.png); Geremia e Bartolomeo dal lato clienti (clienti.png, controcampo).
 Rhubarb (gratis, licenza MIT) si scarica da solo in /tmp/rhubarb se manca."""
 import sys, os, json, math, random, subprocess, tempfile, zipfile, urllib.request, shutil
@@ -41,6 +45,21 @@ def rhubarb():
     zipfile.ZipFile(z).extractall('/tmp/rhubarb')
     p = '/tmp/rhubarb/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb'; os.chmod(p, 0o755)
     return p
+def lettura(testo):
+    """Secondi per leggere la battuta a schermo (scritte a gruppi di 3 parole), senza voce."""
+    return max(1.8, min(6.5, 0.6 + 0.38 * len(testo.split())))
+def bocche_finte(s):
+    """Bocca che si muove parola per parola mentre compaiono le scritte (giorni senza voci)."""
+    rnd = random.Random(s['testo']); parole = s['testo'].split()
+    a, b = s['_t0'] + 0.12, s['_t0'] + s['_dur'] - 0.35; pesi = [len(w) + 2 for w in parole]; tot = sum(pesi); t = a; out = []
+    for p in pesi:
+        fine = t + (b - a) * p / tot; u = t
+        while u < fine - 0.07:
+            d = min(rnd.uniform(0.07, 0.12), fine - 0.06 - u)
+            if d <= 0.02: break
+            out.append((u, u + d, rnd.choice((1, 2, 3, 4, 5, 6, 3, 2)))); u += d
+        out.append((u, fine, 9)); t = fine
+    return out
 def bocche(mp3, t0, tmp):
     """[(inizio, fine, numero testa)] in secondi assoluti (t0 = quando parte la voce)."""
     wav = os.path.join(tmp, os.path.basename(mp3) + '.wav'); js = wav + '.json'
@@ -234,13 +253,21 @@ def render_video(scene, out_mp4, testata, avvento, voce):
 
 if __name__ == '__main__':
     if '--veloce' in sys.argv: E.VELOCE['attivo'] = True; sys.argv.remove('--veloce')
-    J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 else None
+    SENZA = '--senza-voci' in sys.argv
+    if SENZA: sys.argv.remove('--senza-voci')
+    J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 and not SENZA else None
     ep = json.load(open(J)); scene = E.scene_da_json(ep); T = tempfile.mkdtemp()
-    if VOCI: VOCI = E.prepara_voci(scene, VOCI, os.path.join(T, 'voci')); E.adatta_battute(scene, VOCI)
+    if SENZA:   # solo le voci fisse gia' registrate (gratis); le altre battute si leggono
+        VOCI = E.prepara_voci(scene, os.path.join(T, 'vuota'), os.path.join(T, 'voci'), avvisa=False); E.adatta_battute(scene, VOCI)
+        for s in scene:
+            if s['chi'] in E.VOCI_ID and s['testo'] and not s.get('_voce') and s.get('parla', 1) != []:
+                s['battute'] = lettura(s['testo']) / E.BAR; s['_finta'] = True
+    elif VOCI: VOCI = E.prepara_voci(scene, VOCI, os.path.join(T, 'voci')); E.adatta_battute(scene, VOCI)
     t = 0.0
     for s in scene:
         s['_t0'] = t; s['_dur'] = s['battute'] * E.BAR; t += s['_dur']
         if s.get('_voce'): s['_bocche'] = bocche(s['_voce'], s['_t0'] + E.attacco(), T)
+        elif s.get('_finta'): s['_bocche'] = bocche_finte(s)
     voce = E.voce_unica(scene, VOCI, os.path.join(T, 'voci.mp3')) if VOCI else None
     testata = f"AL BANCONE DI BRONCO · EP. {ep['numero']}"
     if ep.get('saga'): testata += f" · PARTE {ep['saga']['parte']}/{ep['saga']['di']}"
