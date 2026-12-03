@@ -1,0 +1,25 @@
+{
+ "numero": 22,
+ "titolo": "🎄 -21 a Natale · Il regalo perfetto per chi ha tutto",
+ "data": "2026-12-04",
+ "saga": {"titolo": "Il regalo perfetto per chi ha tutto", "parte": 2, "di": 5},
+ "avvento": 4,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Aiuto! L'Incartatutto ha incartato ME!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Funziona! Adesso il regalo per tuo cugino sei tu, col fiocco!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Un regalo che non mi costa niente... quasi quasi mi piace!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, un Geremia incartato sotto l'albero lo vorresti? Scrivilo qui sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 4 del calendario dell'Avvento di Bronco: -21 a Natale!\nL'Incartatutto incarta i regali da solo... e anche chi li deve fare 🎁🐒\n\nAL BANCONE DI BRONCO 🍸 Ep. 22 · Il regalo perfetto per chi ha tutto (parte 2 di 5)\nIeri Bartolomeo ha presentato l'Incartatutto. Oggi la macchina parte da sola e incarta Geremia, fiocco compreso. E lui pensa: un regalo che non costa niente...\n\nE tu, un Geremia incartato sotto l'albero lo vorresti? Scrivilo qui 👇\n\nAnche tu hai un amico che farebbe di tutto pur di non spendere per un regalo? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 5 🎄\n\n☕ Ultimi giorni per averla a Natale: la tazza di Geremia, 19,90 € con spedizione gratis, ordina entro il 6/12 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regalidinatale #natale #cartonianimati #comicità #marconicreation"
+}
