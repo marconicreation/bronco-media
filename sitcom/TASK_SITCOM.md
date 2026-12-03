@@ -10,6 +10,41 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > AGGIORNAMENTO 20/11/2026 (Robi: "voci ogni giorno"): se il messaggio della routine dice "montala con bash sitcom/monta.sh",
 > è il testo vecchio. Vale il punto 4 qui sotto: pupazzi di plastilina + voci ElevenLabs con sitcom/ritagli/episodio_pupazzi.py.
 
+> RISPARMIO VOCI (Robi 3/12/2026, "1 assolutamente"): VALE PRIMA DI TUTTO IL RESTO DEL PUNTO 4.
+> Il 3/12 restavano 3.282 crediti ElevenLabs su 38.777; il piano Starter si rinnova da solo domenica 20/12 alle 10:41 (Robi 3/12: "lo lascio").
+> Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
+> dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
+
+## CREDITI VOCE FINO AL 20/12 (Robi sì 3/12/2026)
+D = data della puntata (domani). Prima di scrivere il copione decidi se è un giorno CON o SENZA voci:
+1. SENZA VOCI se vale anche una sola di queste:
+   - D è un giorno DISPARI fino al 19/12 compreso (5, 7, 9 ... 19 dicembre);
+   - ElevenLabs account_get_usage dice tier "free", oppure status diverso da "active" (rinnovo non andato a buon fine);
+   - crediti rimasti (character_limit - character_count) < caratteri delle battute da registrare + 150 di scorta;
+   - ElevenLabs non risponde nella sessione.
+   ATTENZIONE: se l'account risultasse sul piano gratuito, NON usare i suoi crediti: le voci fatte col piano gratuito
+   NON si possono usare a scopo commerciale (pagina di aiuto ElevenLabs, verificato 20/11). In quel caso tutte le puntate senza voci e avvisa Robi.
+2. CON VOCI solo nei giorni PARI fino al 20/12 compreso (4, 6, 8 ... 20 dicembre: 9 puntate, ~360 crediti l'una).
+   - Prima di registrare chiama account_get_usage e scrivi nel messaggio a Robi quanti crediti restano.
+   - Al massimo 4 battute da registrare (le voci fisse "Vai col tango!" e "Sciabadù!" non contano: sono gratis)
+     e al massimo 300 caratteri in tutto (somma dei testi stampati da --battute). Se sei sopra, accorcia o togli battute PRIMA di registrare.
+   - Una chiamata per battuta, mai ripetere. Se una voce fallisce, quella puntata si monta SENZA voci (niente secondi tentativi).
+3. PUNTATE PIÙ CORTE (fino al 20/12): aggancio + 4-5 battute di dialogo al massimo (prima erano 6-7), una sola reazione muta "...".
+   Battute brevi: max ~70 caratteri l'una. La domanda secca di Bronco in chiusura resta (nei giorni senza voci è solo scritta).
+4. MONTAGGIO SENZA VOCI (non costa nulla):
+   python3 cartone/episodio_cartone.py --veloce --senza-voci sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4
+   Le battute escono come scritte Luckiest Guy (bianche, contorno nero, parola gialla a tempo), la bocca si muove mentre compaiono,
+   ogni scena dura il tempo di leggerla, sotto c'è la canzone di Robi, restano effetti, risate e sigla.
+   Nel json metti "voci": false. Nel messaggio serale a Robi scrivi "puntata senza voci (giorno di risparmio)".
+   Controlla 4 fotogrammi (devono avere le scritte) e il volume (solo musica: mean_volume intorno a -20 dB, mai -91).
+5. NIENTE ALTRI CONSUMI ElevenLabs (spot, storie, effetti, prove) fino al 20/12 senza un sì esplicito di Robi.
+6. DAL 21/12 (dopo il rinnovo automatico del 20/12): se account_get_usage dice "starter", "active" e crediti ricaricati,
+   si torna alle voci OGNI GIORNO con le regole normali del punto 4 (max ~500 crediti a puntata, sempre la scorta di 150).
+   Se il rinnovo non c'è stato, resta tutto SENZA voci e avvisa Robi.
+7. ROBI VIA DALL'11 AL 24/12: la routine va avanti DA SOLA. Manda lo stesso il copione la sera, ma non aspetta risposte:
+   la puntata esce comunque alle 13. Se qualcosa va storto (voce, cartone, push), usa la riserva senza voci o a pupazzi
+   e pubblica lo stesso; mai saltare un giorno. Nessuna spesa nuova in quei giorni.
+
 ## Routine serale (prepara la puntata di DOMANI)
 1. add_repo marconicreation/bronco-media (push), git clone, cd bronco-media. D = data di DOMANI (Europe/Rome).
 2. Cerca in sitcom/episodi/ un epNN.json con "data" = D. Se c'è ed esiste epNN.mp4, vai al punto 6.
@@ -28,8 +63,8 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
       prompt = "[tono in inglese] testo" (es. "[angry, shouting] ...", "[dreamy, excited] ...", "[dry, deadpan] ...").
       UNA chiamata per battuta, mai ripetere (ogni chiamata costa crediti). Aspetta con creative_get_flow_run_status
       e scarica l'mp3 dall'url del risultato: curl -sL -o /tmp/voci_epNN/NN.mp3 "URL". Le voci NON vanno nel repo.
-      Costo atteso: circa 400-500 crediti a puntata. Budget ElevenLabs (Robi sì 22/11): tutti i 38.777 crediti del piano Starter al mese
-      (reset il 20 del mese), cioè circa 850 al giorno per tutto. Se una puntata supererebbe 600 crediti, accorcia le battute.
+      SUPERATO dal 3/12: vale "CREDITI VOCE FINO AL 20/12" (fino al 20/12 giorni pari con voci, max 4 battute e 300 caratteri; giorni dispari senza voci).
+      Dal 21/12 torna il budget normale: 38.777 crediti al mese (reset il 20), 400-500 a puntata, mai oltre 600.
    c) CARTONE ANIMATO 2D (Robi 1/12/2026 "si fa il cartone animato"): dal 2/12 le puntate si montano a cartone, non più a pupazzi:
       python3 cartone/episodio_cartone.py --veloce sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN   (circa 8-12 minuti)
       (prima: pip install opencv-python-headless scipy; Rhubarb per le bocche si scarica da solo in /tmp/rhubarb)
@@ -40,8 +75,8 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
       (ffmpeg -i video -af volumedetect -f null - : mean_volume intorno a -17 dB, mai -91 = muto).
    Effetti comici e risate finte (Robi 20/11) li mette lo script da solo dalla libreria sitcom/ritagli/effetti/ (gratis, niente da generare):
    swoosh sugli stacchi, boing sull'invenzione, colpo quando Geremia urla, cassa sui soldi, grilli sul "...", risate dopo Bronco e dopo il tormentone del protagonista (Sciabadù o Vai col tango, se c'è).
-   e) Se ElevenLabs non è disponibile nella sessione o le voci falliscono: monta la puntata con i pupazzi SENZA voci
-      (stesso comando con --veloce, senza l'ultima cartella), pubblicala lo stesso e avvisa Robi.
+   e) Se ElevenLabs non è disponibile nella sessione o le voci falliscono: monta la puntata a cartone SENZA voci
+      (cartone/episodio_cartone.py --veloce --senza-voci, vedi "CREDITI VOCE FINO AL 20/12"), pubblicala lo stesso e avvisa Robi.
    Nel json "voci": true. Le pose ("img") servono solo per capire chi parla (bronco_/geremia_/bartolomeo_...) o il campo "chi";
    trio_bancone = inquadratura dei tre; "..." = reazione muta; "saga" e "avvento" funzionano come prima (cartello finale e bollino).
 4b. Reel di prova (vedi CAMPAGNA), stesse voci: python3 sitcom/ritagli/episodio_pupazzi.py --veloce --prova sitcom/episodi/epNN.json sitcom/episodi/epNN_prova.mp4 /tmp/voci_epNN
@@ -148,7 +183,7 @@ Piano: https://claude.ai/artifact/8myW2xrNwV9LwKERX8T81E
 3. ARCO DI NATALE nelle didascalie: fino al 6/12 la riga del link è la TAZZA ("ultimi giorni per riceverla a Natale" dal 28/11);
    dal 7/12 al 24/12 è il REGALO "il cocktail col tuo nome: arriva per email, va bene anche all'ultimo minuto".
    27/11 puntata speciale "Black Friday al bancone" (Geremia vuole lo sconto sul caffè; satira generica, niente marchi né cifre).
-4. VOCI: dal 22/11 tutte le puntate hanno le voci fisse (punto 4 della routine serale).
+4. VOCI: dal 22/11 al 3/12 tutte le puntate avevano le voci. Dal 4/12 al 20/12 un giorno sì e uno no, dal 21/12 di nuovo ogni giorno (vedi "CREDITI VOCE FINO AL 20/12").
 
 ## REGOLE (scelte di Robi, da rispettare sempre)
 - Personaggi: BARTOLOMEO (vecchio cavallo inventore sognatore, fan di Bronco, storpia le parole), GEREMIA (vecchio scimpanzé arrabbiato e tirchio,

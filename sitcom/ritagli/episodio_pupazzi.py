@@ -70,7 +70,7 @@ def da_registrare(scene):
     return [(i, s['chi'], VOCI_ID[s['chi']], s['testo']) for i, s in enumerate(scene)
             if s['chi'] in VOCI_ID and s['testo'] and not s.get('fissa') and s.get('parla', 1) != []]
 
-def prepara_voci(scene, cartella, out):
+def prepara_voci(scene, cartella, out, avvisa=True):
     """Copia le voci in out/: fisse da voci_fisse/, le altre ripulite dai silenzi (e accelerate se oltre 8 s)."""
     os.makedirs(out, exist_ok=True); manca = []; servono = {r[0] for r in da_registrare(scene)}
     pulisci = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse'
@@ -89,7 +89,7 @@ def prepara_voci(scene, cartella, out):
         d = durata(tmp); vel = min(1.25, d / 8.0) if d > 8.0 else 1.0
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp, '-af', f'atempo={vel:.3f}', '-b:a', '128k', dst], check=True)
         os.remove(tmp); s['_voce'] = dst
-    if manca: print('ATTENZIONE: mancano le voci delle scene', manca, file=sys.stderr)
+    if manca and avvisa: print('ATTENZIONE: mancano le voci delle scene', manca, file=sys.stderr)
     return out
 
 def durata(f):

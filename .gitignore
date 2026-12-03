@@ -1,1 +1,3 @@
 fonts/Pricedown*
+__pycache__/
+*.pyc

@@ -36,3 +36,15 @@ resta solo come riserva negli script. Le tazze già in vendita restano com'erano
 Dal 1/12/2026 (scelta di Robi) "Sciabadù!" di Bartolomeo, "Oro!" di Geremia e
 "Vai col tango!" di Bronco NON sono più regole fisse: si usano solo ogni tanto,
 e solo dal personaggio protagonista della puntata o del video.
+
+## 6. Crediti voce ElevenLabs (dal 3/12/2026, scelta di Robi)
+Il 3/12 restavano pochi crediti. Fino al 20/12 la puntata ha le voci solo nei giorni
+pari (max 4 battute, max 300 caratteri, mai sotto 150 crediti di scorta) ed è più
+corta; nei giorni dispari è SENZA voci (solo scritte Luckiest Guy + musica). Il piano
+Starter si rinnova da solo il 20/12 (Robi lo tiene): dal 21/12 voci di nuovo ogni giorno.
+Mai usare crediti del piano gratuito (non ha licenza commerciale).
+Dettagli in `sitcom/TASK_SITCOM.md`, sezione "CREDITI VOCE FINO AL 20/12".
+
+## 7. Robi via dall'11 al 24/12/2026
+Le routine vanno avanti da sole: non aspettano le sue risposte, non saltano giorni
+(se qualcosa si rompe usano la riserva e pubblicano lo stesso) e non fanno spese nuove.
