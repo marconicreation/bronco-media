@@ -39,7 +39,7 @@ e solo dal personaggio protagonista della puntata o del video.
 
 ## 6. Crediti voce ElevenLabs (dal 3/12/2026, scelta di Robi)
 Il 3/12 restavano pochi crediti. Fino al 20/12 la puntata ha le voci solo nei giorni
-pari (max 4 battute, max 300 caratteri, mai sotto 150 crediti di scorta) ed è più
+pari (max 4 battute, max 300 caratteri, mai sotto 500 crediti di scorta: regola di Robi del 4/12) ed è più
 corta; nei giorni dispari è SENZA voci (solo scritte Luckiest Guy + musica). Il piano
 Starter si rinnova da solo il 20/12 (Robi lo tiene): dal 21/12 voci di nuovo ogni giorno.
 Mai usare crediti del piano gratuito (non ha licenza commerciale).
