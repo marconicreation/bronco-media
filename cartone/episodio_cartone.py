@@ -19,6 +19,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'ritagli')); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'musica'))
 import rig
 import episodio_pupazzi as E
+import ospiti_bosco as OB
+# OSPITI DAL BOSCO (Robi 4/12/2026): Torso, Stufo e Penta (cartoni di Robi) entrano uno alla volta. Hanno un'inquadratura tutta loro
+# (sfondo lato clienti, senza Geremia e Bartolomeo); Stufo, una volta entrato, resta a svolazzare sopra i clienti.
+OSPITI = set(E.OSPITI); PARLANO = set(E.VOCI_ID) | OSPITI
+# posizioni nell'inquadratura dell'ospite (scala 1080) e punto da inquadrare nel primo piano
+OSP_POS = {'TORSO': dict(x=430, y=1000, r=255), 'PENTA': dict(x=540, y=985, h=330), 'STUFO': dict(x=540, y=720, r=125)}
+OSP_FUOCO = {'TORSO': (610, 830), 'PENTA': (540, 760), 'STUFO': (540, 720)}
+OSP_BOCCA = {1: 0, 2: 1, 3: 1, 4: 2, 5: 1, 6: 1, 7: 1, 8: 2, 9: 0, 10: 0, 11: 2, 12: 0}
 
 S = rig.S; W, H = int(1080 * S), int(1920 * S); FPS = 24
 FONT = os.path.join(REPO, 'fonts', 'LuckiestGuy-Regular.ttf')
@@ -91,6 +99,10 @@ def regia(scene):
     for i, s in enumerate(scene):
         t0, d, chi, testo = s['_t0'], s['_dur'], s['chi'], s.get('testo') or ''
         if chi == 'CARTELLO': out.append((t0, 'CARTELLO', None, None)); continue
+        if chi in OSPITI:
+            out.append((t0, 'OSPITE', 'WIDE', chi))
+            if d > 1.6: out.append((t0 + min(1.0, d * 0.4), 'OSPITE', 'CU', chi))
+            continue
         if chi in ('BRONCO', 'TRIO'):
             if s.get('tango') or chi == 'TRIO': out.append((t0, 'BANCO', 'WIDE', 'BRONCO')); continue
             if s.get('parla') == []: out.append((t0, 'BANCO', 'CU', 'BRONCO')); continue
@@ -119,7 +131,7 @@ def parole_a_tempo(scene):
     for s in scene:
         cues = [c for c in s.get('_bocche', []) if c[2] != 9]
         testo = (s.get('testo') or '').split()
-        if not cues or not testo or s['chi'] not in E.VOCI_ID: continue
+        if not cues or not testo or s['chi'] not in PARLANO: continue
         a, b = cues[0][0], cues[-1][1]; pesi = [len(w) + 2 for w in testo]; tot = sum(pesi); t = a; tempi = []
         for p in pesi: tempi.append((t, t + (b - a) * p / tot)); t += (b - a) * p / tot
         u = urla(s['testo'])
@@ -171,6 +183,12 @@ def stato(chi, t, scene, gesti, tango_t):
     fase = {'BRONCO': 0.0, 'GEREMIA': 1.1, 'BARTOLOMEO': 2.0}[chi]
     if ((t + fase) % 3.1) < 0.13: return 10, False, gesto_al(chi, t, gesti)
     return 9, False, gesto_al(chi, t, gesti)
+def bocca_ospite(chi, t, scene):
+    for s in scene:
+        if s['chi'] == chi:
+            for a, b, v in s.get('_bocche', []):
+                if a <= t < b: return v
+    return 9
 def gesto_al(chi, t, gesti):
     gD = gS = 0.0
     for c, a, b, lato, amax in gesti:
@@ -198,6 +216,7 @@ def render_video(scene, out_mp4, testata, avvento, voce):
     fin = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_bocche') and not s.get('finale')]
     tango_t = [(fin[-1]['_bocche'][-1][1] + 0.2, fin[-1]['_bocche'][-1][1] + 2.2)] if fin else []
     TOT = sum(s['_dur'] for s in scene); N = int(round(TOT * FPS))
+    stufo_dal = next((s['_t0'] + s['_dur'] for s in scene if s['chi'] == 'STUFO'), None)
     cartello_bg = Image.open(os.path.join(HERE, 'bronco', 'bar.png')).convert('RGB').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
     cartello_bg = Image.blend(cartello_bg, Image.new('RGB', cartello_bg.size, (40, 22, 12)), 0.4)
     tmp_mp4 = out_mp4 + '.video.mp4'
@@ -217,8 +236,23 @@ def render_video(scene, out_mp4, testata, avvento, voce):
             if s.get('sotto'): d.multiline_text((540, 1180), s['sotto'], font=font(70), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=12)
             scritta(d, (540, 1790), '@marconicreation', font(52), (255, 230, 190), 5)
             testata_e_bollino(img, testata, avvento)
+        elif set_ == 'OSPITE':
+            bg, fg, ytop = SET['CLIENTI']; c = bg.copy(); P = OSP_POS[chi_q]; k = rig.S
+            b = OSP_BOCCA.get(bocca_ospite(chi_q, t, scene), 0); occ = ((t + 0.7) % 3.3) >= 0.13
+            if chi_q == 'STUFO': OB.stufo(c, P['x'] * k, P['y'] * k, P['r'] * k, t, bocca=b, occhi=occ)
+            elif chi_q == 'TORSO': OB.torso(c, P['x'] * k, P['y'] * k, P['r'] * k, t, bocca=b, occhi=occ)
+            else: OB.penta(c, P['x'] * k, P['y'] * k, P['h'] * k, t, bocca=b, occhi=occ, gesto=1.0 if b else 0.0)
+            c.alpha_composite(fg, (0, ytop), (0, ytop))
+            z, fx, fy = (1.12, 540, 900) if tipo == 'WIDE' else (1.42,) + OSP_FUOCO[chi_q]
+            cw, ch = W / z, H / z
+            x0 = max(0, min(W - cw, fx * S - cw / 2)); y0 = max(0, min(H - ch, fy * S - ch / 2))
+            img = c.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).convert('RGB').resize((1080, 1920), Image.LANCZOS)
+            testata_e_bollino(img, testata, avvento)
+            sottotitoli(img, t, PAROLE)
         else:
             bg, fg, ytop = SET[set_]; c = bg.copy()
+            if set_ == 'CLIENTI' and stufo_dal is not None and t >= stufo_dal:   # Stufo, entrato, svolazza sopra i clienti
+                OB.stufo(c, 540 * S, (420 + math.sin(t * 0.9) * 20) * S, 80 * S, t, bocca=0, occhi=((t + 0.7) % 3.3) >= 0.13)
             for chi in (('BRONCO',) if set_ == 'BANCO' else ('GEREMIA', 'BARTOLOMEO')):
                 v, parla, g = stato(chi, t, scene, GESTI, tango_t)
                 rig.disegna(c, chi, POS[chi][0], POS[chi][1], t, testa=v, parla=parla, gesto=g)
@@ -260,9 +294,12 @@ if __name__ == '__main__':
     if SENZA:   # solo le voci fisse gia' registrate (gratis); le altre battute si leggono
         VOCI = E.prepara_voci(scene, os.path.join(T, 'vuota'), os.path.join(T, 'voci'), avvisa=False); E.adatta_battute(scene, VOCI)
         for s in scene:
-            if s['chi'] in E.VOCI_ID and s['testo'] and not s.get('_voce') and s.get('parla', 1) != []:
+            if s['chi'] in PARLANO and s['testo'] and not s.get('_voce') and s.get('parla', 1) != []:
                 s['battute'] = lettura(s['testo']) / E.BAR; s['_finta'] = True
     elif VOCI: VOCI = E.prepara_voci(scene, VOCI, os.path.join(T, 'voci')); E.adatta_battute(scene, VOCI)
+    for s in scene:   # Torso e Penta senza voce (o Stufo senza file): parlano a scritte, a tempo di lettura
+        if s['chi'] in OSPITI and s['testo'] and not s.get('_voce') and s.get('parla', 1) != []:
+            s['battute'] = lettura(s['testo']) / E.BAR; s['_finta'] = True
     t = 0.0
     for s in scene:
         s['_t0'] = t; s['_dur'] = s['battute'] * E.BAR; t += s['_dur']
