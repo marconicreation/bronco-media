@@ -1,0 +1,17 @@
+# Pillole TikTok (dal 4/12/2026)
+
+Perché: su TikTok i video corti rendono di più (spot tazza Bronco 9 s del 30/11: 246 visualizzazioni e
+6 follower; le puntate da 45-75 s vengono guardate in media 3-6 s).
+
+Cosa: ogni sera alle 20:30 esce su TikTok una "pillola" di 9-18 s: il botta e risposta finale di una
+puntata già uscita (niente sigla, niente domanda di Bronco), con il titolo grande in alto in Luckiest Guy.
+Costo: zero crediti voce (audio già fatto), ~4 crediti Make al giorno, Zernio gratis (post illimitati).
+
+- `tiktok/clip.py` taglia le clip (tempi e titoli nel dizionario CLIP) in `tiktok/clip/`.
+- `tiktok/calendario.py` scrive `tiktok/calendario_clip.json` (data, didascalia, link del video).
+- I record sono nel data store Make 233472 con chiave `clip-AAAA-MM-GG`; lo scenario Make 8975031
+  "Pillola TikTok 20:30" pubblica quella del giorno via Zernio ed esito in `tiktok_clip_ultimo`.
+- Calendario caricato fino al 24/12 (Ep. 2-22, una al giorno). Se non c'è il record del giorno, non esce nulla.
+- I video sono letti dal ramo `claude/project-thread-i302fl`: NON cancellarlo finché le pillole girano.
+
+Per aggiungere giorni: aggiungi la clip in CLIP, la riga in PIANO, rilancia i due script, carica i record.
