@@ -45,6 +45,30 @@ D = data della puntata (domani). Prima di scrivere il copione decidi se è un gi
    la puntata esce comunque alle 13. Se qualcosa va storto (voce, cartone, push), usa la riserva senza voci o a pupazzi
    e pubblica lo stesso; mai saltare un giorno. Nessuna spesa nuova in quei giorni.
 
+## OSPITI DAL BOSCO: Torso, Stufo e lo strano Penta (Robi 4/12/2026)
+Sono i personaggi dei vecchi cartoni di Robi ("Le avventure di Torso e Stufo (e lo strano Penta)"), disegnati da codice
+in cartone/ospiti_bosco.py. Torso = orso marrone tondo, Stufo = uccello grigio brontolone con ali a nuvola,
+Penta = alieno verde con testa a pentagono che ha sempre il pentolino sul fuoco.
+REGOLE DI ROBI ("falli entrare uno alla volta con una battuta, senza presentare niente"):
+1. Un solo ospite per puntata, UNA sola battuta sua. Niente cartello, niente presentazione da parte di Bronco:
+   è l'ospite che si presenta da solo con una scusa (es. Stufo: "Sono Stufo, passavo di qui e sono già stufo";
+   Torso: "Sono Torso, vi serve una mano? Io ho due zampe"; Penta: "Sono Penta, posso usare il fornello? Ho lasciato il pentolino sul fuoco").
+   I tre del bar possono reagire con una battuta, ma la puntata resta su di loro.
+2. CALENDARIO DEI PRIMI INGRESSI: Stufo nella puntata del 6/12 (giorno CON voci), Torso il 9/12, Penta il 12/12.
+   Dopo il primo ingresso possono tornare ogni tanto (al massimo uno per puntata, non più di 2 volte a settimana in tutto).
+3. NEL JSON la scena dell'ospite è come le altre: {"chi": "STUFO", "testo": "..."} (oppure "TORSO", "PENTA").
+   Facoltativo "voce_vecchia": "<nome file senza .mp3>" per usare una voce vera di Robi da cartone/ospiti_bosco/voci/
+   (gratis; il testo deve essere quello del file: penta_tornare_pianeta, penta_pentolino_fuoco, penta_ecco_astronave,
+   torso_darti_una_mano, stufo_pentola_spaghetti, stufo_cosa_ci_devi_tornare). Il montaggio gli dà un'inquadratura
+   sua (larga + primo piano se la battuta è lunga); dopo il suo ingresso Stufo resta a svolazzare sopra il bancone.
+4. VOCI: STUFO parla con la voce "Stufo" creata da Robi (voice_id C9GmiDAGXGwAGhpBY66r, già nel codice), modello eleven_v4,
+   testo preceduto da "[stridulo, brontolone] ". Solo nei giorni CON voci e dentro il limite di 4 battute / 300 caratteri
+   e la scorta di 500 crediti. TORSO e PENTA non hanno voce IA: parlano a scritte Luckiest Guy (bocca finta) oppure con "voce_vecchia".
+   Nei giorni SENZA voci anche Stufo parla a scritte (o con una sua voce_vecchia).
+5. RISERVA: la riserva a pupazzi (sitcom/ritagli) NON sa disegnare gli ospiti. Se il cartone si rompe in una puntata con ospite,
+   la riserva è il cartone --senza-voci; se si rompe anche quello, togli la scena dell'ospite e usa i pupazzi.
+6. Nel messaggio serale a Robi scrivi chi è l'ospite e la sua battuta.
+
 ## Routine serale (prepara la puntata di DOMANI)
 1. add_repo marconicreation/bronco-media (push), git clone, cd bronco-media. D = data di DOMANI (Europe/Rome).
 2. Cerca in sitcom/episodi/ un epNN.json con "data" = D. Se c'è ed esiste epNN.mp4, vai al punto 6.

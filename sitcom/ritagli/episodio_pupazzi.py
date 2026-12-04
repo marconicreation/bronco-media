@@ -21,6 +21,13 @@ BAR = 240 / 110
 # 24/11/2026 Robi: Bronco passa alla voce "Bronco cagnolone" (Voice Design, profonda e simpatica, non leccaculo)
 VOCI_ID = {'BRONCO': 'xHMnzwnNGu6rNUfNTXmY', 'GEREMIA': 'DQrAbk5JYQkfbsD7QZ8f', 'BARTOLOMEO': 'Gq5e8oJrkKsAeJRonm7y'}
 FISSE = os.path.join(HERE, 'voci_fisse')
+# OSPITI DAL BOSCO (Robi 4/12/2026): Torso, Stufo e lo strano Penta, dai cartoni di Robi di 10 anni fa. Solo nel CARTONE 2D.
+# Stufo ha la sua voce ElevenLabs (creata da Robi, "voce caratteristica a cui sono legato"): eleven_v4, prompt "[stridulo, brontolone] ...".
+# Torso e Penta non hanno voce ElevenLabs: parlano solo a scritte (bocca a tempo di lettura) o con le voci vecchie di Robi
+# ("voce_vecchia" nel json = nome di un file in cartone/ospiti_bosco/voci/, gratis).
+OSPITI_VOCI = {'STUFO': 'C9GmiDAGXGwAGhpBY66r'}
+OSPITI = ('STUFO', 'TORSO', 'PENTA')
+VOCI_VECCHIE = os.path.join(os.path.dirname(SITCOM), 'cartone', 'ospiti_bosco', 'voci')
 # "Vai col tango!" registrato una volta per voce: se manca il file della voce attuale, la routine lo registra come le altre battute
 TANGO = f"bronco_vai_col_tango_{VOCI_ID['BRONCO']}.mp3"
 EFFETTI = os.path.join(HERE, 'effetti')   # libreria suoni comici ElevenLabs (Robi 20/11: "vai"), generata una volta sola
@@ -44,6 +51,7 @@ def scene_da_json(ep):
     for sc in ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']:
         chi = chi_di(sc); testo = (sc.get('testo') or '').strip()
         s = {'chi': chi, 'testo': testo, 'battute': sc.get('battute', 2)}
+        if sc.get('voce_vecchia'): s['fissa'] = os.path.join(VOCI_VECCHIE, sc['voce_vecchia'] + '.mp3')
         if chi == 'TRIO':
             if VELOCE['attivo']: continue
             s['testo'] = ''
@@ -67,8 +75,9 @@ def scene_da_json(ep):
 
 def da_registrare(scene):
     """[(numero file, chi, voice_id, testo)] delle battute che servono (niente mute, trio, cartelli e voci fisse)."""
-    return [(i, s['chi'], VOCI_ID[s['chi']], s['testo']) for i, s in enumerate(scene)
-            if s['chi'] in VOCI_ID and s['testo'] and not s.get('fissa') and s.get('parla', 1) != []]
+    tutte = {**VOCI_ID, **OSPITI_VOCI}
+    return [(i, s['chi'], tutte[s['chi']], s['testo']) for i, s in enumerate(scene)
+            if s['chi'] in tutte and s['testo'] and not s.get('fissa') and s.get('parla', 1) != []]
 
 def prepara_voci(scene, cartella, out, avvisa=True):
     """Copia le voci in out/: fisse da voci_fisse/, le altre ripulite dai silenzi (e accelerate se oltre 8 s)."""
