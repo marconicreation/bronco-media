@@ -20,7 +20,7 @@ D = data della puntata (domani). Prima di scrivere il copione decidi se è un gi
 1. SENZA VOCI se vale anche una sola di queste:
    - D è un giorno DISPARI fino al 19/12 compreso (5, 7, 9 ... 19 dicembre);
    - ElevenLabs account_get_usage dice tier "free", oppure status diverso da "active" (rinnovo non andato a buon fine);
-   - crediti rimasti (character_limit - character_count) < caratteri delle battute da registrare + 150 di scorta;
+   - crediti rimasti (character_limit - character_count) < caratteri delle battute da registrare + 500 di scorta (Robi 4/12: almeno 500 crediti sempre da parte);
    - ElevenLabs non risponde nella sessione.
    ATTENZIONE: se l'account risultasse sul piano gratuito, NON usare i suoi crediti: le voci fatte col piano gratuito
    NON si possono usare a scopo commerciale (pagina di aiuto ElevenLabs, verificato 20/11). In quel caso tutte le puntate senza voci e avvisa Robi.
@@ -39,7 +39,7 @@ D = data della puntata (domani). Prima di scrivere il copione decidi se è un gi
    Controlla 4 fotogrammi (devono avere le scritte) e il volume (solo musica: mean_volume intorno a -20 dB, mai -91).
 5. NIENTE ALTRI CONSUMI ElevenLabs (spot, storie, effetti, prove) fino al 20/12 senza un sì esplicito di Robi.
 6. DAL 21/12 (dopo il rinnovo automatico del 20/12): se account_get_usage dice "starter", "active" e crediti ricaricati,
-   si torna alle voci OGNI GIORNO con le regole normali del punto 4 (max ~500 crediti a puntata, sempre la scorta di 150).
+   si torna alle voci OGNI GIORNO con le regole normali del punto 4 (max ~500 crediti a puntata, sempre la scorta di 500).
    Se il rinnovo non c'è stato, resta tutto SENZA voci e avvisa Robi.
 7. ROBI VIA DALL'11 AL 24/12: la routine va avanti DA SOLA. Manda lo stesso il copione la sera, ma non aspetta risposte:
    la puntata esce comunque alle 13. Se qualcosa va storto (voce, cartone, push), usa la riserva senza voci o a pupazzi
