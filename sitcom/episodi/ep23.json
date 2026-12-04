@@ -1,0 +1,26 @@
+{
+ "numero": 23,
+ "titolo": "🎄 -20 a Natale · Il regalo perfetto per chi ha tutto",
+ "data": "2026-12-05",
+ "saga": {"titolo": "Il regalo perfetto per chi ha tutto", "parte": 3, "di": 5},
+ "avvento": 5,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Bip bip! Er radar anti-riciclo punta... sul mio bancone!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Il radar anti-riciclo! Suona se il regalo l'avevi già ricevuto tu!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Il panettone di mio cugino lo ridò a lui. Tanto non suona, vero?", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Suona! E suona anche sugli addobbi di Bronco: sono del secolo scorso!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, un regalo riciclato l'hai mai fatto? Sì o no, scrivilo!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 5 del calendario dell'Avvento di Bronco: -20 a Natale!\nIl radar anti-riciclo: suona se il regalo l'avevi già ricevuto tu 📡🎁\n\nAL BANCONE DI BRONCO 🍸 Ep. 23 · Il regalo perfetto per chi ha tutto (parte 3 di 5)\nGeremia vuole riciclare il panettone del cugino e ridarlo proprio a lui. Ma il nuovo radar di Bartolomeo suona... e non solo per Geremia: anche gli addobbi di Bronco hanno qualche anno di troppo.\n\nE tu, un regalo riciclato l'hai mai fatto? Sì o no, scrivilo qui 👇\n\nAnche tu conosci qualcuno che ricicla i regali da anni? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 6 🎄\n\n☕ Regala la tazza di Bronco: 19,90 € con spedizione gratis, ordina entro il 6/12 per averla a Natale 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regaliriciclati #natale #cartonianimati #comicità #marconicreation"
+}

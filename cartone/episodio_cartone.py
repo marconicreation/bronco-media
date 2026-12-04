@@ -233,7 +233,11 @@ def render_video(scene, out_mp4, testata, avvento, voce):
             img = cartello_bg.copy(); d = ImageDraw.Draw(img); u = t - ts
             e = min(1, u / 0.35); dy = int((1 - e) ** 2 * -300)
             d.multiline_text((540, 820 + dy), '\n'.join(s['righe']), font=font(150), fill=GIALLO, anchor='mm', align='center', stroke_width=12, stroke_fill='black', spacing=10)
-            if s.get('sotto'): d.multiline_text((540, 1180), s['sotto'], font=font(70), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=12)
+            if s.get('sotto'):
+                # rimpicciolisce la scritta finche' la riga piu' lunga sta nei 1000 px (titoli di saga lunghi)
+                fz = 70
+                while fz > 40 and max(d.textlength(r, font=font(fz)) for r in s['sotto'].split('\n')) + 14 > 1000: fz -= 2
+                d.multiline_text((540, 1180), s['sotto'], font=font(fz), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=12)
             scritta(d, (540, 1790), '@marconicreation', font(52), (255, 230, 190), 5)
             testata_e_bollino(img, testata, avvento)
         elif set_ == 'OSPITE':
