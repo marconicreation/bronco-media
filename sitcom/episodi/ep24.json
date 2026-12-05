@@ -1,0 +1,25 @@
+{
+ "numero": 24,
+ "titolo": "🎄 -19 a Natale · Il regalo perfetto per chi ha tutto",
+ "data": "2026-12-06",
+ "saga": {"titolo": "Il regalo perfetto per chi ha tutto", "parte": 4, "di": 5},
+ "avvento": 6,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il biglietto d'auguri a gettoni: più paghi, più ti vuole bene!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Un gettone solo. Dice: ciao. Per mio cugino è anche troppo!", "battute": 2},
+  {"chi": "STUFO", "testo": "Sono Stufo, passavo di qui... e sono già stufo di 'sto biglietto!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, quanti gettoni ce metti pe' n'augurio? Scrivilo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "🎄 Casella 6 del calendario dell'Avvento di Bronco: -19 a Natale!\nIl biglietto d'auguri a gettoni: più paghi, più ti vuole bene 💌🪙\n\nAL BANCONE DI BRONCO 🍸 Ep. 24 · Il regalo perfetto per chi ha tutto (parte 4 di 5)\nBartolomeo inventa il biglietto che diventa affettuoso a ogni gettone. Geremia ne mette uno solo e il biglietto dice soltanto \"ciao\". E al bancone arriva un ospite inatteso, già stufo di tutto...\n\nE tu, quanti gettoni ci metti per un augurio? Scrivilo qui 👇\n\nAnche tu hai un amico che fa gli auguri col minimo sindacale? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 7 e arriva il finale 🎄\n\n☕ Ultimo giorno per averla a Natale: la tazza di Bartolomeo, 19,90 € con spedizione gratis, ordina entro oggi 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #bigliettidauguri #natale #cartonianimati #comicità #marconicreation"
+}
