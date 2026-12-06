@@ -157,8 +157,8 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   Geremia organizza il cenone di Natale per tutti i parenti ma vuole spendere zero; ogni parte Bartolomeo inventa un aggeggio assurdo per risparmiare che si rivolta contro (ricetta Ep. 8/9).
   Traccia: 1) Geremia scopre che il cenone tocca a lui: la tovaglia che allunga il tavolo (si allunga fino in strada);
   2) il conta-parenti: conta quanti ne arrivano... e ne trova sempre uno in più; 3) la pentola che moltiplica gli avanzi (moltiplica anche le lamentele);
-  4) il menù a lamentele: più i parenti brontolano, meno si mangia (12/12: entra PENTA col pentolino sul fuoco);
-  5) finale: il cenone a costo zero si fa al bancone di Bronco e paga... Geremia lo stesso, ma il caffè è offerto. Protagonista a rotazione, tormentoni solo ogni tanto.
+  4) il menù a lamentele: più i parenti brontolano, meno si mangia;
+  5) finale: il cenone a costo zero si fa al bancone di Bronco e paga... Geremia lo stesso, ma il caffè è offerto (12/12: entra PENTA col pentolino sul fuoco). Protagonista a rotazione, tormentoni solo ogni tanto.
   Satira solo su prezzi e caro vita, niente cifre precise. Nel messaggio serale del 12/12 (parte 5) proponi 2 idee per la saga del 13-17/12 (Robi è via: se non risponde entro le 21 del 12/12 scegli tu la prima).
 
 ## RITMO E MUSICA dal 20/11 (Robi 19/11: "a tempo con la musica, ogni due battute per fotogramma", niente sgranature, musica meno ritmata)
