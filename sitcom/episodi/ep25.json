@@ -1,0 +1,27 @@
+{
+ "numero": 25,
+ "titolo": "🎄 -18 a Natale · Il regalo perfetto per chi ha tutto",
+ "data": "2026-12-07",
+ "saga": {"titolo": "Il regalo perfetto per chi ha tutto", "parte": 5, "di": 5},
+ "avvento": 7,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Regalo il NIENTE! E la scatola me la tengo IO!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Il regalo per chi ha tutto? Il niente! In una scatola bellissima!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Il niente costa zero! È il regalo più bello che abbia mai fatto!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Però la scatola è così bella... che costa più di tutto il resto!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Allora la scatola resta a me. A mio cugino spedisco solo il niente!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, er niente in un pacco lo apriresti contento? Dimmelo qua sotto!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "Regalo il NIENTE! E la scatola me la tengo IO! 📦😤\n🎄 Casella 7 del calendario dell'Avvento di Bronco: -18 a Natale!\n\n🎲 GIOCO DELLA SETTIMANA: Bartolomeo cerca il nome per la sua prossima invenzione, la pentola che moltiplica gli avanzi del cenone. Scrivetelo nei commenti: il più divertente entra nella puntata di giovedì!\n\nAL BANCONE DI BRONCO 🍸 Ep. 25 · Il regalo perfetto per chi ha tutto (parte 5 di 5, FINALE)\nIl regalo perfetto per chi ha già tutto? Il niente, in una scatola bellissima. Geremia è felicissimo: costa zero! Ma la scatola è così bella che alla fine se la tiene lui... e al cugino spedisce solo il niente.\n\nE tu, il niente in un pacco lo apriresti contento? Dimmelo qui 👇\n\nAnche tu hai un amico che regala solo la confezione? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 8 e comincia una saga nuova, il cenone a costo zero 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regalidinatale #natale #cartonianimati #comicità #marconicreation"
+}
