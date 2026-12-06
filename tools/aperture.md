@@ -15,3 +15,10 @@ Skip IG nelle parti centrali della saga 79-88%: le parti 3-5 tengono meno della 
 FB: ogni Reel ~120-250 view (distribuzione base), tempo medio 1-3 s (obiettivo >3 s: mancato, solo le puntate arrivano a 3 s).
 PROVA Reel FB 18:00 con battuta in apertura: media ~190 view contro ~128 della settimana prima (+50%). Diventa regola.
 Conclusione: le view arrivano, i follower no. Proposta a Robi: piccola promozione a pagamento di prova (serve il suo sì).
+
+## Settimana 30/11-6/12 (misura domenica 6/12)
+Follower: IG 3 (-1), FB 7 (=), TikTok 13 (6 il 2/12, 13 il 4/12). Totale 23, obiettivo 40 entro il 9/12: lontano. TikTok porta quasi tutta la crescita (pillole serali corte).
+View IG a puntata: 111, 25, 114, 129, 163, 11 (Ep. 23 del 5/12, ancora fresca) = media 92 (era 47: quasi il doppio). Migliore: Ep. 22 Incartatutto parte 2, 163 view, skip 45%.
+Skip IG puntate 40-58% (era 79-88%): il cartone 2D e l'Avvento tengono di più. Spot tazze IG 7-26 view, skip 75-80%.
+FB: 22 Reel, 45-234 view (media ~180), nessuno sopra 1000 (obiettivo mancato). Interazioni FB 1-4 a Reel.
+Conclusione: puntate IG raddoppiate, follower IG/FB fermi; TikTok cresce coi video corti. Proposta per 7-13/12: le clip corte delle 20:30 anche su Reel IG (serve il sì di Robi).
