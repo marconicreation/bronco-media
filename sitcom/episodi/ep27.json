@@ -1,0 +1,26 @@
+{
+ "numero": 27,
+ "titolo": "🎄 -16 a Natale · Il cenone a costo zero",
+ "data": "2026-12-09",
+ "saga": {"titolo": "Il cenone a costo zero", "parte": 2, "di": 5},
+ "avvento": 9,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il conta-parenti! Ne conta sempre uno in più!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Uno in più?! Allora io mi tolgo dal conto e ceno qui da Bronco!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ho ricontato tre volte... e quello in più è appena entrato!", "battute": 2},
+  {"chi": "TORSO", "testo": "Sono Torso, passavo di qui. Serve una mano? Io ho due zampe!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E da te, chi è er parente che s'aggiunge sempre? Scrivilo sotto!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "Il conta-parenti: ne conta sempre uno in più 🧮👨‍👩‍👧‍👦\n🎄 Casella 9 del calendario dell'Avvento di Bronco: -16 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 27 · Il cenone a costo zero (parte 2 di 5)\nGeremia vuole sapere quanti parenti arrivano al cenone per spendere il meno possibile. Bartolomeo inventa il conta-parenti, ma ne trova sempre uno in più... e dalla porta entra un orso che offre una mano. Riuscirà Geremia a sfamarli tutti a costo zero?\n\nE da te, chi è il parente che si aggiunge sempre all'ultimo? Scrivilo qui 👇\n\nAnche tu hai uno zio che al cenone porta sempre un ospite a sorpresa? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 10 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #cenonedinatale #parenti #natale #cartonianimati #marconicreation"
+}
