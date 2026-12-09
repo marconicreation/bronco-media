@@ -1,0 +1,25 @@
+{
+ "numero": 28,
+ "titolo": "🎄 -15 a Natale · Il cenone a costo zero",
+ "data": "2026-12-10",
+ "saga": {"titolo": "Il cenone a costo zero", "parte": 3, "di": 5},
+ "avvento": 10,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Gli avanzi raddoppiano... e i parenti brontolano il DOPPIO!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "La pentola del bis! Metti dentro un avanzo e ne escono due!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Cenone gratis! Ma adesso anche la pentola brontola come me!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Tu l'avanzi der cenone li magni er giorno dopo? Sì o no!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "La pentola del bis: metti un avanzo e ne escono due 🍲✌️\n🎄 Casella 10 del calendario dell'Avvento di Bronco: -15 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 28 · Il cenone a costo zero (parte 3 di 5)\nGeremia ha contato i parenti e ora deve sfamarli spendendo zero. Bartolomeo inventa la pentola del bis, che raddoppia gli avanzi... ma raddoppia anche le lamentele, e adesso brontola anche lei. Cosa ci sarà nel menù del cenone?\n\nE tu, gli avanzi del cenone li mangi il giorno dopo? Sì o no, scrivilo qui 👇\n\nAnche tu hai un parente che si lamenta del cenone ma fa il bis? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 11 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #cenonedinatale #avanzi #parenti #cartonianimati #marconicreation"
+}
