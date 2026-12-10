@@ -1,0 +1,26 @@
+{
+ "numero": 29,
+ "titolo": "🎄 -14 a Natale · Il cenone a costo zero",
+ "data": "2026-12-11",
+ "saga": {"titolo": "Il cenone a costo zero", "parte": 4, "di": 5},
+ "avvento": 11,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Er menù a lamentele: chi brontola, salta 'na portata!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Il menù a lamentele! Ogni lamentela, una portata in meno!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Geniale! Coi miei parenti il cenone costa zero e dura due minuti!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Però il primo a lamentarsi sei stato tu: niente antipasto!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Ar cenone tuo chi se lamenta de più? Scrivi chi è!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "Il menù a lamentele: chi brontola salta una portata 🍽️😤\n🎄 Casella 11 del calendario dell'Avvento di Bronco: -14 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 29 · Il cenone a costo zero (parte 4 di 5)\nLa pentola del bis raddoppiava gli avanzi ma anche le lamentele. Allora Bartolomeo inventa il menù a lamentele: più i parenti brontolano, meno si mangia. Geremia è felicissimo... finché non scopre chi si è lamentato per primo. Domani il gran finale: chi paga il cenone?\n\nE al tuo cenone chi si lamenta di più? Scrivilo qui 👇\n\nAnche tu hai un parente che brontola tra una portata e l'altra? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 12 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #cenonedinatale #parenti #natale #cartonianimati #marconicreation"
+}
