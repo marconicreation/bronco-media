@@ -161,6 +161,13 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   5) finale: il cenone a costo zero si fa al bancone di Bronco e paga... Geremia lo stesso, ma il caffè è offerto (12/12: entra PENTA col pentolino sul fuoco). Protagonista a rotazione, tormentoni solo ogni tanto.
   Satira solo su prezzi e caro vita, niente cifre precise. Nel messaggio serale del 12/12 (parte 5) proponi 2 idee per la saga del 13-17/12 (Robi è via: se non risponde entro le 21 del 12/12 scegli tu la prima).
 
+- SAGA 5 (13-17/12, caselle dell'Avvento 13-17): proposte a Robi l'11/12 sera. Se entro le 21 del 12/12 Robi non sceglie, vale la A.
+  A) "L'albero di Natale a costo zero": Geremia deve fare albero e addobbi spendendo zero; ogni parte un aggeggio di Bartolomeo che si rivolta contro (ricetta Ep. 8/9).
+     Traccia: 1) l'albero che si addobba da solo (addobba anche Geremia); 2) le lucine a manovella (per accenderle bisogna girare tutta la notte);
+     3) le palline riciclate che rotolano via e tornano col conto; 4) il puntale che canta più forte quanto meno hai speso; 5) finale: l'albero più bello è quello del bancone di Bronco, e Geremia ci appende la sua lista dei regali vuota.
+  B) "La corsa ai regali dell'ultimo minuto": Geremia nei negozi affollati, la coda, il pacco, il biglietto; ogni parte un'invenzione salta-coda di Bartolomeo che si rivolta contro.
+  Satira solo su prezzi e caro vita, niente cifre, protagonista a rotazione, tormentoni solo ogni tanto. Il 13/12 è un giorno SENZA voci.
+
 ## RITMO E MUSICA dal 20/11 (Robi 19/11: "a tempo con la musica, ogni due battute per fotogramma", niente sgranature, musica meno ritmata)
 - Musica (Robi 19/11 sera): "Torso Stufo", la canzone di Robi (sitcom/musica/torso_stufo.m4a, sua, niente diritti), 110 bpm, 1 battuta = 2,18 s,
   presa dalla battuta 14 (30,55 s) dove è già piena. Suona continua sotto puntata + sigla (monta.sh lo fa da solo). Parametri in sitcom/musica/canzone.py.
