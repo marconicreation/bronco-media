@@ -1,0 +1,27 @@
+{
+ "numero": 30,
+ "titolo": "🎄 -13 a Natale · Il cenone a costo zero",
+ "data": "2026-12-12",
+ "saga": {"titolo": "Il cenone a costo zero", "parte": 5, "di": 5},
+ "avvento": 12,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il conto che si divide da solo: tutto a chi organizza!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Cenone al bancone a costo zero... e il conto arriva a ME?!", "battute": 2},
+  {"chi": "PENTA", "voce_vecchia": "penta_pentolino_fuoco", "testo": "Ho lasciato il pentolino sul fuoco!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Diviso in parti giuste: metà a te... e l'altra metà anche!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Er caffè l'offro io. E ar cenone tuo chi paga? Dimmelo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il conto che si divide da solo: e finisce tutto a chi organizza 🧾😱\n🎄 Casella 12 del calendario dell'Avvento di Bronco: -13 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 30 · Il cenone a costo zero (parte 5 di 5, FINALE)\nDopo tovaglie, conta-parenti, pentole e menù a lamentele, il cenone si fa al bancone di Bronco. Bartolomeo inventa il conto che si divide da solo... in parti giustissime, tutte per Geremia. E al bancone spunta un ospite verde col pentolino sul fuoco. Almeno il caffè è offerto!\n\nE al tuo cenone chi paga il conto? Dimmelo qui 👇\n\nAnche tu hai un amico che organizza tutto e poi paga per tutti? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 13 e parte una storia nuova 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #cenonedinatale #conto #natale #cartonianimati #marconicreation"
+}
