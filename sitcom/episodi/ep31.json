@@ -1,0 +1,26 @@
+{
+ "numero": 31,
+ "titolo": "🎄 -12 a Natale · L'albero di Natale a costo zero",
+ "data": "2026-12-13",
+ "saga": {"titolo": "L'albero di Natale a costo zero", "parte": 1, "di": 5},
+ "avvento": 13,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Albero e addobbi? Io spendo ZERO!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "L'albero che si addobba da solo! Niente palline da comprare!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Gratis? Accendilo subito, prima che diventi a pagamento!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Però addobba tutto quello che trova... anche chi gli sta vicino!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E da te l'albero è vero o finto? Rispondi in una parola!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "Albero e addobbi a costo zero? Geremia ci prova 🎄😤\n🎄 Casella 13 del calendario dell'Avvento di Bronco: -12 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 31 · L'albero di Natale a costo zero (parte 1 di 5)\nStoria nuova! Geremia deve fare l'albero di Natale ma non vuole spendere niente. Bartolomeo inventa l'albero che si addobba da solo: niente palline da comprare... peccato che addobbi anche chi gli sta troppo vicino. Che fine farà Geremia?\n\nE da te l'albero è vero o finto? Rispondi in una parola 👇\n\nAnche tu hai un amico che a Natale vuole spendere zero? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 14 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #alberodinatale #addobbi #natale #cartonianimati #marconicreation"
+}
