@@ -1,0 +1,25 @@
+{
+ "numero": 32,
+ "titolo": "🎄 -11 a Natale · L'albero di Natale a costo zero",
+ "data": "2026-12-14",
+ "saga": {"titolo": "L'albero di Natale a costo zero", "parte": 2, "di": 5},
+ "avvento": 14,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Lucine a manovella? Qui ce vole la palestra!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Lucine a manovella: niente bolletta, giri e si accendono!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Ho girato tutta la notte... e si è acceso solo il mal di schiena!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, a girà la manovella, quanto resisti? Scrivilo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Le lucine di Natale a manovella: niente bolletta, ma che fatica 🎄💪\n🎲 GIOCO DELLA SETTIMANA: Bartolomeo cerca il nome per la sua prossima invenzione, la stella da puntale che si accende con gli auguri. Scrivetelo nei commenti: il più divertente entra nella puntata di giovedì!\n🎄 Casella 14 del calendario dell'Avvento di Bronco: -11 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 32 · L'albero di Natale a costo zero (parte 2 di 5)\nL'albero che si addobba da solo ha addobbato anche Geremia. Ora Bartolomeo inventa le lucine a manovella: niente bolletta, basta girare... tutta la notte. E se Geremia si ferma?\n\nE tu, a girare la manovella, quanto resisti? Scrivilo qui 👇\n\nAnche tu hai un amico che pur di risparmiare fa la fatica doppia? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 15 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #lucinedinatale #bollette #natale #cartonianimati #marconicreation"
+}
