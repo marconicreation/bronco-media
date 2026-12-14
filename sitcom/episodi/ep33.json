@@ -1,0 +1,26 @@
+{
+ "numero": 33,
+ "titolo": "🎄 -10 a Natale · L'albero di Natale a costo zero",
+ "data": "2026-12-15",
+ "saga": {"titolo": "L'albero di Natale a costo zero", "parte": 3, "di": 5},
+ "avvento": 15,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Palline riciclate: se rotolano via, tornano da sole!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Riciclate? Allora sono gratis! Dammene una scatola intera!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Tornano tutte... ognuna col suo scontrino attaccato!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Il conto è più alto dell'albero! Riportatele via!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te le palline vecchie le ricicli o le butti? Rispondi qui sotto!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "Palline di Natale riciclate: rotolano via e tornano da sole... col conto 🎄🧾\n🎄 Casella 15 del calendario dell'Avvento di Bronco: -10 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 33 · L'albero di Natale a costo zero (parte 3 di 5)\nDopo l'albero che si addobba da solo e le lucine a manovella, Bartolomeo inventa le palline riciclate: se rotolano via tornano a casa da sole. Peccato che ognuna torni con il suo scontrino. Come farà Geremia a salvare l'albero senza spendere?\n\nE tu le palline vecchie le ricicli o le butti? Rispondi qui 👇\n\nAnche tu hai un amico che compra solo quello che costa zero... e poi paga il doppio? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 16 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #pallinedinatale #riciclo #natale #cartonianimati #marconicreation"
+}
