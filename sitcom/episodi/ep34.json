@@ -1,0 +1,25 @@
+{
+ "numero": 34,
+ "titolo": "🎄 -9 a Natale · L'albero di Natale a costo zero",
+ "data": "2026-12-16",
+ "saga": {"titolo": "L'albero di Natale a costo zero", "parte": 4, "di": 5},
+ "avvento": 16,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Spegnetelo! Più risparmio, più strilla!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "È il puntale canterino: meno spendi, più forte canta!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Si zittisce solo se compri un regalo... anche piccolo!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te, pe' fallo sta' zitto, che regalo je compravi? Dimmelo nei commenti!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il puntale che canta più forte quanto meno spendi: Geremia non dorme più 🎄🎶\n🎄 Casella 16 del calendario dell'Avvento di Bronco: -9 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 34 · L'albero di Natale a costo zero (parte 4 di 5)\nDopo le palline riciclate tornate col conto, Bartolomeo inventa il puntale canterino: meno spendi, più forte canta. Geremia ha speso zero... e il puntale non smette più. Per farlo tacere c'è un solo modo: comprare un regalo. Ce la farà Geremia?\n\nE tu, per farlo stare zitto, che regalo compreresti? Dimmelo qui 👇\n\nAnche tu hai un amico che pur di non spendere sopporta qualsiasi cosa? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 17 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #alberodinatale #risparmio #natale #cartonianimati #marconicreation"
+}
