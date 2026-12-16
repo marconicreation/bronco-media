@@ -1,0 +1,27 @@
+{
+ "numero": 35,
+ "titolo": "🎄 -8 a Natale · L'albero di Natale a costo zero",
+ "data": "2026-12-17",
+ "saga": {"titolo": "L'albero di Natale a costo zero", "parte": 5, "di": 5},
+ "avvento": 17,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "L'albero a costo zero? Ce l'avevo io, qui ar bancone!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ecco la stella Augurella: si accende solo con gli auguri!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Gli auguri non costano niente? Allora auguri a tutti!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Si è accesa! E tu cosa appendi? La lista dei regali?", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Sì, è vuota. Ma appesa all'albero fa la sua figura!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu la lista dei regali l'hai già finita? Scrivi sì o no!", "battute": 2}
+ ],
+ "voci": false,
+ "ritmo": true,
+ "didascalia": "La stella da puntale che si accende solo con gli auguri: Geremia per una volta li fa gratis 🌟🎄\n🎄 Casella 17 del calendario dell'Avvento di Bronco: -8 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 35 · L'albero di Natale a costo zero (parte 5 di 5, FINALE)\nDopo l'albero che si addobba da solo, le lucine a manovella, le palline col conto e il puntale canterino, l'albero più bello è quello del bancone di Bronco. Bartolomeo ci mette la stella Augurella, che si accende solo con gli auguri, e Geremia ci appende la sua lista dei regali... vuota.\n\nE tu la lista dei regali l'hai già finita? Scrivi sì o no 👇\n\nAnche tu hai un amico che fa gli auguri solo perché sono gratis? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 18 e parte una storia nuova 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #alberodinatale #auguri #natale #cartonianimati #marconicreation"
+}
