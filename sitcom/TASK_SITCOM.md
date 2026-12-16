@@ -168,6 +168,14 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   B) "La corsa ai regali dell'ultimo minuto": Geremia nei negozi affollati, la coda, il pacco, il biglietto; ogni parte un'invenzione salta-coda di Bartolomeo che si rivolta contro.
   Satira solo su prezzi e caro vita, niente cifre, protagonista a rotazione, tormentoni solo ogni tanto. Il 13/12 è un giorno SENZA voci.
 
+- SAGA 5 FATTA (13-17/12, scelta la A). Ep. 35 (17/12) = finale "stella Augurella" (nome inventato: nessun commento vero nel registro 266990).
+- SAGA 6 (18-21/12, 4 parti, caselle dell'Avvento 18-21): proposte a Robi il 16/12 sera. Se entro le 21 del 17/12 Robi non sceglie, vale la A.
+  A) "La corsa ai regali dell'ultimo minuto": Geremia deve comprare i regali all'ultimo ma senza spendere; ogni parte un'invenzione salta-coda di Bartolomeo che si rivolta contro (ricetta Ep. 8/9).
+     Traccia: 1) il carrello salta-coda (salta la coda... e anche la cassa: torna all'inizio); 2) il pacco che si incarta in tasca (si scarta da solo davanti a tutti, era un regalo riciclato);
+     3) il biglietto d'auguri che scrive da solo (scrive solo lamentele, con la calligrafia di Geremia); 4) finale: i negozi chiudono e il regalo dell'ultimo minuto si trova al bancone di Bronco.
+  B) "La tombola di Geremia": Geremia organizza la tombola al bar per vincere lui tutti i premi; ogni parte un aggeggio di Bartolomeo (cartelle che si segnano da sole, sacchetto dei numeri parlante, premio "a sorpresa") che si rivolta contro.
+  Il 18/12 è un giorno CON voci (pari), il 19/12 SENZA, il 20/12 CON, il 21/12 di nuovo voci (dopo il rinnovo). Poi 22-24/12 il finale di Natale in 3 parti (vedi CALENDARIO DELL'AVVENTO).
+
 ## RITMO E MUSICA dal 20/11 (Robi 19/11: "a tempo con la musica, ogni due battute per fotogramma", niente sgranature, musica meno ritmata)
 - Musica (Robi 19/11 sera): "Torso Stufo", la canzone di Robi (sitcom/musica/torso_stufo.m4a, sua, niente diritti), 110 bpm, 1 battuta = 2,18 s,
   presa dalla battuta 14 (30,55 s) dove è già piena. Suona continua sotto puntata + sigla (monta.sh lo fa da solo). Parametri in sitcom/musica/canzone.py.
