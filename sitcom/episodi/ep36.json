@@ -1,0 +1,28 @@
+{
+ "numero": 36,
+ "titolo": "🎄 -7 a Natale · La corsa ai regali dell'ultimo minuto",
+ "data": "2026-12-18",
+ "saga": {"titolo": "La corsa ai regali dell'ultimo minuto", "parte": 1, "di": 4},
+ "avvento": 18,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il carrello salta-coda! Salta tutti... e anche la cassa!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Regali all'ultimo minuto, e la coda è lunghissima!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Col mio carrello salta-coda fai un balzo e sei il primo!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "Ho saltato anche la cassa! Allora i regali sono gratis?", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "No... sei saltato in fondo alla coda. Si ricomincia!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te li fai all'ultimo minuto, i regali? Dimmelo qui sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il carrello salta-coda: salta tutta la fila... e anche la cassa 🛒💨\n🎄 Casella 18 del calendario dell'Avvento di Bronco: -7 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 36 · La corsa ai regali dell'ultimo minuto (parte 1 di 4)\nGeremia deve comprare i regali all'ultimo minuto, ma la coda è infinita. Bartolomeo inventa il carrello salta-coda: un balzo e sei il primo. Peccato che salti anche la cassa... e atterri in fondo alla fila. Riuscirà Geremia a comprare almeno un regalo?\n\nE tu, i regali li fai all'ultimo minuto? Dimmelo qui sotto 👇\n\nAnche tu hai un amico che pur di non fare la coda inventa di tutto? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 19 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regalidinatale #ultimominuto #natale #cartonianimati #marconicreation"
+}

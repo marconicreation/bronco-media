@@ -16,6 +16,10 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
 ## CREDITI VOCE FINO AL 20/12 (Robi sì 3/12/2026)
+> AGGIORNAMENTO Robi 17/12/2026 7:38 ("Puoi usarli tutti fino a sabato"): i crediti rimasti si possono usare TUTTI entro sabato 19/12.
+> Quindi le puntate del 18, 19 e 20/12 hanno TUTTE le voci (anche il 19, dispari), fino a 6 battute (~400 caratteri), senza la scorta di 500.
+> Restano valide: una chiamata per battuta, mai ripetere, mai sopra i crediti rimasti. Ep. 36 (18/12) = 6 voci, ~227 crediti, restano ~1.195.
+
 D = data della puntata (domani). Prima di scrivere il copione decidi se è un giorno CON o SENZA voci:
 1. SENZA VOCI se vale anche una sola di queste:
    - D è un giorno DISPARI fino al 19/12 compreso (5, 7, 9 ... 19 dicembre);
