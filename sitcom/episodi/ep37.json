@@ -1,0 +1,26 @@
+{
+ "numero": 37,
+ "titolo": "🎄 -6 a Natale · La corsa ai regali dell'ultimo minuto",
+ "data": "2026-12-19",
+ "saga": {"titolo": "La corsa ai regali dell'ultimo minuto", "parte": 2, "di": 4},
+ "avvento": 19,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Il pacco si è scartato da solo! Davanti a mia zia!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "È il pacco tascabile: si incarta da solo in tasca, la carta non si compra!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Gratis? Perfetto! Ci metto il regalo che lei mi ha fatto l'anno scorso.", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Ah, non te l'ho detto: se sente puzza di riciclo, si scarta da solo.", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Un regalo riciclato, tu l'hai mai fatto? Sì o no, scrivilo!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il pacco che si incarta da solo in tasca... e si scarta da solo davanti alla zia 🎁😱\n🎄 Casella 19 del calendario dell'Avvento di Bronco: -6 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 37 · La corsa ai regali dell'ultimo minuto (parte 2 di 4)\nIeri il carrello salta-coda ha fatto saltare anche la cassa. Oggi Bartolomeo inventa il pacco tascabile: si incarta da solo, niente carta da comprare. Geremia ci mette dentro un regalo riciclato... ma il pacco il riciclo lo sente, eccome. Riuscirà Geremia a farsi perdonare dalla zia?\n\nUn regalo riciclato, tu l'hai mai fatto? Sì o no, scrivilo 👇\n\nAnche tu conosci qualcuno che ricicla i regali di Natale? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 20 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regaliriciclati #regalidinatale #natale #cartonianimati #marconicreation"
+}
