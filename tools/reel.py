@@ -95,9 +95,9 @@ def scene_end(kind, dur):
             c = Image.new('RGB', (W, H), BG)
             title(c, "REGALO DI NATALE · 5 €", t, 130, mid)
             c.paste(gift, ((W - 760) // 2, 240))
-            title(c, "UN COCKTAIL COL NOME DI CHI VUOI TU", t, 1270, sm, CREAM)
+            title(c, "UN COCKTAIL COL NOME DI CHI VUOI TU", t, 1270, font(50), CREAM)
             if t > 0.5: title(c, "ORDINA DAL LINK IN BIO", t - 0.5, 1420, mid)
-            if t > 0.9: title(c, "marconicreation.vercel.app/regalo", t - 0.9, 1560, sm, 'white')
+            if t > 0.9: title(c, "marconicreation.vercel.app/regalo", t - 0.9, 1560, font(48), "white")
         else:
             title(c, "TI È PIACIUTA?", t, 900, big)
             if t > 0.5: title(c, "SEGUI BRONCO", t - 0.5, 1130, mid, 'white')
