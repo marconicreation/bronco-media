@@ -1,0 +1,26 @@
+{
+ "numero": 38,
+ "titolo": "🎄 -5 a Natale · La corsa ai regali dell'ultimo minuto",
+ "data": "2026-12-20",
+ "saga": {"titolo": "La corsa ai regali dell'ultimo minuto", "parte": 3, "di": 4},
+ "avvento": 20,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Er biglietto d'auguri ha scritto: che freddo, che prezzi, che parenti!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Il biglietto scrivauguri! Scrive da solo, la penna non si compra!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Gratis? Allora scrivi alla zia, che dopo il pacco è ancora offesa!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Ah, scrive con la tua calligrafia... e solo quello che pensi davvero.", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, negli auguri scrivi quello che pensi davvero? Sì o no!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il biglietto d'auguri che scrive da solo... ma scrive solo lamentele, con la calligrafia di Geremia ✍️😂\n🎄 Casella 20 del calendario dell'Avvento di Bronco: -5 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 38 · La corsa ai regali dell'ultimo minuto (parte 3 di 4)\nIeri il pacco tascabile si è scartato da solo davanti alla zia. Oggi Bartolomeo inventa il biglietto scrivauguri: scrive da solo, niente penna da comprare. Geremia lo usa per farsi perdonare... ma il biglietto scrive solo quello che pensi davvero. Domani il gran finale: i negozi chiudono!\n\nE tu, negli auguri scrivi quello che pensi davvero? Sì o no 👇\n\nAnche tu hai un parente che fa gli auguri lamentandosi? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 21 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #bigliettidauguri #regalidinatale #natale #cartonianimati #marconicreation"
+}
