@@ -1,0 +1,28 @@
+{
+ "numero": 39,
+ "titolo": "🎄 -4 a Natale · La corsa ai regali dell'ultimo minuto",
+ "data": "2026-12-21",
+ "saga": {"titolo": "La corsa ai regali dell'ultimo minuto", "parte": 4, "di": 4},
+ "avvento": 21,
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "L'orologio ferma-negozi! Fermi le lancette e non chiude più nessuno!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Mi mancano tutti i regali e i negozi stanno chiudendo!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Giri la rotella, le lancette si fermano e hai tutto il tempo che vuoi!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Si è fermato solo il MIO orologio! Fuori è tutto chiuso!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Tranquillo, un posto aperto c'è sempre: il bancone di Bronco!", "battute": 2},
+  {"img": "pose/bartolomeo_sciabadu.jpg", "chi": "BARTOLOMEO", "testo": "Sciabadù!", "battute": 1},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, er regalo dell'ultimo minuto l'hai trovato? Scrivi sì o no!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "L'orologio ferma-negozi: fermi le lancette e i negozi non chiudono più... o quasi ⏰🛍️\n🎄 Casella 21 del calendario dell'Avvento di Bronco: -4 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 39 · La corsa ai regali dell'ultimo minuto (parte 4 di 4, FINALE)\nIeri il biglietto scrivauguri ha scritto solo lamentele. Oggi i negozi chiudono e a Geremia mancano ancora tutti i regali. Bartolomeo inventa l'orologio ferma-negozi... ma si ferma solo quello di Geremia. Per fortuna un posto aperto c'è sempre: il bancone di Bronco!\n\nE tu, il regalo dell'ultimo minuto l'hai trovato? Scrivi sì o no 👇\n\nAnche tu hai un amico che i regali li compra quando è già tutto chiuso? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 22 e parte il finale di Natale 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #regalidinatale #ultimominuto #natale #cartonianimati #marconicreation"
+}
