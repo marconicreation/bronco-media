@@ -1,0 +1,26 @@
+{
+ "numero": 40,
+ "titolo": "🎄 -3 a Natale · Il Natale al bancone",
+ "data": "2026-12-22",
+ "saga": {"titolo": "Il Natale al bancone", "parte": 1, "di": 3},
+ "avvento": 22,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Quest'anno il Natale lo salto! Niente regali a NESSUNO!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Allora ti serve il calendario salta-Natale: strappi il venticinque e via!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Dammelo! Strappo tutto e non spendo niente fino a Capodanno!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Piano! Se strappi troppo arriva il Natale dell'anno prossimo, coi prezzi nuovi!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu, quale giorno strapperesti dal calendario? Dimmelo nei commenti!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il calendario salta-Natale: strappi il 25 e i regali non li fai più... o quasi 📅🎄\n🎄 Casella 22 del calendario dell'Avvento di Bronco: -3 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 40 · Il Natale al bancone (parte 1 di 3)\nParte il finale di Natale! Geremia ha deciso: quest'anno il Natale lo salta, così niente regali. Bartolomeo gli inventa il calendario salta-Natale... ma se strappi troppe pagine arriva il Natale dell'anno dopo, coi prezzi nuovi. E Bronco intanto ha un'idea...\n\nE tu, quale giorno strapperesti dal calendario? Dimmelo nei commenti 👇\n\nAnche tu hai un amico che a Natale vorrebbe sparire pur di non fare regali? 😂\n\nSegui @marconicreation: domani alle 13 si apre la casella 23 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #natale #regalidinatale #cartonianimati #bar #marconicreation"
+}
