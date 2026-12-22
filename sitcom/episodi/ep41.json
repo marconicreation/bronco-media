@@ -1,0 +1,26 @@
+{
+ "numero": 41,
+ "titolo": "🎄 -2 a Natale · Il Natale al bancone",
+ "data": "2026-12-23",
+ "saga": {"titolo": "Il Natale al bancone", "parte": 2, "di": 3},
+ "avvento": 23,
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Zitti tutti: sto a fà un cocktail cor nome de Geremia!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Usa il mio shaker silenzioso: agita senza rumore, così non se ne accorge!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Che confabulate? Se è un regalo per me, io non ricambio, sia chiaro!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Ops... è silenzioso, ma canta forte il nome di chi lo beve!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E er cocktail cor nome tuo, che sapore dovrebbe avé? Scrivilo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Lo shaker silenzioso: agita senza fare rumore... ma canta il nome di chi beve 🍸🎶\n🎄 Casella 23 del calendario dell'Avvento di Bronco: -2 a Natale!\n\nAL BANCONE DI BRONCO 🍸 Ep. 41 · Il Natale al bancone (parte 2 di 3)\nIeri Geremia voleva saltare il Natale per non fare regali. Oggi Bronco gli prepara di nascosto un cocktail col suo nome, e Bartolomeo gli presta lo shaker silenzioso per non farsi scoprire... peccato che canti il nome di chi lo beve! Domani, alla Vigilia, il gran finale.\n\nE il cocktail col tuo nome, che sapore dovrebbe avere? Scrivilo sotto 👇\n\nAnche tu hai un amico che dice \"io non ricambio\" prima ancora di ricevere il regalo? 😂\n\nSegui @marconicreation: domani alle 13 si apre l'ultima casella, la Vigilia 🎄\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore, va bene anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #calendariodellavvento #natale #regalidinatale #cocktail #cartonianimati #marconicreation"
+}
