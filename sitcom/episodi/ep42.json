@@ -1,0 +1,27 @@
+{
+ "numero": 42,
+ "titolo": "🎄 -1 a Natale · Il Natale al bancone",
+ "data": "2026-12-24",
+ "saga": {"titolo": "Il Natale al bancone", "parte": 3, "di": 3},
+ "avvento": 24,
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Un cocktail col MIO nome?! Io non l'ho ordinato e non pago!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "È il regalo di Bronco, nel mio bicchiere commovente: più ti emozioni, più si riempie!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Sniff... è buonissimo. Grazie, amici miei. Buon Natale, davvero.", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Ops... ti sei commosso troppo: trabocca e allaga tutto il bar!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Lo straccio lo paghi tu! E l'anno prossimo niente regali!", "battute": 2},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Hai ancora tempo: er cocktail cor nome arriva per email in poche ore. A chi lo regali?", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Un cocktail col MIO nome?! Io non l'ho ordinato e non pago! 🍸😤\n🎄 Casella 24 del calendario dell'Avvento di Bronco: è la Vigilia!\n\nAL BANCONE DI BRONCO 🍸 Ep. 42 · Il Natale al bancone (parte 3 di 3, FINALE)\nIl regalo segreto di Bronco è svelato: un cocktail col nome di Geremia, servito nel bicchiere commovente di Bartolomeo, che più ti emozioni più si riempie. Geremia si commuove per la prima volta in vita sua... e il bicchiere allaga il bar. Ma il brontolone torna subito 😂\n\nE tu, a chi lo regaleresti un cocktail col suo nome? Scrivi il nome qui sotto 👇\n\nAnche tu hai un amico come Geremia, che si commuove una volta l'anno e poi se ne pente? 😂\n\nSegui @marconicreation: buon Natale da tutto il bancone, la prossima puntata esce alle 13 🎄\n\n🎁 Hai ancora tempo: regala un cocktail inventato col nome di chi vuoi, 5 €, arriva per email in poche ore, perfetto anche all'ultimo minuto 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #vigiliadinatale #natale #regalidinatale #regaloultimominuto #cartonianimati #marconicreation"
+}
