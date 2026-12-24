@@ -7,6 +7,12 @@ DIDASCALIE m1/m2: segui SEMPRE tools/CRESCITA.md (prima riga forte, una domanda 
 (Nota 18/11: lo scenario delle 13:00 è spento, il Reel 3 non esce.)
 SABATO SERA (cioè D = domenica): il Reel 2 delle 18:00 è "IL MEGLIO DELLA SETTIMANA" fatto con tools/meglio.sh (vedi tools/CRESCITA.md, ATTRAZIONI punto 5) invece del Reel regalo.
 
+> **SPECIALE NATALE, SOLO IL 25/12/2026 (Robi 24/12): tutto a tema natalizio, SENZA pubblicità.**
+> Solo auguri da Bronco e company: niente link di vendita, niente regalo da 5 €, niente tazze/Etsy, niente "link in bio".
+> Dal 26/12 si torna alle regole normali qui sotto.
+> I due Reel del 25/12 sono GIÀ PRONTI (promo/fb/2026-12-25_1.mp4 auguri, _2.mp4 brindisi, --cta segui) e la key "next" ha già date 2026-12-25:
+> la routine della sera del 24/12 NON li rifà e NON sovrascrive la key "next".
+
 Passi (dopo aver scritto m1, m2, m3 e la citazione come da istruzioni della routine):
 1. Repo: add_repo marconicreation/bronco-media (push), git clone, cd bronco-media. D = data di DOMANI (AAAA-MM-GG).
 2. Reel 1 (mattina, battuta): scegli una posa da pose/nuove o pose/usate diversa da quelle degli ultimi giorni (guarda promo/fb/).

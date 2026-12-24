@@ -73,6 +73,13 @@ REGOLE DI ROBI ("falli entrare uno alla volta con una battuta, senza presentare 
    la riserva è il cartone --senza-voci; se si rompe anche quello, togli la scena dell'ospite e usa i pupazzi.
 6. Nel messaggio serale a Robi scrivi chi è l'ospite e la sua battuta.
 
+> **SPECIALE NATALE, SOLO IL 25/12/2026 (Robi 24/12): tutto a tema natalizio, SENZA pubblicità.**
+> Solo auguri da Bronco e company: niente link di vendita, niente regalo da 5 €, niente tazze/Etsy, niente "link in bio".
+> Dal 26/12 si torna alle regole normali qui sotto.
+> La puntata del 25/12 è GIÀ PRONTA: sitcom/episodi/ep43.json + ep43.mp4 (speciale "Buon Natale dal bancone", voci fatte, didascalia senza link).
+> La key "puntata" ha già date 2026-12-25. La routine della sera del 24/12 non scrive niente di nuovo: controlla solo che l'URL risponda 200.
+> Ep. 44 (26/12) torna normale: didascalia senza riga regalo di Natale (il Natale è passato), riga "Segui @marconicreation".
+
 ## Routine serale (prepara la puntata di DOMANI)
 1. add_repo marconicreation/bronco-media (push), git clone, cd bronco-media. D = data di DOMANI (Europe/Rome).
 2. Cerca in sitcom/episodi/ un epNN.json con "data" = D. Se c'è ed esiste epNN.mp4, vai al punto 6.
