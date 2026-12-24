@@ -1,0 +1,26 @@
+{
+ "numero": 43,
+ "titolo": "🎄 Buon Natale dal bancone",
+ "data": "2026-12-25",
+ "speciale": "natale",
+ "tipo_aggancio": "urlo",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Buon Natale? Il panettone costa più del mio cappotto!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ho inventato l'albero che fa gli auguri da solo: basta accendere le lucine!", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "E la corrente chi la paga? Spegni, è Natale anche per il contatore!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Allora gli auguri li facciamo noi, a voce. Sono gratis!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Gratis? Allora buon Natale a tutti! Ma uno solo a testa!", "battute": 2},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Buon Natale da tutto er bancone! E tu, con chi brindi oggi? Scrivilo sotto!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Buon Natale? Il panettone costa più del mio cappotto! 😤🎄\n\nAL BANCONE DI BRONCO 🍸 Speciale di Natale · Buon Natale dal bancone\nOggi niente saghe e niente conti: Bartolomeo accende l'albero che fa gli auguri da solo, Geremia lo spegne per non pagare la corrente... e alla fine gli auguri li facciamo noi, a voce, perché sono gratis 😂\n\nBronco, Bartolomeo e Geremia vi augurano un Natale sereno, con le persone a cui volete bene 🎄❤️\n\nE tu, con chi brindi oggi? Scrivilo sotto 👇\n\nAnche tu hai un Geremia a tavola che fa gli auguri solo se sono gratis? 😂\n\n#buonnatale #natale #auguri #sitcom #cartonianimati #marconicreation"
+}

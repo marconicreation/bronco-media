@@ -4,6 +4,13 @@ Tre storie al giorno su Instagram (@marconicreation, account Windsor `1784147421
 pubblicate in automatico da tre attività programmate: 13:10, 18:20, 21:00 (Europe/Rome).
 Costo zero: niente crediti Make, niente ElevenLabs. Valgono anche dall'11 al 24/12 quando Robi è via.
 
+> **SPECIALE NATALE, SOLO IL 25/12/2026 (Robi 24/12): tutto a tema natalizio, SENZA pubblicità.**
+> Solo auguri da Bronco e company: niente link di vendita, niente regalo da 5 €, niente tazze/Etsy, niente "link in bio".
+> Dal 26/12 si torna alle regole normali qui sotto.
+> - 13:10: come sempre il pezzo della puntata (Ep. 43, lo speciale di Natale), titolo "Buon Natale!" e riga "Guarda lo speciale sul profilo".
+> - 18:20: il file è GIÀ PRONTO: storie/2026-12-25_1820.jpg (trio, "Buon Natale dal bancone!"). Pubblica quello, non rifarlo.
+> - 21:00: il file è GIÀ PRONTO: storie/2026-12-25_2100.jpg ("Com'è andato il pranzo di Natale?"). Pubblica quello, non rifarlo.
+
 Regole fisse:
 - Leggi prima `CLAUDE.md`. Scritte SEMPRE in Luckiest Guy col contorno nero: usa solo `tools/storia.py`.
 - Instagram non permette da programma sondaggi, domande o link cliccabili: scrivi "Rispondi a questa storia"
