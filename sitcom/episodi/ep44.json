@@ -1,0 +1,25 @@
+{
+ "numero": 44,
+ "titolo": "Il portafoglio in letargo",
+ "data": "2026-12-26",
+ "tipo_aggancio": "assurdo",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Il portafoglio in letargo! Dopo le feste dorme fino a primavera!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Dopo le feste il mio portafoglio piange. Mi serve, subito!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Lo chiudi, sbadiglia e si riapre solo quando i prezzi tornano giù!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Si è addormentato coi soldi dentro! Bronco, il caffè oggi non lo pago!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "BARTOLOMEO", "testo": "Tranquillo, si sveglia da solo appena sente arrivare il conto!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E er tuo portafoglio, come sta dopo le feste? Scrivilo in una parola!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il portafoglio in letargo: dopo le feste dorme fino a primavera 👛😴\n\nAL BANCONE DI BRONCO 🍸 Ep. 44 · Il portafoglio in letargo\nNatale è passato e il portafoglio di Geremia piange. Bartolomeo inventa il portafoglio in letargo: lo chiudi, sbadiglia e si riapre solo quando i prezzi tornano giù. Geremia è felicissimo: coi soldi addormentati dentro, il caffè non lo paga! Peccato che il portafoglio si svegli appena sente arrivare il conto 😂\n\nE il tuo portafoglio, come sta dopo le feste? Scrivilo in una parola 👇\n\nAnche tu hai un amico come Geremia, che il portafoglio lo apre solo in primavera? 😂\n\nSegui @marconicreation: la puntata di domani esce alle 13 🍸\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #santostefano #dopofeste #carovita #cartonianimati #umorismo #marconicreation"
+}
