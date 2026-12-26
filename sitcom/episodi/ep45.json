@@ -1,0 +1,25 @@
+{
+ "numero": 45,
+ "titolo": "Il frigo contabile",
+ "data": "2026-12-27",
+ "tipo_aggancio": "urlo",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Il frigo mi chiede l'affitto per il panettone!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Ho il frigo pieno di avanzi. Voglio sapere quanto valgono!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ecco il frigo contabile: ogni volta che lo apri, fa i conti!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Fa i conti a me! Mi fa pagare il posto per ogni fetta avanzata!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Tranquillo, se finisci gli avanzi stasera, lo sfratto è gratis!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E te, che c'hai ancora in frigo dalle feste? Dimmelo nei commenti!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Il frigo mi chiede l'affitto per il panettone! 🧊🍰\n\nAL BANCONE DI BRONCO 🍸 Ep. 45 · Il frigo contabile\nDopo le feste il frigo di Geremia è pieno di avanzi e lui vuole sapere quanto valgono. Bartolomeo inventa il frigo contabile: ogni volta che lo apri, fa i conti. Peccato che li faccia a Geremia: gli chiede l'affitto per ogni fetta avanzata 😂\n\nE tu, cosa hai ancora in frigo dalle feste? Dimmelo nei commenti 👇\n\nSegui @marconicreation: la puntata di domani esce alle 13 🍸\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #avanzi #dopofeste #carovita #cartonianimati #umorismo #marconicreation"
+}
