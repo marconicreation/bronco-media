@@ -7,7 +7,7 @@
 # Da ogni puntata prende i primi 3,4 s (l'"aggancio", la battuta più forte), con la scritta "IL MEGLIO DELLA SETTIMANA" in alto.
 set -euo pipefail
 OUT=$1; END=$2; shift 2
-R="$(cd "$(dirname "$0")/.." && pwd)"; FONT="$R/Bangers-Regular.ttf"
+R="$(cd "$(dirname "$0")/.." && pwd)"; FONT="$R/fonts/LuckiestGuy-Regular.ttf"
 T=$(mktemp -d); i=0; LIST="$T/list.txt"
 for EP in "$@"; do
   i=$((i+1))
