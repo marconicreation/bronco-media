@@ -1,0 +1,25 @@
+{
+ "numero": 46,
+ "titolo": "La sveglia dei buoni propositi",
+ "data": "2026-12-28",
+ "tipo_aggancio": "bronco",
+ "protagonista": "BRONCO",
+ "aggancio": {
+  "img": "pose/bronco_papillon.jpg",
+  "chi": "BRONCO",
+  "testo": "Buoni propositi pe' l'anno novo? Qui se pagano!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Il mio proposito per l'anno nuovo: non pagare più niente a nessuno!", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Ecco la sveglia dei propositi: suona se non mantieni una promessa!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Suona se pago il caffè! E suona anche se non lo pago!", "battute": 2},
+  {"img": "pose/bartolomeo_annuncia.jpg", "chi": "BARTOLOMEO", "testo": "Per forza: a Bronco avevi promesso di saldare il conto!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E er proposito tuo, quanti giorni dura? Scrivi er numero!", "battute": 2}
+ ],
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "La sveglia dei buoni propositi: suona ogni volta che non mantieni una promessa ⏰😅\n\n🎲 GIOCO DELLA SETTIMANA: Bartolomeo cerca il nome per la sua prossima invenzione, un orologio che rimanda la mezzanotte. Scrivetelo nei commenti: il più divertente entra nella puntata di giovedì!\n\nAL BANCONE DI BRONCO 🍸 Ep. 46 · La sveglia dei buoni propositi\nGeremia ha un solo proposito per l'anno nuovo: non pagare più niente a nessuno. Bartolomeo gli inventa la sveglia dei propositi, che suona se non mantieni una promessa. Peccato che Geremia avesse promesso anche a Bronco di saldare il conto: paga e suona, non paga e suona 😂\n\nE il tuo proposito per l'anno nuovo, quanti giorni dura? Scrivi il numero 👇\n\nSegui @marconicreation: la puntata di domani esce alle 13 🍸\n\n🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)\n\n#sitcom #buonipropositi #annonuovo #carovita #cartonianimati #umorismo #marconicreation"
+}
