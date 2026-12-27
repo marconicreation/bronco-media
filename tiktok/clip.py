@@ -41,7 +41,12 @@ CLIP = {
     20: (14.60, 32.50, "cartone", "Ha pagato tutta la crociera... ed era al bar"),
     21: (14.53, 26.50, "cartone", "Cosa regali a chi ha già tutto?"),
     22: (0.00, 14.80, "cartone", "L'Incartatutto ha incartato Geremia"),
+    36: (9.03, 22.43, "cartone", "Il carrello salta-coda: salta tutti... anche la cassa!"),
+    38: (4.33, 22.33, "cartone", "Il biglietto che scrive da solo gli auguri"),
+    39: (10.10, 26.60, "cartone", "L'orologio che ferma i negozi"),
+    40: (4.37, 22.63, "cartone", "Il calendario salta-feste: strappi e non spendi"),
     43: (15.63, 33.30, "cartone", "Buon Natale dal bancone di Bronco!"),
+    44: (10.17, 25.50, "cartone", "Il portafoglio in letargo: dopo le feste dorme"),
 }
 
 # altezza della fascia in alto da coprire (px su 1920) e opacità della fascia
