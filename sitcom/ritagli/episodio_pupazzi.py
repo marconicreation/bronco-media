@@ -65,7 +65,11 @@ def scene_da_json(ep):
     for s in out:
         if s['testo'].lower().startswith('sciabad'): s['fissa'] = 'bartolomeo_sciabadu.mp3'
     sg = ep.get('saga')   # mini-saga: cartello "continua" / "fine"; altrimenti l'invito per domani
-    if sg and sg['parte'] < sg['di']:
+    if ep.get('loop'):    # Robi 28/12: finale che si ricollega all'inizio, niente cartello (il video riparte da capo)
+        return out
+    if ep.get('cartello'):  # cartello scritto nel json: {"righe": [...], "sotto": "..."}
+        out.append({'chi': 'CARTELLO', 'righe': ep['cartello']['righe'], 'sotto': ep['cartello'].get('sotto', ''), 'battute': 1})
+    elif sg and sg['parte'] < sg['di']:
         out.append({'chi': 'CARTELLO', 'righe': ['CONTINUA...'], 'sotto': f"{sg['titolo']}\nParte {sg['parte'] + 1} di {sg['di']}\ndomani alle 13", 'battute': 1})
     elif sg:
         out.append({'chi': 'CARTELLO', 'righe': ['FINE'], 'sotto': f"{sg['titolo']}\nla saga completa", 'battute': 1})

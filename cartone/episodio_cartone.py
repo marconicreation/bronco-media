@@ -212,6 +212,9 @@ def piano_gesti(scene):
     return out
 
 def render_video(scene, out_mp4, testata, avvento, voce):
+    # DUO (Robi 28/12): dopo l'addio di Bartolomeo, se nella puntata non parla, dal lato clienti c'e' solo Geremia, al centro
+    cast = ('GEREMIA', 'BARTOLOMEO') if any(s['chi'] == 'BARTOLOMEO' for s in scene) else ('GEREMIA',)
+    if cast == ('GEREMIA',): POS['GEREMIA'] = (540, 895)
     SET = carica_set(); INQ = regia(scene); PAROLE = parole_a_tempo(scene); GESTI = piano_gesti(scene)
     fin = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_bocche') and not s.get('finale')]
     tango_t = [(fin[-1]['_bocche'][-1][1] + 0.2, fin[-1]['_bocche'][-1][1] + 2.2)] if fin else []
@@ -257,7 +260,7 @@ def render_video(scene, out_mp4, testata, avvento, voce):
             bg, fg, ytop = SET[set_]; c = bg.copy()
             if set_ == 'CLIENTI' and stufo_dal is not None and t >= stufo_dal:   # Stufo, entrato, svolazza sopra i clienti
                 OB.stufo(c, 540 * S, (420 + math.sin(t * 0.9) * 20) * S, 80 * S, t, bocca=0, occhi=((t + 0.7) % 3.3) >= 0.13)
-            for chi in (('BRONCO',) if set_ == 'BANCO' else ('GEREMIA', 'BARTOLOMEO')):
+            for chi in (('BRONCO',) if set_ == 'BANCO' else cast):
                 v, parla, g = stato(chi, t, scene, GESTI, tango_t)
                 rig.disegna(c, chi, POS[chi][0], POS[chi][1], t, testa=v, parla=parla, gesto=g)
             c.alpha_composite(fg, (0, ytop), (0, ytop))
@@ -314,6 +317,9 @@ if __name__ == '__main__':
     if ep.get('saga'): testata += f" · PARTE {ep['saga']['parte']}/{ep['saga']['di']}"
     render_video(scene, os.path.join(T, 'ep0.mp4'), testata, ep.get('avvento'), voce)
     E.mixa_effetti(os.path.join(T, 'ep0.mp4'), E.effetti(scene), os.path.join(T, 'ep.mp4'))
-    subprocess.run(['python3', os.path.join(REPO, 'sitcom', 'sigla', 'sigla.py'), '--accoda', os.path.join(T, 'ep.mp4'), os.path.join(T, 'full.mp4')], check=True)
+    if ep.get('sigla', True) is False or ep.get('loop'):   # Robi 28/12: video che riparte da capo, niente sigla in coda
+        shutil.copy(os.path.join(T, 'ep.mp4'), os.path.join(T, 'full.mp4'))
+    else:
+        subprocess.run(['python3', os.path.join(REPO, 'sitcom', 'sigla', 'sigla.py'), '--accoda', os.path.join(T, 'ep.mp4'), os.path.join(T, 'full.mp4')], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(T, 'full.mp4'), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', OUT], check=True)
     print(OUT)

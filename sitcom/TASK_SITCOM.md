@@ -17,6 +17,33 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
+## DUO GEREMIA + BRONCO E VIDEO CHE TENGONO FINO IN FONDO (Robi 28/12/2026, "vai con tutti e 4"): VALE PRIMA DI TUTTO IL RESTO
+Geremia è il personaggio più amato: diventa il MATTATORE (arrabbiato, tirchio, esplode). Bronco è la SPALLA che lo punzecchia e chiude.
+Bartolomeo esce di scena (voce troppo lenta): nessun suo nuovo dialogo dopo la puntata d'addio. Niente "Sciabadù".
+
+1. PUNTATA DEL 29/12 = ADDIO DI BARTOLOMEO (ultima volta che parla). 4-5 battute corte, con le voci:
+   Bartolomeo annuncia che parte per brevettare la sua ultima invenzione lontano e non tornerà; Geremia finge di commuoversi
+   ma pensa solo al conto che Bartolomeo lascia; Bronco chiude con la domanda in sospeso "E mo' sullo sgabello suo chi ce se siede?".
+   Nel json: "cartello": {"righe": ["CONTINUA..."], "sotto": "Chi prende il suo posto?\ndomani alle 13\nsegui @marconicreation"}.
+2. DAL 30/12 IN POI: solo BRONCO e GEREMIA (pose bronco_* e geremia_*, mai bartolomeo_*, mai trio_bancone). Il cartone disegna
+   da solo Geremia al centro quando Bartolomeo non parla. 30/12: parte 2 (nessuno prende lo sgabello: Geremia ci mette sopra
+   il cappotto per non pagare il posto). 31/12: Geremia e il Capodanno a costo zero, chiusa ad anello (punto 4).
+3. AGGANCIO NEL PRIMO SECONDO: la prima battuta è una domanda forte o un conflitto già acceso (Geremia che esplode o una domanda
+   che incuriosisce), mai saluti o presentazioni. Si capisce senza audio grazie alle scritte.
+4. FINALE CHE RIPARTE (loop): l'ultima battuta si ricollega alla prima, così chi guarda ricomincia senza accorgersene
+   (es. apre Geremia "Chi ha toccato il mio sgabello?!", chiude Bronco "...e allora chi ha toccato lo sgabello?").
+   Nel json "loop": true = niente cartello finale e niente sigla in coda (il video finisce sulla battuta e riparte).
+5. STORIE IN 2 PARTI (dal 1/1, con le puntate di lunedì-mercoledì-venerdì):
+   - LUNEDÌ = parte 1, finisce SOSPESA su una domanda (cosa succede? chi ha ragione?). Nel json:
+     "saga": {"titolo": "...", "parte": 1, "di": 2} e "cartello": {"righe": ["CONTINUA..."], "sotto": "Parte 2 mercoledì alle 13\nsegui @marconicreation"}.
+   - MERCOLEDÌ = parte 2, risolve con la battuta finale e si chiude ad anello ("loop": true).
+   - VENERDÌ = "GEREMIA RISPONDE": Geremia risponde (arrabbiato e tirchio) a 1-2 commenti veri della settimana su IG/TikTok
+     (leggili con Instagram/Windsor o Metricool; MAI il nome utente, scrivi "uno di voi mi chiede..."). Se non ci sono commenti
+     utili, risponde a una domanda tipica ("Geremia, offri mai qualcosa?"). Chiude chiedendo nuove domande nei commenti. "loop": true.
+6. DIDASCALIE: prima riga = la domanda o il conflitto; poi "Parte 2 mercoledì alle 13, seguici per non perderla" (solo il lunedì)
+   o una domanda vera al pubblico. MAI frasi "metti like se...", "condividi se...", "tagga un amico": Instagram, Facebook e
+   TikTok le penalizzano. Il gancio per seguire sta DENTRO il video, come parte della storia.
+
 ## PIANO 2027 (CdA di Robi del 28/12/2026): VALE PRIMA DI TUTTO IL RESTO, DAL 1/1/2027 AL 31/3/2027
 Robi al Consiglio di amministrazione ha detto sì a queste regole. Dove il resto del file dice altro, vince questa sezione.
 D = data di domani (Europe/Rome). Fino al 31/12/2026 compreso resta tutto come prima (puntata ogni giorno).
@@ -28,7 +55,7 @@ A) PUNTATA SOLO LUNEDÌ, MERCOLEDÌ E VENERDÌ (proposta 2).
 
 B) UN SOLO FORMATO FINO AL 31/3: LA BARZELLETTA CORTA (proposta 1).
    - Durata 20-30 secondi in tutto (sigla compresa). Una barzelletta classica (Robi preferisce barzellette vere trovate in rete,
-     adattate al bar, non inventate da zero), raccontata da DUE personaggi; il TERZO entra solo alla fine con la battuta che chiude.
+     adattate al bar, non inventate da zero), raccontata da GEREMIA e BRONCO (vedi DUO qui sopra: Bartolomeo non c'è più).
    - Sempre CON LE VOCI (cartone/episodio_cartone.py --veloce, come al punto 4c): 4-5 battute corte, max ~350 caratteri, una chiamata per battuta.
    - Niente nuovi stili, niente mini-saghe, niente ospiti dal bosco, niente esperimenti di montaggio fino al 31/3.
    - Restano: cartone 2D, Luckiest Guy, canzone di Robi, effetti e risate, domanda secca finale di Bronco, regole sui tormentoni.
