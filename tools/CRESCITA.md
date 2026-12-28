@@ -1,5 +1,7 @@
 # Far crescere la pagina (Robi, 18/11/2026): regole per OGNI didascalia e OGNI Reel
 
+> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
+
 Obiettivo di Robi: oltre a vendere, far crescere visualizzazioni e follower di @marconicreation (IG) e MarconiCreation (FB),
 come un vero social media manager. Niente spam, niente follower comprati, niente spesa senza il sì di Robi.
 

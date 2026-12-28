@@ -1,4 +1,6 @@
 # Attività pianificata Bronco (ogni 2 giorni, 08:30 Europe/Rome) - REEL
+
+> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
 1. add_repo marconicreation/bronco-media (push), clone, leggi state.json.
 2. Scegli un'immagine da pose/nuove NON in state.usate (se finite, riparti da capo). Mai quelle di pose/usate.
 3. Cerca sui giornali di IERI i temi economici dominanti (bollette, caro vita, tasse, prezzi). Scrivi UNA battuta italiana breve (max ~60 caratteri), satira sagace e sottile su sistema/fisco/burocrazia/prezzi, MAI partiti o persone, MAI fatti inventati, niente cifre precise (al massimo tondi: metà, due fette).
