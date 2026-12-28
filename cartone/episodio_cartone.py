@@ -180,9 +180,25 @@ def stato(chi, t, scene, gesti, tango_t):
             return REAZIONE[chi], False, (0, 0)
     for a, b in tango_t:
         if a <= t < b and chi != 'BRONCO': return 11, False, (0, 0)    # gli altri ridono dopo la battuta finale
-    fase = {'BRONCO': 0.0, 'GEREMIA': 1.1, 'BARTOLOMEO': 2.0}[chi]
-    if ((t + fase) % 3.1) < 0.13: return 10, False, gesto_al(chi, t, gesti)
+    if ammicca(chi, t): return 10, False, gesto_al(chi, t, gesti)
     return 9, False, gesto_al(chi, t, gesti)
+_AMM = {}
+def ammicca(chi, t):
+    """Occhi chiusi a intervalli casuali (2-5 s), ogni tanto un doppio battito: meno meccanico del ritmo fisso."""
+    if chi not in _AMM:
+        r = random.Random(chi); tt, L = r.uniform(0.3, 2.0), []
+        while tt < 600:
+            L.append(tt)
+            if r.random() < 0.25: L.append(tt + 0.26)
+            tt += r.uniform(2.0, 5.0)
+        _AMM[chi] = L
+    return any(a <= t < a + 0.12 for a in _AMM[chi] if a <= t + 0.2 and a > t - 0.2)
+def parla_ora(t, scene):
+    """Chi sta parlando adesso (per far reagire chi ascolta) e da quanto ha cominciato la battuta."""
+    for s in scene:
+        cues = [c for c in s.get('_bocche', []) if c[2] != 9]
+        if cues and cues[0][0] <= t < cues[-1][1]: return s['chi'], t - cues[0][0]
+    return None, 9.0
 def bocca_ospite(chi, t, scene):
     for s in scene:
         if s['chi'] == chi:
@@ -205,10 +221,11 @@ def piano_gesti(scene):
         if chi not in E.VOCI_ID or not cues: continue
         a, b = cues[0][0] + 0.1, cues[-1][1]; testo = s.get('testo') or ''
         if s.get('tango'): out.append((chi, a - 0.1, b + 0.8, 'E', 160)); continue
-        if not ('!' in testo or '?' in testo or len(testo) > 34): continue
-        if chi == 'BRONCO': out.append((chi, a, b, 'DS'[nb % 2], 150)); nb += 1
-        elif chi == 'GEREMIA': out.append((chi, a, b, 'D', 150))
-        else: out.append((chi, a, b, 'S', 140))
+        forte = '!' in testo or '?' in testo or len(testo) > 34
+        amp = 150 if forte else 70 + (len(testo) % 3) * 8      # Robi 28/12: movimenti in ogni battuta, non solo nelle forti
+        if chi == 'BRONCO': out.append((chi, a, b, 'DS'[nb % 2], amp)); nb += 1
+        elif chi == 'GEREMIA': out.append((chi, a, b, 'D' if forte else 'DS'[nb % 2], amp)); nb += 1
+        else: out.append((chi, a, b, 'S', amp - 10))
     return out
 
 def render_video(scene, out_mp4, testata, avvento, voce):
@@ -219,6 +236,8 @@ def render_video(scene, out_mp4, testata, avvento, voce):
     fin = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_bocche') and not s.get('finale')]
     tango_t = [(fin[-1]['_bocche'][-1][1] + 0.2, fin[-1]['_bocche'][-1][1] + 2.2)] if fin else []
     TOT = sum(s['_dur'] for s in scene); N = int(round(TOT * FPS))
+    ult = [s for s in scene if s['chi'] in PARLANO and [c for c in s.get('_bocche', []) if c[2] != 9]]
+    ULTIMA = (ult[-1]['_t0'], ult[-1]['_t0'] + ult[-1]['_dur']) if ult else None
     stufo_dal = next((s['_t0'] + s['_dur'] for s in scene if s['chi'] == 'STUFO'), None)
     cartello_bg = Image.open(os.path.join(HERE, 'bronco', 'bar.png')).convert('RGB').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
     cartello_bg = Image.blend(cartello_bg, Image.new('RGB', cartello_bg.size, (40, 22, 12)), 0.4)
@@ -260,16 +279,22 @@ def render_video(scene, out_mp4, testata, avvento, voce):
             bg, fg, ytop = SET[set_]; c = bg.copy()
             if set_ == 'CLIENTI' and stufo_dal is not None and t >= stufo_dal:   # Stufo, entrato, svolazza sopra i clienti
                 OB.stufo(c, 540 * S, (420 + math.sin(t * 0.9) * 20) * S, 80 * S, t, bocca=0, occhi=((t + 0.7) % 3.3) >= 0.13)
+            chi_parla, da_quanto = parla_ora(t, scene)
             for chi in (('BRONCO',) if set_ == 'BANCO' else cast):
                 v, parla, g = stato(chi, t, scene, GESTI, tango_t)
-                rig.disegna(c, chi, POS[chi][0], POS[chi][1], t, testa=v, parla=parla, gesto=g)
+                sl = math.sin(math.pi * min(1, da_quanto / 0.35)) if (parla and chi == chi_parla) else 0.0
+                rig.disegna(c, chi, POS[chi][0], POS[chi][1], t, testa=v, parla=parla, gesto=g,
+                            ascolta=(not parla and chi_parla is not None and chi_parla != chi), slancio=sl)
             c.alpha_composite(fg, (0, ytop), (0, ytop))
             z, fx, fy = BANCO[tipo] if set_ == 'BANCO' else CLIENTI(tipo, chi_q)
             if tipo == 'ECU': z = 1.3 + 0.2 * min(1, (t - ts) / 0.1)        # piccolo scatto in avanti
+            z *= 1 + 0.035 * min(1, (t - ts) / 3.0)                         # Robi 28/12: lenta spinta in avanti in ogni inquadratura
+            if ULTIMA and ULTIMA[0] <= t < ULTIMA[1]:                        # zoom d'impatto sulla battuta finale
+                z *= 1 + 0.12 * min(1, (t - ULTIMA[0]) / 0.12)
             sh = 0
             sc_now = next((s for s in scene if s['_t0'] <= t < s['_t0'] + s['_dur']), None)
-            if sc_now and sc_now['chi'] == 'GEREMIA' and urla(sc_now.get('testo') or '') and t - sc_now['_t0'] < 0.3:
-                sh = (1 - (t - sc_now['_t0']) / 0.3) * 14 * S                 # scossone quando Geremia urla
+            if sc_now and sc_now['chi'] in ('GEREMIA', 'BRONCO') and urla(sc_now.get('testo') or '') and t - sc_now['_t0'] < 0.3:
+                sh = (1 - (t - sc_now['_t0']) / 0.3) * (14 if sc_now['chi'] == 'GEREMIA' else 9) * S   # scossone quando urlano
             cw, ch = W / z, H / z
             x0 = max(0, min(W - cw, fx * S - cw / 2 + math.sin(t * 90) * sh)); y0 = max(0, min(H - ch, fy * S - ch / 2 + math.cos(t * 77) * sh))
             img = c.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).convert('RGB').resize((1080, 1920), Image.LANCZOS)
