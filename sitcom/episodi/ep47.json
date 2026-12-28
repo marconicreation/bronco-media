@@ -1,0 +1,25 @@
+{
+ "numero": 47,
+ "titolo": "L'addio di Bartolomeo",
+ "data": "2026-12-29",
+ "tipo_aggancio": "annuncio",
+ "protagonista": "BARTOLOMEO",
+ "aggancio": {
+  "img": "pose/bartolomeo_annuncia.jpg",
+  "chi": "BARTOLOMEO",
+  "testo": "Amici, stasera mi siedo qui per l'ultima volta!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/trio_bancone.jpg", "chi": "", "testo": "", "battute": 1},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "GEREMIA", "testo": "L'ultima volta?! Così, all'improvviso?", "battute": 2},
+  {"img": "pose/bartolomeo_invenzione.jpg", "chi": "BARTOLOMEO", "testo": "Parto lontano a brevettare la mia ultima invenzione. E non torno più!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Che dolore, amico mio! E il tuo conto adesso chi lo paga?!", "battute": 2},
+  {"img": "pose/bartolomeo_birra.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E mo' sullo sgabello suo chi ce se siede? Scrivilo sotto!", "battute": 2}
+ ],
+ "cartello": {"righe": ["CONTINUA..."], "sotto": "Chi prende il suo posto?\ndomani alle 13\nsegui @marconicreation"},
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Bartolomeo lascia il bancone per sempre... e Geremia pensa solo al conto 😢💸\n\nAL BANCONE DI BRONCO 🍸 Ep. 47 · L'addio di Bartolomeo\nBartolomeo parte lontano per brevettare la sua ultima invenzione e non tornerà più. Geremia si commuove... per due secondi, poi chiede chi gli pagherà il conto. E adesso al bancone resta uno sgabello vuoto.\n\nSecondo te, chi si siede sullo sgabello di Bartolomeo? Scrivilo nei commenti 👇\n\nSegui @marconicreation: domani alle 13 si scopre chi prende il suo posto 🍸\n\n#sitcom #cartonianimati #umorismo #bar #addio #amici #marconicreation"
+}
