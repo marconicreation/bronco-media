@@ -1,4 +1,6 @@
 # 3 Reel Facebook al giorno (preparati alle 20:07 per DOMANI, Europe/Rome)
+
+> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
 Dal 13/11/2026 Robi vuole SOLO Reel: i 3 post Facebook del giorno sono 3 video Reel.
 Make li pubblica da solo: scenario "Reel FB 10:00" (v1/m1), "Reel FB 13:00" (v3/m3), "Reel FB 18:00" (v2/m2),
 leggendo la cassetta (data store 233472, key "next"). Se un video manca, lo scenario delle 22:30 pubblica il testo come post normale (riserva).

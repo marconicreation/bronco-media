@@ -1,5 +1,7 @@
 # Storie Instagram di Bronco (approvate da Robi il 20/11/2026)
 
+> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
+
 Tre storie al giorno su Instagram (@marconicreation, account Windsor `17841474213412207`),
 pubblicate in automatico da tre attività programmate: 13:10, 18:20, 21:00 (Europe/Rome).
 Costo zero: niente crediti Make, niente ElevenLabs. Valgono anche dall'11 al 24/12 quando Robi è via.
@@ -35,7 +37,7 @@ Regole fisse:
 
 ## 18:20 · Conto alla rovescia
 - Titolo: "Mancano X giorni a Natale" (X = giorni dal giorno dopo fino al 25/12; il 24/12 "Domani è Natale!", il 25/12 "Buon Natale dal bancone!"). Dopo il 25/12 questa storia diventa "Dal bancone" come quella delle 21.
-- Giorni pari: la tazza a rotazione (Bronco, Bartolomeo, Geremia) con foto da `gadget/tazze_v2/*_foto.jpg`,
+- (FERMO dal 28/12, vedi STOP VENDITE: niente tazze né regalo, la storia delle 18:20 è sempre "Dal bancone".) Giorni pari: la tazza a rotazione (Bronco, Bartolomeo, Geremia) con foto da `gadget/tazze_v2/*_foto.jpg`,
   righe "La tazza di NOME: FRASE" e, fino al 6/12, "Ordina entro il 6/12 per Natale · link in bio" (dopo il 6/12: "Su Etsy · link in bio").
 - Giorni dispari: il regalo da 5 € "Il cocktail col tuo nome", sfondo `tools/regalo_esempio.jpg`, righe tipo
   "Bronco inventa un cocktail col nome di chi vuoi" e "5 € · arriva per email · link in bio".

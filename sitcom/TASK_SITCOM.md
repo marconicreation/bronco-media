@@ -1,5 +1,7 @@
 # Sitcom "Al bancone di Bronco": una puntata al giorno (Robi, 13/11/2026)
 
+> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
+
 > ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
 
 Ogni giorno alle 13:00 (Europe/Rome) lo scenario Make "Puntata sitcom 13:00" pubblica la puntata del giorno come REEL su
@@ -47,8 +49,7 @@ C) OGNI SERA UNA PILLOLA CON DOMANDA SU TIKTOK E INSTAGRAM (proposta 2), tutti i
       come in tiktok/calendario.py (funzione didascalia). Lo scenario 8975031 alle 20:30 la pubblica su TikTok (Zernio) e come Reel IG.
    Costo: zero voci, ~2 crediti Make.
 
-D) PRODOTTO: a gennaio si prova UN solo prodotto (messaggio video su misura a 9,90 €), ma solo dopo il preventivo e il sì di Robi:
-   la routine NON lo nomina nelle puntate finché Robi non dice sì.
+D) PRODOTTO ACCANTONATO (Robi 28/12): niente messaggio su misura e niente vendite finché non abbiamo un pubblico. Vedi STOP VENDITE.
 
 ## CREDITI VOCE FINO AL 20/12 (Robi sì 3/12/2026)
 > AGGIORNAMENTO Robi 17/12/2026 7:38 ("Puoi usarli tutti fino a sabato"): i crediti rimasti si possono usare TUTTI entro sabato 19/12.
