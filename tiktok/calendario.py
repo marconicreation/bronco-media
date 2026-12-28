@@ -8,6 +8,8 @@ RAMO = "claude/project-thread-i302fl"
 URL = f"https://raw.githubusercontent.com/marconicreation/bronco-media/{RAMO}/tiktok/clip/clip_ep{{:02d}}.mp4"
 # le clip nuove (Ep. 36 in poi) stanno su main
 URL_MAIN = "https://raw.githubusercontent.com/marconicreation/bronco-media/main/tiktok/clip/clip_ep{:02d}.mp4"
+URL_DOMANDA = "https://raw.githubusercontent.com/marconicreation/bronco-media/main/tiktok/clip/clip_ep{:02d}_domanda.mp4"
+DAL_DOMANDA = 28  # dal 28/12 le pillole sono le versioni con la domanda finale (tiktok/clip.py domande)
 
 # (giorno di dicembre, episodio, gancio, domanda, hashtag a tema)
 PIANO = [
@@ -34,10 +36,11 @@ PIANO = [
     (24, 4, "Il modulo per chiedere il modulo 📝", "Qual è il modulo più assurdo che avete compilato?", "#burocrazia #natale"),
     # 27-31/12 (sì di Robi 27/12): clip dalle puntate recenti con le voci
     (27, 44, "Il portafoglio in letargo: dopo le feste dorme fino a primavera 👛😴", "E il tuo portafoglio, come sta dopo le feste?", "#dopofeste #portafoglio"),
-    (28, 36, "Il carrello salta-coda: salta tutti... anche la cassa 🛒💨", "Qual è la coda più lunga che hai fatto quest'anno?", "#saldi #coda"),
-    (29, 39, "L'orologio che ferma i negozi... ma solo il tuo ⏰🏪", "Tu cosa compreresti se i negozi non chiudessero mai?", "#shopping #negozi"),
-    (30, 38, "Il biglietto che scrive da solo quello che pensi DAVVERO ✍️😬", "A chi scriveresti un biglietto sincero?", "#auguri #sinceri"),
-    (31, 40, "Il calendario che salta le feste... fino all'anno prossimo 📅💸", "Quale giorno strapperesti dal calendario del 2026?", "#capodanno #ultimodellanno"),
+    # 28-31/12 (sì di Robi 28/12): stesse clip ma con la DOMANDA su soldi o regali in alto e nel cartello finale
+    (28, 36, "Il carrello salta-coda: salta tutti... anche la cassa 🛒💨", "Ai saldi hai speso più di quanto hai risparmiato?", "#saldi #soldi"),
+    (29, 39, "L'orologio che ferma i negozi: regali comprati all'ultimo secondo ⏰🎁", "Qual è il regalo che hai comprato all'ultimo minuto?", "#regali #ultimominuto"),
+    (30, 38, "Il biglietto che scrive da solo quello che pensi DAVVERO ✍️😬", "Qual è il regalo più brutto che hai ricevuto?", "#regalibrutti #natale"),
+    (31, 40, "Il calendario che salta le feste: strappi e non spendi 📅💸", "Quanto ti sono costate queste feste?", "#capodanno #soldi"),
 ]
 
 FISSI = "#cartonianimati #comicità #ridere #bar #perte #marconicreation"
@@ -52,7 +55,7 @@ if __name__ == "__main__":
     out = {}
     for giorno, ep, g, d, h in PIANO:
         data = f"2026-12-{giorno:02d}"
-        out[f"clip-{data}"] = {"date": data, "m1": didascalia(g, d, h), "v1": (URL_MAIN if ep >= 36 else URL).format(ep)}
+        out[f"clip-{data}"] = {"date": data, "m1": didascalia(g, d, h), "v1": (URL_DOMANDA if giorno >= DAL_DOMANDA else URL_MAIN if ep >= 36 else URL).format(ep)}
     p = os.path.join(RADICE, "tiktok", "calendario_clip.json")
     json.dump(out, open(p, "w"), ensure_ascii=False, indent=1)
     print(p, len(out))
