@@ -49,6 +49,18 @@ CLIP = {
     44: (10.17, 25.50, "cartone", "Il portafoglio in letargo: dopo le feste dorme"),
 }
 
+# DOMANDE (sì di Robi 28/12): pillole che FINISCONO con una domanda su soldi o regali, come il record
+# del 19/12 ("Cosa regali a chi ha già tutto?", 1.343 view IG). Il titolo in alto diventa la domanda e
+# in coda c'è un cartello di 2,5 s (ultimo fotogramma fermo e scurito) con la domanda e "scrivilo nei commenti".
+# Escono come tiktok/clip/clip_epNN_domanda.mp4.
+DOMANDE = {
+    36: "Ai saldi hai speso più di quanto hai risparmiato?",
+    39: "Qual è il regalo che hai comprato all'ultimo minuto?",
+    38: "Qual è il regalo più brutto che hai ricevuto?",
+    40: "Quanto ti sono costate queste feste?",
+}
+CODA = 2.5  # secondi del cartello finale
+
 # altezza della fascia in alto da coprire (px su 1920) e opacità della fascia
 STILI = {"vecchio": (215, 1.0, 64), "pupazzi": (385, 1.0, 80), "cartone": (390, 0.55, 80)}
 
@@ -57,8 +69,10 @@ def esc(t):
     return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
 
 
-def fai(ep):
+def fai(ep, domanda=False):
     a, b, stile, titolo = CLIP[ep]
+    if domanda:
+        titolo = DOMANDE[ep]
     alto, opac, size = STILI[stile]
     righe = textwrap.wrap(titolo.upper(), 20 if size >= 70 else 24)
     passo = int(size * 1.12)
@@ -71,11 +85,30 @@ def fai(ep):
             f"drawtext=fontfile='{FONT}':text='{esc(r)}':fontsize={size}:fontcolor=white:"
             f"borderw={max(6, size // 9)}:bordercolor=black:x=(w-text_w)/2:y={y0 + i * passo}")
     dur = b - a
+    af = f"afade=t=in:d=0.12,afade=t=out:st={dur - 0.35:.3f}:d=0.35"
+    nome = f"clip_ep{ep:02d}.mp4"
+    if domanda:
+        nome = f"clip_ep{ep:02d}_domanda.mp4"
+        acceso = f"enable='gte(t,{dur:.3f})'"
+        filtri.insert(0, f"tpad=stop_mode=clone:stop_duration={CODA}")
+        filtri.append(f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.62:t=fill:{acceso}")
+        righe_d = textwrap.wrap(DOMANDE[ep].upper(), 16)
+        sz, pd = 96, int(96 * 1.15)
+        yd = 960 - (pd * len(righe_d)) // 2 - 80
+        for i, r in enumerate(righe_d):
+            filtri.append(
+                f"drawtext=fontfile='{FONT}':text='{esc(r)}':fontsize={sz}:fontcolor=white:borderw=11:"
+                f"bordercolor=black:x=(w-text_w)/2:y={yd + i * pd}:{acceso}")
+        filtri.append(
+            f"drawtext=fontfile='{FONT}':text='SCRIVILO NEI COMMENTI':fontsize=72:fontcolor=0xFFD400:borderw=9:"
+            f"bordercolor=black:x=(w-text_w)/2:y={yd + len(righe_d) * pd + 60}:{acceso}")
+        af += f",apad=pad_dur={CODA}"
+        dur += CODA
     os.makedirs(USCITA, exist_ok=True)
-    out = os.path.join(USCITA, f"clip_ep{ep:02d}.mp4")
-    cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", os.path.join(EPISODI, f"ep{ep:02d}.mp4"),
-           "-t", f"{dur:.3f}", "-vf", ",".join(filtri),
-           "-af", f"afade=t=in:d=0.12,afade=t=out:st={dur - 0.35:.3f}:d=0.35",
+    out = os.path.join(USCITA, nome)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}",
+           "-i", os.path.join(EPISODI, f"ep{ep:02d}.mp4"), "-vf", ",".join(filtri),
+           "-af", af,
            "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
@@ -83,6 +116,11 @@ def fai(ep):
 
 
 if __name__ == "__main__":
-    scelti = [int(x) for x in sys.argv[1:]] or sorted(CLIP)
+    argomenti = sys.argv[1:]
+    if argomenti[:1] == ["domande"]:  # python3 tiktok/clip.py domande -> solo le clip con la domanda finale
+        for e in sorted(DOMANDE):
+            fai(e, domanda=True)
+        sys.exit()
+    scelti = [int(x) for x in argomenti] or sorted(CLIP)
     for e in scelti:
         fai(e)

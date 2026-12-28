@@ -11,7 +11,7 @@ Costo: zero crediti voce (audio già fatto), ~4 crediti Make al giorno, Zernio g
 - `tiktok/calendario.py` scrive `tiktok/calendario_clip.json` (data, didascalia, link del video).
 - I record sono nel data store Make 233472 con chiave `clip-AAAA-MM-GG`; lo scenario Make 8975031
   "Pillola TikTok 20:30" pubblica quella del giorno via Zernio ed esito in `tiktok_clip_ultimo`.
-- Calendario caricato fino al 31/12 (Ep. 2-22 fino al 24/12, Ep. 43 il 25/12, Ep. 44-36-39-38-40 dal 27 al 31/12). Se non c'è il record del giorno, non esce nulla.
+- Calendario caricato fino al 31/12 (Ep. 2-22 fino al 24/12, Ep. 43 il 25/12, Ep. 44 il 27/12, poi Ep. 36-39-38-40 dal 28 al 31/12 nella versione con la domanda finale: `python3 tiktok/clip.py domande`, file clip_epNN_domanda.mp4). Se non c'è il record del giorno, non esce nulla.
 - I video fino a Ep. 22 sono letti dal ramo `claude/project-thread-i302fl`; quelli da Ep. 36 in poi da `main`.
 
 Per aggiungere giorni: aggiungi la clip in CLIP, la riga in PIANO, rilancia i due script, carica i record.
