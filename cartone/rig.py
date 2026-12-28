@@ -42,12 +42,13 @@ def incolla(c, im, cx, cy, ang=0, piv=None):
         big = Image.new('RGBA', (2 * pad, 2 * pad)); big.paste(im, (int(pad - piv[0]), int(pad - piv[1])))
         big = big.rotate(ang, Image.BICUBIC); c.alpha_composite(big, (int(cx - pad), int(cy - pad)))
     else: c.alpha_composite(im, (int(cx - piv[0]), int(cy - piv[1])))
-def disegna(c, chi, x, y, t, testa=9, parla=False, gesto=(0, 0), scala=1.0):
-    """x,y = centro alto del busto (scala 1080). gesto = (angolo braccio destro, angolo braccio sinistro) in gradi verso l'esterno."""
+def disegna(c, chi, x, y, t, testa=9, parla=False, gesto=(0, 0), scala=1.0, ascolta=False, slancio=0.0):
+    """x,y = centro alto del busto (scala 1080). gesto = (angolo braccio destro, angolo braccio sinistro) in gradi verso l'esterno.
+    ascolta = un altro sta parlando (cenni lenti verso di lui); slancio = 0..1 nei primi istanti della battuta (si tira su e parte)."""
     cf = CONF[chi]; busto, teste, bD, bS = pezzi(chi, scala)
     ride = testa == 11 and not parla
     bx = x * S + (math.sin(t * 4.1) * 6 * S if parla else 0)
-    by = y * S + math.sin(t * 2 * math.pi / 3.2) * 4 * S + (math.sin(t * 22) * 7 * S if ride else 0) + (math.sin(t * 9) * 5 * S if parla else 0)
+    by = y * S - slancio * 16 * S + math.sin(t * 2 * math.pi / 3.2) * 4 * S + (math.sin(t * 22) * 7 * S if ride else 0) + (math.sin(t * 9) * 5 * S if parla else 0)
     x0 = bx - busto.width * cf['collo'][0]
     davanti = []
     for sx, im, ang in ((-1, bD, gesto[0]), (1, bS, gesto[1])):
@@ -59,6 +60,6 @@ def disegna(c, chi, x, y, t, testa=9, parla=False, gesto=(0, 0), scala=1.0):
     incolla(c, busto, bx, by, 0, (busto.width * cf['collo'][0], 0))
     for a in davanti: incolla(c, *a)
     th = teste[testa]
-    tilt = (math.sin(t * 7.3) * 4.5 if parla else math.sin(t * 1.3 + x) * 1.5) + (math.sin(t * 25) * 5 if ride else 0)
-    nod = abs(math.sin(t * 9)) * 10 * S if parla else 0
+    tilt = (math.sin(t * 7.3) * 4.5 if parla else (math.sin(t * 2.1 + x) * 4 if ascolta else math.sin(t * 1.3 + x) * 1.5)) + slancio * 6 + (math.sin(t * 25) * 5 if ride else 0)
+    nod = abs(math.sin(t * 9)) * 10 * S if parla else (max(0, math.sin(t * 3.4 + x)) ** 3 * 9 * S if ascolta else 0)
     incolla(c, th, bx, by + cf['testa_dy'] * S * scala + nod, tilt, (th.width * cf['testa_piv'][0], th.height * cf['testa_piv'][1]))
