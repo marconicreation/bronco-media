@@ -15,3 +15,8 @@ Costo: zero crediti voce (audio già fatto), ~4 crediti Make al giorno, Zernio g
 - I video fino a Ep. 22 sono letti dal ramo `claude/project-thread-i302fl`; quelli da Ep. 36 in poi da `main`.
 
 Per aggiungere giorni: aggiungi la clip in CLIP, la riga in PIANO, rilancia i due script, carica i record.
+
+## Dal 1/1/2027 (CdA di Robi del 28/12)
+Ogni sera la routine serale della sitcom prepara la pillola del giorno dopo con la domanda su soldi o regali:
+`python3 tiktok/clip.py pillola AAAA-MM-GG EP INIZIO FINE "Domanda?"` -> `tiktok/clip/pillola_AAAA-MM-GG.mp4`, poi carica il record
+`clip-AAAA-MM-GG` (istruzioni in sitcom/TASK_SITCOM.md, sezione "PIANO 2027", punto C).

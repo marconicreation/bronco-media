@@ -69,10 +69,16 @@ def esc(t):
     return t.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
 
 
-def fai(ep, domanda=False):
-    a, b, stile, titolo = CLIP[ep]
+def fai(ep, domanda=False, tagli=None, nome_file=None):
+    """tagli = (inizio, fine, stile, domanda) per una pillola fuori da CLIP/DOMANDE (modo "pillola")."""
+    if tagli:
+        a, b, stile, testo_domanda = tagli
+        titolo = testo_domanda
+    else:
+        a, b, stile, titolo = CLIP[ep]
+        testo_domanda = DOMANDE.get(ep, "")
     if domanda:
-        titolo = DOMANDE[ep]
+        titolo = testo_domanda
     alto, opac, size = STILI[stile]
     righe = textwrap.wrap(titolo.upper(), 20 if size >= 70 else 24)
     passo = int(size * 1.12)
@@ -92,7 +98,7 @@ def fai(ep, domanda=False):
         acceso = f"enable='gte(t,{dur:.3f})'"
         filtri.insert(0, f"tpad=stop_mode=clone:stop_duration={CODA}")
         filtri.append(f"drawbox=x=0:y=0:w=iw:h=ih:color=black@0.62:t=fill:{acceso}")
-        righe_d = textwrap.wrap(DOMANDE[ep].upper(), 16)
+        righe_d = textwrap.wrap(testo_domanda.upper(), 16)
         sz, pd = 96, int(96 * 1.15)
         yd = 960 - (pd * len(righe_d)) // 2 - 80
         for i, r in enumerate(righe_d):
@@ -104,6 +110,8 @@ def fai(ep, domanda=False):
             f"bordercolor=black:x=(w-text_w)/2:y={yd + len(righe_d) * pd + 60}:{acceso}")
         af += f",apad=pad_dur={CODA}"
         dur += CODA
+    if nome_file:
+        nome = nome_file
     os.makedirs(USCITA, exist_ok=True)
     out = os.path.join(USCITA, nome)
     cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}",
@@ -117,6 +125,14 @@ def fai(ep, domanda=False):
 
 if __name__ == "__main__":
     argomenti = sys.argv[1:]
+    if argomenti[:1] == ["pillola"]:
+        # PIANO 2027 (CdA 28/12): la routine serale fa la pillola del giorno con la domanda finale.
+        # python3 tiktok/clip.py pillola AAAA-MM-GG EP INIZIO FINE "Domanda?" [stile]
+        # -> tiktok/clip/pillola_AAAA-MM-GG.mp4 (stile: cartone di default)
+        data, ep, a, b, dom = argomenti[1], int(argomenti[2]), float(argomenti[3]), float(argomenti[4]), argomenti[5]
+        stile = argomenti[6] if len(argomenti) > 6 else "cartone"
+        fai(ep, domanda=True, tagli=(a, b, stile, dom), nome_file=f"pillola_{data}.mp4")
+        sys.exit()
     if argomenti[:1] == ["domande"]:  # python3 tiktok/clip.py domande -> solo le clip con la domanda finale
         for e in sorted(DOMANDE):
             fai(e, domanda=True)

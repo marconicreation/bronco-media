@@ -15,6 +15,41 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
+## PIANO 2027 (CdA di Robi del 28/12/2026): VALE PRIMA DI TUTTO IL RESTO, DAL 1/1/2027 AL 31/3/2027
+Robi al Consiglio di amministrazione ha detto sì a queste regole. Dove il resto del file dice altro, vince questa sezione.
+D = data di domani (Europe/Rome). Fino al 31/12/2026 compreso resta tutto come prima (puntata ogni giorno).
+
+A) PUNTATA SOLO LUNEDÌ, MERCOLEDÌ E VENERDÌ (proposta 2).
+   - Se D è lunedì, mercoledì o venerdì: scrivi e monta la puntata come al solito (punti 2-7 della routine).
+   - Se D è martedì, giovedì, sabato o domenica: NIENTE puntata. Non toccare la key "puntata" (Make pubblica solo se date = oggi,
+     quindi quel giorno alle 13 non esce nulla da solo). Fai solo la pillola (punto C) e scrivi a Robi solo la domanda della pillola.
+
+B) UN SOLO FORMATO FINO AL 31/3: LA BARZELLETTA CORTA (proposta 1).
+   - Durata 20-30 secondi in tutto (sigla compresa). Una barzelletta classica (Robi preferisce barzellette vere trovate in rete,
+     adattate al bar, non inventate da zero), raccontata da DUE personaggi; il TERZO entra solo alla fine con la battuta che chiude.
+   - Sempre CON LE VOCI (cartone/episodio_cartone.py --veloce, come al punto 4c): 4-5 battute corte, max ~350 caratteri, una chiamata per battuta.
+   - Niente nuovi stili, niente mini-saghe, niente ospiti dal bosco, niente esperimenti di montaggio fino al 31/3.
+   - Restano: cartone 2D, Luckiest Guy, canzone di Robi, effetti e risate, domanda secca finale di Bronco, regole sui tormentoni.
+   - Se le voci falliscono: riserva --senza-voci, pubblica lo stesso e avvisa Robi.
+
+C) OGNI SERA UNA PILLOLA CON DOMANDA SU TIKTOK E INSTAGRAM (proposta 2), tutti i 7 giorni, esce alle 20:30 di D.
+   1. Scegli il pezzo più forte (10-16 s, di solito la battuta finale) di una puntata già uscita, preferendo le più recenti con le voci.
+      Non usare la stessa puntata due volte nella stessa settimana.
+   2. Scrivi UNA domanda corta (max ~55 caratteri) su soldi, spese, regali o amici e soldi, legata a quel pezzo
+      (modello del record: "Cosa regali a chi ha già tutto?"). Niente nomi di persone o partiti, niente cifre precise.
+   3. python3 tiktok/clip.py pillola D EP INIZIO FINE "Domanda?"   -> tiktok/clip/pillola_D.mp4 (titolo = domanda + cartello finale
+      "SCRIVILO NEI COMMENTI"). Controlla 2 fotogrammi con Read (inizio e ultimo secondo).
+   4. git add tiktok/clip && commit && push su main. URL = https://raw.githubusercontent.com/marconicreation/bronco-media/main/tiktok/clip/pillola_D.mp4
+      (verifica 200 con curl -sI).
+   5. Carica il record con Make scenario_module_run: scenarioId 8975031, moduleId 3, upstream {"1":{},"2":{}},
+      config.mapper = {"key":"clip-D", "overwrite":true, "data":{"date":"D", "v1":URL, "m1":didascalia}}.
+      Didascalia: riga 1 = la domanda + 1-2 emoji; riga 3 = "Scrivilo nei commenti 👇"; poi la riga fissa della sitcom e gli hashtag
+      come in tiktok/calendario.py (funzione didascalia). Lo scenario 8975031 alle 20:30 la pubblica su TikTok (Zernio) e come Reel IG.
+   Costo: zero voci, ~2 crediti Make.
+
+D) PRODOTTO: a gennaio si prova UN solo prodotto (messaggio video su misura a 9,90 €), ma solo dopo il preventivo e il sì di Robi:
+   la routine NON lo nomina nelle puntate finché Robi non dice sì.
+
 ## CREDITI VOCE FINO AL 20/12 (Robi sì 3/12/2026)
 > AGGIORNAMENTO Robi 17/12/2026 7:38 ("Puoi usarli tutti fino a sabato"): i crediti rimasti si possono usare TUTTI entro sabato 19/12.
 > Quindi le puntate del 18, 19 e 20/12 hanno TUTTE le voci (anche il 19, dispari), fino a 6 battute (~400 caratteri), senza la scorta di 500.
