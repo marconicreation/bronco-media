@@ -22,9 +22,12 @@ LIB = {
     },
     'GEREMIA': {
         'set': 'CLIENTI',
-        'parla': [('g5_applaude', 20, 95, 360, 497, 170), ('g1_pugno', 40, 95, 402, 474, 160), ('g2_occhiali', 0, 22, 357, 500, 170),
+        # 29/12 Robi: la bocca disegnata su Geremia "non si puo' vedere" -> parla solo con clip dove la bocca la muove Veo (W=0 = niente bocca disegnata)
+        'parla': [('g3_dito', 0, 95, 0, 0, 0), ('g6_primo_piano', 6, 95, 0, 0, 0), ('g7_spiega', 6, 95, 0, 0, 0),
+                  ('g8_urla', 16, 95, 0, 0, 0), ('g9_furbo', 12, 95, 0, 0, 0), ('g10_lamenta', 4, 95, 0, 0, 0)],
+        'parla_disegnata': [('g5_applaude', 20, 95, 360, 497, 170), ('g1_pugno', 40, 95, 402, 474, 160), ('g2_occhiali', 0, 22, 357, 500, 170),
                   ('g2_occhiali', 78, 95, 368, 481, 175)],
-        'reazione': [('g4_sbuffa', 0, 95), ('g3_dito', 0, 95), ('g1_pugno', 0, 95), ('g5_applaude', 0, 95)],
+        'reazione': [('g4_sbuffa', 0, 95), ('g2_occhiali', 0, 95), ('g1_pugno', 0, 95), ('g5_applaude', 0, 95)],
         'ride': [('g4_sbuffa', 0, 95)],
     },
 }
@@ -173,6 +176,7 @@ def fotogramma(shot, t, rnd_inv=False):
     if tipo == 'reazione':
         nome, a, b = c; return fotogrammi(nome)[pingpong(a, b, k)]
     nome, a, b, cx, cy, W = c
+    if not W: return fotogrammi(nome)[pingpong(a, b, k)]
     i = pingpong(a, b, k); img = fotogrammi(nome)[i].copy()
     x, y, sc, ang = traccia(nome, a, b, cx, cy, W)[i - a]
     forma = 9
