@@ -16,7 +16,8 @@ FPS = 24
 LIB = {
     'BRONCO': {
         'set': 'BANCO',
-        'parla': [('b3_spalle', 36, 95, 352, 522, 125), ('b5_appoggiato', 24, 95, 355, 560, 125), ('b4_manata', 72, 95, 350, 582, 125)],
+        # 29/12 Robi "sbavature sulla bocca di Bronco": b5_appoggiato ha gia' il ghigno coi denti, la bocca disegnata sopra fa due bocche -> solo reazione
+        'parla': [('b3_spalle', 36, 95, 352, 522, 125), ('b4_manata', 72, 95, 350, 582, 125)],
         'reazione': [('b2_ride', 8, 95), ('b4_manata', 10, 95), ('b1_asciuga', 10, 95), ('b5_appoggiato', 10, 95), ('b3_spalle', 14, 95)],
         'ride': [('b2_ride', 8, 95)],
     },
