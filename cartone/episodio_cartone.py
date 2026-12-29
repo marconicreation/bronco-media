@@ -246,6 +246,7 @@ def render_video(scene, out_mp4, testata, avvento, voce):
     cartello_bg = Image.blend(cartello_bg, Image.new('RGB', cartello_bg.size, (40, 22, 12)), 0.4)
     usa_clip = CLIP['attivo'] and cast == ('GEREMIA',)
     CVS = CV.regia(scene, testata) if usa_clip else []
+    if os.environ.get('MOSTRA_REGIA'): print('\n'.join(f'{a:5.2f}-{b:5.2f} {b-a:4.2f} {c} {t[0] if t else ""} {t[1][0] if t else ""}' for a, b, c, t, _ in CVS))
     tmp_mp4 = out_mp4 + '.video.mp4'
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', tmp_mp4], stdin=subprocess.PIPE)
@@ -340,6 +341,7 @@ def render_video(scene, out_mp4, testata, avvento, voce):
 if __name__ == '__main__':
     if '--veloce' in sys.argv: E.VELOCE['attivo'] = True; sys.argv.remove('--veloce')
     if '--clip-vere' in sys.argv: CLIP['attivo'] = True; sys.argv.remove('--clip-vere')
+    if '--clip-corte' in sys.argv: CV.CORTE['attivo'] = True; sys.argv.remove('--clip-corte')
     SENZA = '--senza-voci' in sys.argv
     if SENZA: sys.argv.remove('--senza-voci')
     J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 and not SENZA else None

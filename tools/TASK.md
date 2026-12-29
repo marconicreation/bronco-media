@@ -7,14 +7,14 @@
 4. python3 tools/caption.py pose/nuove/X.jpg pose/pubblicate/AAAA-MM-GG.jpg "battuta" --hl parola --pos top|bottom --shape oval --color N --to X,Y [--thought] --tx .. --lines N --width ..
    Poi GUARDA l'immagine con Read: il muso di Bronco (occhi, naso, bocca) non va mai coperto. Se coperto: pos bottom, fumetto più stretto/verticale (--width 0.5 --lines 4), codina verso il corpo. Ripeti finché ok.
 5. REEL (dal 13/11/2026 Robi vuole SOLO Reel, niente post immagine). Crea il video:
-   python3 tools/reel.py pose/nuove/X.jpg pose/pubblicate/AAAA-MM-GG.jpg promo/video/reel_AAAA-MM-GG.mp4 --hook "TEMA IN 1-3 PAROLE" --cta regalo
-   (--cta regalo fino al 24/12/2026 compreso, dopo usa --cta segui). Il hook è il tema del giorno (es. "BOLLETTE", "CARO SPESA"), mai nomi di persone o partiti.
+   python3 tools/reel.py pose/nuove/X.jpg pose/pubblicate/AAAA-MM-GG.jpg promo/video/reel_AAAA-MM-GG.mp4 --hook "TEMA IN 1-3 PAROLE" --cta segui
+   (sempre --cta segui: --cta regalo NON si usa più, stop vendite del 28/12). Il hook è il tema del giorno (es. "BOLLETTE", "CARO SPESA"), mai nomi di persone o partiti.
    Controlla 3 fotogrammi con Read (ffmpeg -ss 0.5 / 3 / 8.5 -i video -frames:v 1 f.jpg): testi leggibili, muso di Bronco libero.
    git add/commit/push del jpg e del mp4 (commit con user marconicreation / rmarconi79@gmail.com).
    URL video: https://raw.githubusercontent.com/marconicreation/bronco-media/main/promo/video/reel_AAAA-MM-GG.mp4 (prima di usarlo verifica con curl -sI che risponda 200).
 6. Metricool createScheduledPost: blogId 7649060, tz Europe/Rome, pubblicazione ~10 minuti dopo, media = [URL video], info.videoCoverMilliseconds 3000,
    providers [{"network":"instagram"},{"network":"facebook"}], instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}, facebookData {"type":"REEL"}.
-   Didascalia = battuta + riga vuota + "Bronco · agente IA di MarconiCreation" + riga "Regalo di Natale: il cocktail col tuo nome 👉 https://marconicreation.vercel.app/regalo?da=metricool (link anche in bio)" (fino al 24/12) + hashtag (#bronco #marconicreation #bar #carovita #reels ...).
+   Didascalia = battuta + riga vuota + "Bronco · agente IA di MarconiCreation" + riga "Segui @marconicreation" (NESSUN link, vedi STOP VENDITE) + hashtag (#bronco #marconicreation #bar #carovita #reels ...).
    Massimo 20 post/mese su Metricool: controlla state.pubblicazioni del mese, se >=20 fermati e avvisa.
 7. Aggiorna state.json (usate, pubblicazioni con data e id), push. Notifica Robi con la battuta e il link al video.
 

@@ -145,8 +145,27 @@ def pingpong(a, b, k, inverti=False):
     return seq[k % len(seq)]
 
 # ------------------------------------------------------------------ regia a clip
+# CLIP CORTE (Robi 29/12/2026 sull'Ep. 48: "riordina tutto e fai clip piu' brevi"): nessuna inquadratura oltre MAX_CORTA s;
+# le battute lunghe si spezzano nelle pause della voce, alternando chi parla e chi ascolta, e chi parla apre e chiude la battuta.
+CORTE = {'attivo': False}
+MAX_CORTA = 1.5
+
+def _tagli(s, t0, t1):
+    """Punti di taglio dentro [t0, t1]: nelle pause della voce (bocca a riposo), pezzi lunghi al massimo MAX_CORTA."""
+    n = max(1, math.ceil((t1 - t0) / MAX_CORTA))
+    if n == 1: return [t0, t1]
+    pause = [(a + b) / 2 for a, b, v in s.get('_bocche', []) if v == 9 and b - a >= 0.06 and t0 + 0.5 < (a + b) / 2 < t1 - 0.5]
+    pezzi = [t0]
+    for i in range(1, n):
+        ideale = t0 + (t1 - t0) * i / n
+        vicine = [q for q in pause if abs(q - ideale) < 0.35 and q - pezzi[-1] > 0.6]
+        pezzi.append(min(vicine, key=lambda q: abs(q - ideale)) if vicine else ideale)
+    pezzi.append(t1)
+    return pezzi
+
 def regia(scene, seme):
     """[(t0, t1, chi, tipo, voce_di)] tipo = ('parla', clip) | ('reazione', clip). Alterna le clip senza ripetere di fila."""
+    if CORTE['attivo']: return regia_corta(scene, seme)
     rnd = random.Random(seme); ultimo = {}
     def scegli(chi, tipo):
         L = LIB[chi][tipo]; ops = [c for c in L if c[0] != ultimo.get(chi)] or L
@@ -167,6 +186,31 @@ def regia(scene, seme):
             out.append((taglio, t0 + d, altro[chi], ('reazione', scegli(altro[chi], 'reazione')), s))
         else:
             out.append((t0, t0 + d, chi, ('parla', scegli(chi, 'parla')), s))
+    return out
+
+def regia_corta(scene, seme):
+    rnd = random.Random(seme); ultimo = {}
+    def scegli(chi, tipo):
+        L = LIB[chi][tipo]; ops = [c for c in L if c[0] != ultimo.get(chi)] or L
+        c = rnd.choice(ops); ultimo[chi] = c[0]; return c
+    altro = {'BRONCO': 'GEREMIA', 'GEREMIA': 'BRONCO'}
+    out = []
+    for s in scene:
+        t0, d, chi = s['_t0'], s['_dur'], s['chi']
+        if chi == 'TRIO': chi = 'BRONCO'
+        if chi not in LIB: out.append((t0, t0 + d, None, None, None)); continue
+        cues = [c for c in s.get('_bocche', []) if c[2] != 9]
+        if not cues or s.get('parla') == []:
+            tipo = 'ride' if s.get('finale') or s.get('tango') else 'reazione'
+            for a, b in zip(_tagli(s, t0, t0 + d)[:-1], _tagli(s, t0, t0 + d)[1:]):
+                out.append((a, b, chi, ('reazione', scegli(chi, tipo)), None))
+            continue
+        p = _tagli(s, t0, t0 + d); k = len(p) - 1
+        for i in range(k):
+            # chi parla apre e chiude; in mezzo si alterna con chi ascolta (con 2 pezzi: parla, poi ascolta)
+            ascolta = (i % 2 == 1) and (i != k - 1 or k == 2)
+            if ascolta: out.append((p[i], p[i + 1], altro[chi], ('reazione', scegli(altro[chi], 'reazione')), s))
+            else: out.append((p[i], p[i + 1], chi, ('parla', scegli(chi, 'parla')), s))
     return out
 
 def fotogramma(shot, t, rnd_inv=False):
