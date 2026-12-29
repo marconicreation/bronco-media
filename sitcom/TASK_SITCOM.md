@@ -36,8 +36,8 @@ Si aggiungono alle regole DUO (aggancio nel 1° secondo, loop, storie in 2 parti
    "Secondo uno studio che ho fatto io adesso..." di Geremia). Niente nomi di persone o partiti, niente cifre precise, niente fatti inventati.
 7. REGALI IN CAMBIO DI LIKE O FOLLOW: NO. In Italia un premio sopra 1 € legato a like/follow è un concorso a premi (comunicazione
    al Ministero, cauzione, notaio, multe alte) e Instagram, Facebook e TikTok tolgono visibilità ai post che chiedono like/follow
-   in cambio di qualcosa. Al suo posto, SOLO se Robi dice sì: il TRAGUARDO DI GEREMIA (vedi in fondo a questa sezione).
-   TRAGUARDO DI GEREMIA (IN ATTESA DEL SÌ DI ROBI: non usarlo finché qui non c'è scritto "APPROVATO"): Geremia giura che
+   in cambio di qualcosa. Al suo posto: il TRAGUARDO DI GEREMIA (vedi in fondo a questa sezione).
+   TRAGUARDO DI GEREMIA (APPROVATO da Robi 29/12, conta i follower TikTok+IG+FB insieme): Geremia giura che
    "a 50 follower offro da bere a tutto il bar" e ogni tanto la didascalia dice a che punto siamo ("mancano 12 follower e
    Geremia suda freddo"). Al traguardo esce una puntata speciale in cui Geremia cerca ogni scusa per non pagare. Il premio è la
    puntata, uguale per tutti: nessun premio a persone, nessuna estrazione, nessun obbligo di like o follow.
