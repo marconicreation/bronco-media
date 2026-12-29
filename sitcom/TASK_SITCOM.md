@@ -17,6 +17,32 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
+## AGGANCI CHE FANNO ABBOCCARE (Robi 29/12/2026: "fai tutto quello che va più di moda... domande, lascia in attesa"): VALE CON LA SEZIONE DUO QUI SOTTO
+Si aggiungono alle regole DUO (aggancio nel 1° secondo, loop, storie in 2 parti, Geremia risponde). Usane ALMENO 2 in ogni puntata.
+1. PROMESSA NEL PRIMO SECONDO: la prima battuta o la prima riga della didascalia promette qualcosa che arriva solo alla fine
+   ("Aspetta cosa fa Geremia col resto...", "Al terzo secondo Bronco se ne pente"). La promessa va mantenuta nell'ultima battuta.
+2. SCEGLI TU IL FINALE (solo LUNEDÌ, parte 1): la puntata si ferma davanti a una scelta con 2 strade, scritte nel cartello
+   (es. "A) Geremia paga  B) Geremia scappa"). Didascalia: "A o B? Scrivilo nei commenti: mercoledì vince la più votata 👇".
+   Nel json: "cartello": {"righe": ["A) ...", "B) ..."], "sotto": "Scegli nei commenti\nParte 2 mercoledì alle 13"}.
+   MERCOLEDÌ, prima di scrivere la parte 2, conta i commenti A/B della parte 1 (Windsor instagram + Metricool TikTok): vince
+   la più votata (pari o zero commenti = scegli tu la più buffa). La prima battuta della parte 2 lo dice: "Avete scelto voi: ...".
+3. "SOLO CHI..." / RICONOSCERSI: una battuta per puntata in cui chi guarda si riconosce (l'amico che non offre mai, lo scontrino
+   diviso, il regalo riciclato). Didascalia possibile: "Anche tu hai un amico come Geremia? 😂". MAI "tagga" o "manda a".
+4. CONTA E RIGUARDA (al massimo 1 volta a settimana, di solito venerdì): il cartello iniziale o la didascalia chiede
+   "Quante volte Geremia dice 'soldi'?" e nel video la parola torna 3-5 volte. Chi risponde deve riguardare il video.
+5. RUBRICHE NUMERATE: i titoli delle serie hanno il numero ("GEREMIA RISPONDE #1", "#2"...), così chi ne vede una cerca le altre.
+6. TEMI DAI TREND: la barzelletta classica resta la base, ma il "vestito" segue il calendario e i trend di stagione (fine anno:
+   "Cosa lascio nel 2026", "Tutti festeggiano tranne me"; gennaio: propositi contro realtà, saldi dal 5/1, Befana 6/1,
+   "Secondo uno studio che ho fatto io adesso..." di Geremia). Niente nomi di persone o partiti, niente cifre precise, niente fatti inventati.
+7. REGALI IN CAMBIO DI LIKE O FOLLOW: NO. In Italia un premio sopra 1 € legato a like/follow è un concorso a premi (comunicazione
+   al Ministero, cauzione, notaio, multe alte) e Instagram, Facebook e TikTok tolgono visibilità ai post che chiedono like/follow
+   in cambio di qualcosa. Al suo posto: il TRAGUARDO DI GEREMIA (vedi in fondo a questa sezione).
+   TRAGUARDO DI GEREMIA (APPROVATO da Robi 29/12, conta i follower TikTok+IG+FB insieme): Geremia giura che
+   "a 50 follower offro da bere a tutto il bar" e ogni tanto la didascalia dice a che punto siamo ("mancano 12 follower e
+   Geremia suda freddo"). Al traguardo esce una puntata speciale in cui Geremia cerca ogni scusa per non pagare. Il premio è la
+   puntata, uguale per tutti: nessun premio a persone, nessuna estrazione, nessun obbligo di like o follow.
+   Dove questa sezione dice altro rispetto alla sezione DUO (cartello del lunedì, didascalie), vince questa sezione.
+
 ## DUO GEREMIA + BRONCO E VIDEO CHE TENGONO FINO IN FONDO (Robi 28/12/2026, "vai con tutti e 4"): VALE PRIMA DI TUTTO IL RESTO
 Geremia è il personaggio più amato: diventa il MATTATORE (arrabbiato, tirchio, esplode). Bronco è la SPALLA che lo punzecchia e chiude.
 Bartolomeo esce di scena (voce troppo lenta): nessun suo nuovo dialogo dopo la puntata d'addio. Niente "Sciabadù".
