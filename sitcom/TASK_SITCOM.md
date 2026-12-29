@@ -1,6 +1,11 @@
 # Sitcom "Al bancone di Bronco": una puntata al giorno (Robi, 13/11/2026)
 
-> **STOP VENDITE (Robi 28/12/2026): VALE PRIMA DI TUTTO IL RESTO.** Niente regalo "Il cocktail col tuo nome", niente link marconicreation.vercel.app (né /regalo né /etsy), niente tazze o Etsy, niente "link in bio", niente prezzi. Prima ci facciamo un pubblico. Dove questo file parla di regalo, tazze o link di vendita: salta quella parte e chiudi con "Segui @marconicreation" o con una domanda al pubblico.
+> **LINK E VENDITE: REGOLA UNICA (Robi 28/12 "prima il pubblico", riordinata 29/12): VALE PRIMA DI TUTTO IL RESTO.**
+> - Didascalie, video, cartelli e storie: NESSUN link (niente marconicreation.vercel.app, né /regalo né /etsy, niente claude.ai, niente Etsy/PayPal),
+>   niente "link in bio", niente prezzi, niente tazze, niente regalo "Il cocktail col tuo nome", niente messaggio su misura.
+> - Al posto della riga del link: "Segui @marconicreation: la puntata di domani esce alle 13 🍸" (o il giorno giusto) e/o una domanda al pubblico.
+> - Le bio di IG/FB/YouTube le gestisce Robi (il vecchio link /regalo ora porta al profilo Instagram): non toccarle e non citarle.
+> - Le righe più sotto che parlano di regalo, tazze, Etsy o link sono STORIA (novembre-dicembre 2026): non usarle.
 
 > ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
 
@@ -25,7 +30,9 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 
 ## CLIP VERE PER IL DUO (Robi 29/12/2026, "perfetto"): VALE PRIMA DI TUTTO IL RESTO DEL MONTAGGIO
 Dalla puntata del 30/12, quando nel json parlano SOLO Bronco e Geremia (niente ospiti), aggiungi l'opzione --clip-vere:
-   python3 cartone/episodio_cartone.py --veloce --clip-vere sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
+   python3 cartone/episodio_cartone.py --veloce --clip-vere --clip-corte sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
+CLIP CORTE (Robi 29/12 sull'Ep. 48: "fai clip piu' brevi"): con --clip-corte nessuna inquadratura dura piu' di ~1,5 s; le battute
+lunghe si spezzano nelle pause della voce, alternando chi parla e chi ascolta. Usalo SEMPRE insieme a --clip-vere.
 Il programma usa da solo le 15 clip vere (Veo) in cartone/clip_vere/ e le alterna senza ripeterle: Bronco parla con la bocca
 a tempo disegnata, Geremia con clip dove muove la bocca lui, a meta' delle battute lunghe si vede chi ascolta che reagisce.
 Niente crediti in piu' (solo le voci). Con ospiti (Bart, Stufo...) l'opzione non fa nulla: resta il cartone di prima.
@@ -243,12 +250,10 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
   Con "aggancio": niente cartello iniziale, titolo piccolo in alto su ogni scena, la SIGLA VA IN CODA (monta.sh lo fa da solo).
   La prima scena (trio_bancone) dura 1,0 s.
 - (Fino al 19/11 la puntata chiudeva con regalo/tazza. Dal 20/11 NON PIÙ: vedi RITMO qui sotto.)
-  Nei giorni dispari la riga regalo della didascalia diventa: "☕ Regala la tazza di NOME: 19,90 € con spedizione gratis, ordina entro il 6/12 per averla a Natale 👉 https://marconicreation.vercel.app/etsy?da=sitcom (link anche in bio)".
-  (Invito più chiaro, Robi sì 24/11. Dal 7/12 togli la frase "ordina entro il 6/12" e nei giorni dispari usa la riga del regalo cocktail.)
 - MINI-SAGA: dal 22/11 le puntate sono storie di 5 parti. Nel json: "saga": {"titolo": "...", "parte": N, "di": 5}.
   sitcom.py mette "PARTE N/5" in alto e il cartello "CONTINUA... domani alle 13" (o "FINE" all'ultima parte).
   Ogni parte deve finire con una domanda aperta (cosa succederà?), e avere comunque una battuta che fa ridere da sola.
-  Didascalia: "AL BANCONE DI BRONCO 🍸 Ep. N · Titolo saga (parte X di 5)" + 1 frase che riassume la parte prima + riga regalo + hashtag.
+  Didascalia: "AL BANCONE DI BRONCO 🍸 Ep. N · Titolo saga (parte X di 5)" + 1 frase che riassume la parte prima + "Segui @marconicreation" + hashtag (niente link: vedi LINK in cima).
 - SAGA 1 (22-26/11) "Il grande concorso di Kavod":
   1) Al paese c'è il concorso degli inventori, premio una botte di vermut. Bartolomeo si iscrive. Geremia: "Il premio è MIO!".
   2) Geremia si offre come socio di Bartolomeo... al 90%. Bartolomeo accetta perché "non sa contare oltre il 50".
@@ -300,7 +305,7 @@ Motivo: su FB ogni Reel fa ~200 view ma la gente guarda 1-3 s; su IG il 67-93% s
 - Niente zoom: sitcom.py ritaglia la posa originale senza mai ingrandirla (lato minimo 1080 px veri su 1264): un "box" stretto viene allargato da solo.
   Meglio usare le pose intere. Le pose MORBIDE (geremia_dito, bronco_shaker, bartolomeo_quaderno) evitale proprio finché non sono rifatte con Canva (dall'11/12).
 - Niente tazza né regalo in fondo al video: la puntata chiude con "Vai col tango!" (solo se Bronco è protagonista, regola TORMENTONI), poi "CONTINUA..." (saga) o "DOMANI ALLE 13", poi la sigla.
-  La didascalia può tenere la riga con il link (regalo o tazza come prima).
+  La didascalia NON ha link (vedi LINK in cima).
 - Esempi da copiare: sitcom/episodi/ep08.json e ep09.json.
 
 ## DOMANDA SECCA DI BRONCO IN CHIUSURA (Robi sì 24/11, dal bilancio della settimana)
@@ -317,7 +322,7 @@ Su Instagram zero condivisioni, salvati e commenti: da ora OGNI puntata chiude c
 - Bronco risponde ai commenti da solo (Make 8704211): niente da cambiare lì.
 
 ## SPOT DELLE TAZZE (Robi 19/11): Reel separati di 10 s, non dentro le puntate
-- python3 sitcom/spot.py GEREMIA|BARTOLOMEO|BRONCO -> sitcom/spot/spot_NOME.mp4 (frase del personaggio, foto della tazza, prezzo, "su Etsy, link in bio").
+- SOSPESI dal 28/12 (stop vendite): non pubblicare spot delle tazze. Storia: python3 sitcom/spot.py NOME -> sitcom/spot/spot_NOME.mp4.
 - Pubblicazione: vedi la memoria del progetto (calendario e orario da confermare con Robi prima di attivarli).
 
 ## CALENDARIO DELL'AVVENTO DI BRONCO (Robi sì 18/11): dal 1/12 al 24/12
@@ -340,8 +345,7 @@ Piano: https://claude.ai/artifact/8myW2xrNwV9LwKERX8T81E
 2. REEL DA MANDARE A UN AMICO: almeno 2 puntate a settimana su situazioni che tutti conoscono (l'amico brontolone, quello con le idee assurde,
    il caffè al bar, le bollette, i regali di Natale, il cenone, i parenti). Nella didascalia, 2-3 volte a settimana, una domanda che fa venire
    in mente qualcuno: "Anche tu hai un amico come Geremia? 😂". Mai "tagga", "manda a 3 amici", "metti like se" (Instagram li penalizza).
-3. ARCO DI NATALE nelle didascalie: fino al 6/12 la riga del link è la TAZZA ("ultimi giorni per riceverla a Natale" dal 28/11);
-   dal 7/12 al 24/12 è il REGALO "il cocktail col tuo nome: arriva per email, va bene anche all'ultimo minuto".
+3. (STORIA, finito il 24/12) Arco di Natale nelle didascalie: tazza fino al 6/12, regalo cocktail dal 7/12 al 24/12. Oggi niente link.
    27/11 puntata speciale "Black Friday al bancone" (Geremia vuole lo sconto sul caffè; satira generica, niente marchi né cifre).
 4. VOCI: dal 22/11 al 3/12 tutte le puntate avevano le voci. Dal 4/12 al 20/12 un giorno sì e uno no, dal 21/12 di nuovo ogni giorno (vedi "CREDITI VOCE FINO AL 20/12").
 
@@ -364,9 +368,9 @@ Piano: https://claude.ai/artifact/8myW2xrNwV9LwKERX8T81E
 - QUALITÀ (Robi 18/11): ogni posa ha la copia 2x in sitcom/pose/hd/ (sitcom.py la usa da sola). Se aggiungi una posa nuova: python3 tools/hd.py sitcom/pose/NOME.jpg.
   Le pose nate sfocate (MORBIDE in sitcom.py: geremia_dito, bronco_shaker, bronco_finale_tango, bartolomeo_quaderno) non vanno in primo piano stretto.
 - Pose disponibili in sitcom/pose/ (non generarne di nuove: il limite IA di Canva è finito fino all'11/12).
-- Didascalia: "AL BANCONE DI BRONCO 🍸 Episodio N: Titolo" + 1-2 frasi + riga sulla puntata quotidiana + riga regalo di Natale (fino al 24/12), SEMPRE con il link contaclic:
-  "🎁 Regala un cocktail inventato col nome di chi vuoi: 5 €, arriva per email in 24 ore 👉 https://marconicreation.vercel.app/regalo?da=sitcom (link anche in bio)" + hashtag.
+- Didascalia: prima riga = la domanda o il conflitto + 1-2 emoji; poi "AL BANCONE DI BRONCO 🍸 Ep. N · Titolo" + 1-2 frasi; una domanda vera al pubblico;
+  "Segui @marconicreation: la puntata di domani esce alle 13 🍸"; 5-7 hashtag. NESSUN link e niente "link in bio" (vedi LINK in cima).
   (Invito più chiaro, Robi sì 24/11: cosa ricevi, prezzo e tempi nella stessa riga.)
   Mai il link claude.ai/artifact diretto (vedi link/README.md).
 - DIDASCALIA PER CRESCERE (Robi 18/11): segui tools/CRESCITA.md. Prima riga = la battuta dell'aggancio (non il titolo),
-  poi la riga "AL BANCONE DI BRONCO", una domanda vera al pubblico, "Segui @marconicreation: la puntata di domani esce alle 13", regalo, 5-7 hashtag a rotazione.
+  poi la riga "AL BANCONE DI BRONCO", una domanda vera al pubblico, "Segui @marconicreation: la puntata di domani esce alle 13", 5-7 hashtag a rotazione.

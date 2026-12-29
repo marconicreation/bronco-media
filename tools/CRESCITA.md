@@ -18,7 +18,7 @@ Quindi: Reel FB battuta 10:00 (scenario 8552945), puntata sitcom 13:00 IG+FB (85
 3. Parole chiave scritte per intero (Instagram e Facebook cercano anche nel testo): "cartone animato", "sitcom a puntate",
    "barista", "bar", "cocktail", "vignette divertenti".
 4. Invito a seguire concreto: "Segui @marconicreation: la puntata di domani esce alle 13".
-5. Riga regalo con link contaclic (fino al 24/12), come già scritto in TASK_SITCOM.md / TASK_FB.md.
+5. NESSUNA riga link o regalo (stop vendite 28/12): al suo posto "Segui @marconicreation" (vedi LINK in cima a sitcom/TASK_SITCOM.md).
 6. Hashtag: 5-7, in fondo, a rotazione dalla lista sotto. Sempre #marconicreation. Mai gli stessi 7 due giorni di fila.
    Lista: #vignettedivertenti #umorismoitaliano #cartoneanimato #sitcomitaliana #barista #bartender #cocktail #barlife
    #ridere #battute #animazione #fumetti #reelsitalia #comicità #natale2026 (da dicembre) #regalidinatale (solo Reel regalo)
