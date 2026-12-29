@@ -17,6 +17,14 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
+## CLIP VERE PER IL DUO (Robi 29/12/2026, "perfetto"): VALE PRIMA DI TUTTO IL RESTO DEL MONTAGGIO
+Dalla puntata del 30/12, quando nel json parlano SOLO Bronco e Geremia (niente ospiti), aggiungi l'opzione --clip-vere:
+   python3 cartone/episodio_cartone.py --veloce --clip-vere sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
+Il programma usa da solo le 15 clip vere (Veo) in cartone/clip_vere/ e le alterna senza ripeterle: Bronco parla con la bocca
+a tempo disegnata, Geremia con clip dove muove la bocca lui, a meta' delle battute lunghe si vede chi ascolta che reagisce.
+Niente crediti in piu' (solo le voci). Con ospiti (Bart, Stufo...) l'opzione non fa nulla: resta il cartone di prima.
+Se va in errore: rilancia senza --clip-vere (cartone di prima), pubblica lo stesso e avvisa Robi.
+NON generare clip nuove da solo: costano crediti, servono il si' di Robi.
 ## AGGANCI CHE FANNO ABBOCCARE (Robi 29/12/2026: "fai tutto quello che va più di moda... domande, lascia in attesa"): VALE CON LA SEZIONE DUO QUI SOTTO
 Si aggiungono alle regole DUO (aggancio nel 1° secondo, loop, storie in 2 parti, Geremia risponde). Usane ALMENO 2 in ogni puntata.
 1. PROMESSA NEL PRIMO SECONDO: la prima battuta o la prima riga della didascalia promette qualcosa che arriva solo alla fine

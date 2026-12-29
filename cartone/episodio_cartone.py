@@ -20,6 +20,9 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'ritag
 import rig
 import episodio_pupazzi as E
 import ospiti_bosco as OB
+import clip_vere as CV
+# CLIP VERE (Robi 29/12/2026): con --clip-vere Bronco e Geremia sono clip vere (Veo) con bocca a tempo, al posto dei pezzi
+CLIP = {'attivo': False}
 # OSPITI DAL BOSCO (Robi 4/12/2026): Torso, Stufo e Penta (cartoni di Robi) entrano uno alla volta. Hanno un'inquadratura tutta loro
 # (sfondo lato clienti, senza Geremia e Bartolomeo); Stufo, una volta entrato, resta a svolazzare sopra i clienti.
 OSPITI = set(E.OSPITI); PARLANO = set(E.VOCI_ID) | OSPITI
@@ -241,6 +244,8 @@ def render_video(scene, out_mp4, testata, avvento, voce):
     stufo_dal = next((s['_t0'] + s['_dur'] for s in scene if s['chi'] == 'STUFO'), None)
     cartello_bg = Image.open(os.path.join(HERE, 'bronco', 'bar.png')).convert('RGB').resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
     cartello_bg = Image.blend(cartello_bg, Image.new('RGB', cartello_bg.size, (40, 22, 12)), 0.4)
+    usa_clip = CLIP['attivo'] and cast == ('GEREMIA',)
+    CVS = CV.regia(scene, testata) if usa_clip else []
     tmp_mp4 = out_mp4 + '.video.mp4'
     enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', tmp_mp4], stdin=subprocess.PIPE)
@@ -262,6 +267,21 @@ def render_video(scene, out_mp4, testata, avvento, voce):
                 d.multiline_text((540, 1180), s['sotto'], font=font(fz), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=12)
             scritta(d, (540, 1790), '@marconicreation', font(52), (255, 230, 190), 5)
             testata_e_bollino(img, testata, avvento)
+        elif usa_clip and any(a <= t < b and c for a, b, c, _, _ in CVS):
+            sh_ = next(q for q in CVS if q[0] <= t < q[1] and q[2])
+            fr_ = CV.fotogramma(sh_, t)
+            z = 1 + 0.035 * min(1, (t - sh_[0]) / 3.0)                          # lenta spinta in avanti
+            if ULTIMA and ULTIMA[0] <= t < ULTIMA[1]: z *= 1 + 0.10 * min(1, (t - ULTIMA[0]) / 0.12)   # zoom d'impatto finale
+            sh = 0
+            sc_now = next((x for x in scene if x['_t0'] <= t < x['_t0'] + x['_dur']), None)
+            if sc_now and sc_now['chi'] in ('GEREMIA', 'BRONCO') and urla(sc_now.get('testo') or '') and t - sc_now['_t0'] < 0.3:
+                sh = (1 - (t - sc_now['_t0']) / 0.3) * (9 if sc_now['chi'] == 'GEREMIA' else 6)
+            h_, w_ = fr_.shape[:2]; cw, ch = w_ / z, h_ / z
+            x0 = (w_ - cw) / 2 + math.sin(t * 90) * sh; y0 = (h_ - ch) * 0.4 + math.cos(t * 77) * sh
+            x0 = max(0, min(w_ - cw, x0)); y0 = max(0, min(h_ - ch, y0))
+            img = Image.fromarray(fr_[int(y0):int(y0 + ch), int(x0):int(x0 + cw)]).resize((1080, 1920), Image.LANCZOS)
+            testata_e_bollino(img, testata, avvento)
+            sottotitoli(img, t, PAROLE)
         elif set_ == 'OSPITE':
             bg, fg, ytop = SET['CLIENTI']; c = bg.copy(); P = OSP_POS[chi_q]; k = rig.S
             b = OSP_BOCCA.get(bocca_ospite(chi_q, t, scene), 0); occ = ((t + 0.7) % 3.3) >= 0.13
@@ -319,6 +339,7 @@ def render_video(scene, out_mp4, testata, avvento, voce):
 
 if __name__ == '__main__':
     if '--veloce' in sys.argv: E.VELOCE['attivo'] = True; sys.argv.remove('--veloce')
+    if '--clip-vere' in sys.argv: CLIP['attivo'] = True; sys.argv.remove('--clip-vere')
     SENZA = '--senza-voci' in sys.argv
     if SENZA: sys.argv.remove('--senza-voci')
     J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 and not SENZA else None
