@@ -17,6 +17,12 @@ Instagram @marconicreation e sulla pagina Facebook MarconiCreation (Portovenere)
 > Vedi la sezione "CREDITI VOCE FINO AL 20/12" qui sotto: fino al 20/12 un giorno sì e uno no la puntata è SENZA voci e più corta;
 > dalla puntata del 21/12, a crediti ricaricati, si torna alle voci ogni giorno.
 
+> **PUNTATA DEL 30/12/2026 GIÀ PRONTA, IN ATTESA DEL SÌ DI ROBI (29/12 sera).** sitcom/episodi/ep48.json + ep48.mp4
+> ("Il cappotto sullo sgabello", voci fatte, clip vere) li ha preparati il thread "Preparare la puntata del 30/12 da approvare".
+> La routine della sera del 29/12 NON la rifà, NON la sovrascrive e NON scrive la key "puntata" (al punto 2 NON andare al punto 6):
+> la key la scrive quel thread solo dopo il sì di Robi. Quella sera la routine fa solo il resto (pillola ecc.) e non manda copione.
+> Dal 30/12 sera (puntata del 31/12) tutto torna normale.
+
 ## CLIP VERE PER IL DUO (Robi 29/12/2026, "perfetto"): VALE PRIMA DI TUTTO IL RESTO DEL MONTAGGIO
 Dalla puntata del 30/12, quando nel json parlano SOLO Bronco e Geremia (niente ospiti), aggiungi l'opzione --clip-vere:
    python3 cartone/episodio_cartone.py --veloce --clip-vere sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
