@@ -1,0 +1,25 @@
+{
+ "numero": 48,
+ "titolo": "Il cappotto sullo sgabello",
+ "data": "2026-12-30",
+ "tipo_aggancio": "conflitto",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Fermi tutti! Lo sgabello vuoto è mio: c'è sopra il mio cappotto!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E perché ce l'hai messo, Geremia?", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Così nessuno si siede e io non pago il posto in più!", "battute": 2},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Guarda che qui er posto nun se paga. È gratis!", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "Gratis?! Allora ci metto anche cappello, sciarpa e calzini!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Tu c'hai n'amico che tiene er posto cor cappotto? Scrivilo sotto!", "battute": 2}
+ ],
+ "loop": true,
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Geremia occupa lo sgabello vuoto col cappotto... aspetta cosa ci mette alla fine 🧥😂\n\nAL BANCONE DI BRONCO 🍸 Ep. 48 · Il cappotto sullo sgabello\nBartolomeo è partito e il suo sgabello è rimasto vuoto. Geremia ci piazza sopra il cappotto per non pagare il posto in più. Quando Bronco gli dice che il posto è gratis... ci mette sopra tutto il resto 😂\n\nAnche tu hai un amico che tiene il posto col cappotto? Scrivilo nei commenti 👇\n\n🍻 Geremia ha giurato: a 50 follower offre da bere a tutto il bar. Ne manca una ventina e lui suda già freddo 😰\n\nSegui @marconicreation: la puntata di domani esce alle 13 🍸\n\n#sitcom #cartonianimati #umorismo #bar #amici #tirchio #marconicreation"
+}
