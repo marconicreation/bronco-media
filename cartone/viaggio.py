@@ -12,6 +12,8 @@ Nel json, ogni scena puo' avere:
                           chi parla apre e chiude, in mezzo chi ascolta (pezzi al massimo ~1,5 s, tagli nelle pause della voce).
   "durata": secondi       solo per INSERTO/CAPRA (di solito 1,5-3,5 s)
   "effetti": [["motore", 0.0, -6], ...]  suono, secondi dall'inizio della scena, volume dB (cartone/viaggio/suoni/ o effetti/)
+  "clip": ["img:cartone/viaggio/sfondi/baita.png"]   un'immagine ferma come inquadratura (la cinepresa la muove)
+  "fuori": {"pano": "...png", "vicini": [...]}       paesaggio nuovo dietro i finestrini (vedi cartone/finestrino.py), anche per tutta la puntata
   "da": n                 primo fotogramma della clip (0-95), per saltare un pezzo
 Nel json della puntata:
   "testata": "DECIDETE VOI · PUNTATA 1"
@@ -31,7 +33,16 @@ MOSSE = ['avanti', 'destra', 'indietro', 'sinistra', 'su', 'avanti', 'giu']
 GIALLO = EC.GIALLO; font = EC.font; scritta = EC.scritta
 
 _fr = {}
+def info(nome):
+    return CAT.get(nome) or {'chi': 'INSERTO', 'tipo': 'azione', 'da': 0, 'a': 95, 'dove': 'fuori'}
+
 def fotogrammi(nome):
+    if nome.startswith('img:'):   # immagine ferma (es. un esterno nuovo): la muove la cinepresa
+        if nome not in _fr:
+            im = Image.open(os.path.join(REPO, nome[4:])).convert('RGB'); W_, H_ = im.size; r = max(720 / W_, 1280 / H_)
+            im = im.resize((int(W_ * r) + 1, int(H_ * r) + 1), Image.LANCZOS); x = (im.width - 720) // 2; y = (im.height - 1280) // 2
+            _fr[nome] = [np.array(im.crop((x, y, x + 720, y + 1280)))] * 96
+        return _fr[nome]
     if nome not in _fr:
         if len(_fr) >= 4: _fr.pop(next(iter(_fr)))
         raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(CLIPDIR, nome + '.mp4'), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
@@ -68,7 +79,7 @@ def regia(scene, seme):
             L = s['clip']; p = tagli(s, t0, t0 + d, len(L))
             for i, n in enumerate(L):
                 n, _, f0 = n.partition('@')   # "b_parla@48" = la stessa clip ma da un altro fotogramma
-                da = int(f0) if f0 else (s.get('da', CAT[n].get('da', 0)) if i == 0 else CAT[n].get('da', 0))
+                da = int(f0) if f0 else (s.get('da', info(n).get('da', 0)) if i == 0 else info(n).get('da', 0))
                 out.append((p[i], p[i + 1], n, da)); usate[n] = usate.get(n, 0) + 1
             ultima = L[-1].split('@')[0]; continue
         chi = s['chi'] if s['chi'] in altro else 'DUO'
@@ -78,17 +89,23 @@ def regia(scene, seme):
             if ascolta: n = scegli(rnd.choice([altro[chi], 'DUO']), 'ascolta', ultima)
             elif chi in altro: n = scegli(chi, 'parla', ultima)
             else: n = scegli('DUO', 'azione', ultima)
-            out.append((p[i], p[i + 1], n, CAT[n].get('da', 0))); ultima = n
+            out.append((p[i], p[i + 1], n, info(n).get('da', 0))); ultima = n
     return out
 
-def frame_clip(nome, inizio, k):
-    fr = fotogrammi(nome); a = CAT[nome].get('a', len(fr) - 1); a = min(a, len(fr) - 1)
+def frame_clip(nome, inizio, k, t=0.0, fuori=None):
+    fr = fotogrammi(nome); a = info(nome).get('a', len(fr) - 1); a = min(a, len(fr) - 1)
     i = inizio + k
     if i > a:   # avanti e indietro se il pezzo e' piu' lungo della clip
         L = a - inizio
         if L <= 0: i = a
         else:
             q = (i - inizio) % (2 * L); i = inizio + (q if q <= L else 2 * L - q)
+    if fuori and info(nome).get('finestrini'):   # paesaggio nuovo dietro i vetri (cartone/finestrino.py)
+        try:
+            import finestrino
+            return finestrino.applica(nome, fr, i, t, info(nome), fuori)
+        except Exception as e:
+            print('finestrino non riuscito, clip com\'era:', e, file=sys.stderr); info(nome)['finestrini'] = None
     return fr[i]
 
 def cartello_scelta(bg, ch, t, testata):
@@ -122,7 +139,7 @@ def render(scene, ep, out_mp4, voce):
     ch = ep.get('scelta'); bg = None
     if ch:
         n = ch.get('clip') or next(x[2] for x in reversed(REG) if x[2])
-        f = fotogrammi(n)[min(len(fotogrammi(n)) - 1, CAT[n].get('a', 95))]
+        f = fotogrammi(n)[min(len(fotogrammi(n)) - 1, info(n).get('a', 95))]
         bg = Image.fromarray(f).resize((1080, 1920), Image.LANCZOS).filter(ImageFilter.GaussianBlur(14))
         bg = Image.blend(bg, Image.new('RGB', bg.size, (20, 14, 30)), 0.45)
     tmp = out_mp4 + '.video.mp4'
@@ -136,7 +153,8 @@ def render(scene, ep, out_mp4, voce):
             sc = next(x for x in scene if x['chi'] == 'CARTELLO')
             img = cartello_scelta(bg, ch, t - sc['_t0'], testata) if ch else Image.new('RGB', (1080, 1920))
         else:
-            f = frame_clip(nome, inizio, int((t - t0) * FPS))
+            scn = next((x for x in scene if x['_t0'] <= t < x['_t0'] + x['_dur']), {})
+            f = frame_clip(nome, inizio, int((t - t0) * FPS), t, scn.get('fuori', ep.get('fuori')))
             # CINEPRESA che si muove (Robi 30/12): ogni inquadratura ha il suo movimento, piu' un leggero "a mano"
             k = REG.index(sh_); mov = MOSSE[(k * 3 + ep.get('numero', 0)) % len(MOSSE)]
             u = min(1, (t - t0) / max(0.5, t1 - t0)); u = u * u * (3 - 2 * u)
@@ -152,7 +170,7 @@ def render(scene, ep, out_mp4, voce):
             if sc and sc['chi'] in E.VOCI_ID and EC.urla(sc.get('testo') or '') and t - sc['_t0'] < 0.3:
                 scuoti = (1 - (t - sc['_t0']) / 0.3) * (10 if sc['chi'] == 'GEREMIA' else 7)
             if sc and sc.get('scossa') and t - sc['_t0'] < 0.5: scuoti = (1 - (t - sc['_t0']) / 0.5) * 14
-            mano = 2.5 if CAT[nome].get('dove') == 'cabina' else 1.2                                  # camper che vibra
+            mano = 2.5 if info(nome).get('dove') == 'cabina' else 1.2                                  # camper che vibra
             h, w = f.shape[:2]; cw, chh = w / z, h / z
             x0 = (w - cw) * px + math.sin(t * 90) * scuoti + math.sin(t * 2.3) * mano + math.sin(t * 13.1) * mano * 0.4
             y0 = (h - chh) * py + math.cos(t * 77) * scuoti + math.cos(t * 1.7) * mano + math.sin(t * 17.3) * mano * 0.5
@@ -213,7 +231,7 @@ if __name__ == '__main__':
     grezze = ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']
     scene = [s for s in scene if s['chi'] != 'CARTELLO']
     for s, g in zip(scene, grezze):
-        for k in ('clip', 'durata', 'effetti', 'da', 'scossa'):
+        for k in ('clip', 'durata', 'effetti', 'da', 'scossa', 'fuori'):
             if k in g: s[k] = g[k]
     if ep.get('scelta'): scene.append({'chi': 'CARTELLO', 'righe': [], 'testo': '', 'battute': ep['scelta'].get('durata', 4.0) / E.BAR})
     T = tempfile.mkdtemp()
