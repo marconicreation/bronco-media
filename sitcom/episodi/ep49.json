@@ -1,0 +1,25 @@
+{
+ "numero": 49,
+ "titolo": "Il Capodanno a costo zero",
+ "data": "2026-12-31",
+ "tipo_aggancio": "promessa",
+ "protagonista": "GEREMIA",
+ "aggancio": {
+  "img": "pose/geremia_strilla.jpg",
+  "chi": "GEREMIA",
+  "testo": "Quest'anno Capodanno a costo zero. Ho un piano!",
+  "battute": 2
+ },
+ "scene": [
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "Sentiamo. E i botti?", "battute": 2},
+  {"img": "pose/geremia_braccia.jpg", "chi": "GEREMIA", "testo": "Li guardo dalla finestra dei vicini. Gratis!", "battute": 2},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E er brindisi a mezzanotte?", "battute": 2},
+  {"img": "pose/geremia_strilla.jpg", "chi": "GEREMIA", "testo": "A mezzanotte dormo! L'anno nuovo arriva lo stesso, e non costa niente!", "battute": 2},
+  {"img": "pose/geremia_bocca_aperta.jpg", "chi": "", "testo": "...", "battute": 1},
+  {"img": "pose/bronco_papillon.jpg", "chi": "BRONCO", "testo": "E tu? Capodanno a costo zero o festa grande? Scrivilo sotto!", "battute": 2}
+ ],
+ "loop": true,
+ "voci": true,
+ "ritmo": true,
+ "didascalia": "Geremia ha il piano perfetto per un Capodanno a costo zero... aspetta cosa fa a mezzanotte 🎆😴\n\nAL BANCONE DI BRONCO 🍸 Ep. 49 · Il Capodanno a costo zero\nGeremia non vuole spendere niente per l'ultima sera dell'anno: i botti li guarda dalla finestra dei vicini. E per il brindisi di mezzanotte ha un'idea ancora più tirchia 😂\n\nE tu? Capodanno a costo zero o festa grande? Scrivilo nei commenti 👇\n\n🍻 Geremia ha giurato: a 50 follower offre da bere a tutto il bar. Lui spera che non arrivino mai 😰\n\nSegui @marconicreation: domani, 1° gennaio, alle 13 Bronco e Geremia hanno una sorpresa per voi 🚐\n\nBuon anno dal bancone! 🥂\n\n#sitcom #cartonianimati #umorismo #capodanno #amici #tirchio #marconicreation"
+}
