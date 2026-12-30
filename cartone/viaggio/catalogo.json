@@ -1,0 +1,15 @@
+{
+  "du_guida":     {"chi": "DUO",     "tipo": "azione",  "da": 0, "a": 95, "dove": "cabina", "nota": "Bronco guida felice, Geremia braccia conserte, capra dietro"},
+  "du_capra":     {"chi": "DUO",     "tipo": "azione",  "da": 0, "a": 95, "dove": "cabina", "nota": "la capra spunta tra i sedili, Geremia si gira di scatto"},
+  "du_litigano":  {"chi": "DUO",     "tipo": "ascolta", "da": 0, "a": 95, "dove": "cabina", "nota": "Geremia protesta agitando la mano, Bronco sorride"},
+  "du_sobbalzo":  {"chi": "DUO",     "tipo": "azione",  "da": 0, "a": 95, "dove": "cabina", "nota": "buca: sobbalzano tutti e tre"},
+  "camper_parte": {"chi": "INSERTO", "tipo": "azione",  "da": 0, "a": 95, "dove": "bar",    "nota": "camper davanti al bar, nuvola di fumo nero, parte e sparisce"},
+  "capra_bela":   {"chi": "CAPRA",   "tipo": "azione",  "da": 0, "a": 95, "dove": "cabina", "nota": "capra che mastica la tendina a fiori"},
+  "b_parla":      {"chi": "BRONCO",  "tipo": "parla",   "da": 0, "a": 95, "dove": "cabina", "nota": "Bronco al volante, si gira e parla gesticolando"},
+  "b_camera":     {"chi": "BRONCO",  "tipo": "parla",   "da": 0, "a": 95, "dove": "cabina", "nota": "Bronco guarda in camera, ammicca (per il 'decidete voi')"},
+  "b_ride":       {"chi": "BRONCO",  "tipo": "parla",   "da": 0, "a": 95, "dove": "cabina", "nota": "Bronco ride a bocca spalancata"},
+  "g_parla":      {"chi": "GEREMIA", "tipo": "parla",   "da": 0, "a": 95, "dove": "cabina", "nota": "Geremia passeggero, parla aprendo la mano"},
+  "g_urla":       {"chi": "GEREMIA", "tipo": "parla",   "da": 0, "a": 95, "dove": "cabina", "nota": "Geremia urla col pugno alzato"},
+  "g_ascolta":    {"chi": "GEREMIA", "tipo": "ascolta", "da": 0, "a": 95, "dove": "cabina", "nota": "Geremia ascolta scettico, si sistema gli occhiali"},
+  "bivio":        {"chi": "INSERTO", "tipo": "azione",  "da": 0, "a": 95, "dove": "bivio",  "nota": "cartello NORD/SUD, camper fermo, nevischio"}
+}

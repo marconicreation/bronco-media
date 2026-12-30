@@ -7,6 +7,45 @@
 > - Le bio di IG/FB/YouTube le gestisce Robi (il vecchio link /regalo ora porta al profilo Instagram): non toccarle e non citarle.
 > - Le righe più sotto che parlano di regalo, tazze, Etsy o link sono STORIA (novembre-dicembre 2026): non usarle.
 
+> **NUOVO FORMATO "DECIDETE VOI" (Robi 30/12/2026, sì a Ep. 50 alle 20:30): VALE PRIMA DI TUTTO IL RESTO, ANCHE DEL PIANO 2027.**
+> Bronco e Geremia hanno chiuso il bar e girano l'Italia su un vecchio camper con una capra. Ogni puntata finisce con una scelta A/B
+> che il pubblico vota nei commenti; la puntata dopo segue la scelta vincente. Robi: "non lesinare con la regia, tutti i giorni".
+> - **SERA DEL 30/12** (puntata del 31/12): normale, come sotto (Capodanno di Geremia). Quella puntata è la **Ep. 49** (la 50 esiste già).
+> - **SERA DEL 31/12**: la puntata del 1/1/2027 è GIÀ PRONTA e approvata: sitcom/episodi/ep50.json + ep50.mp4 ("La partenza").
+>   Al punto 2 la trovi e vai al punto 6 (scrivi la key "puntata" per 2027-01-01). NON rifarla, NON fare la barzelletta.
+> - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
+>   1. Conta i voti dell'ultima puntata DECIDETE VOI: commenti con "A" o "B" (anche "a", "🅰️", "nord"...) su Instagram (Windsor, instagram),
+>      TikTok (Windsor tiktok_organic o Metricool) e Facebook (Metricool). Somma tutto. Pari o zero voti = "la monetina di Geremia"
+>      (scegli a caso e dillo nella puntata). Scrivi i numeri a Robi nel messaggio serale.
+>   2. Scrivi la puntata nuova (numero = ultimo + 1) che segue la scelta vincente. Apertura: "Avete scelto A!" (o B) detto dal protagonista.
+>      Idee già pronte per le prime puntate: /mnt/project-files/format_decidete_voi/prime_3_puntate.md (copia anche in memoria del thread).
+>      25-40 s, 5-8 battute di Bronco e Geremia con le voci (eleven_v3, una chiamata per battuta, max ~350 caratteri in tutto), 2-3 INSERTI
+>      muti (paesaggio, camper, capra) e sempre il cartello finale "scelta" con due opzioni A/B corte e chiare.
+>      Una mini-storia si chiude ogni 3-4 puntate e ne parte un'altra. La capra resta (il nome lo sceglie il pubblico con un voto).
+>      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere o partiti.
+>      Tormentoni solo ogni tanto e solo dal protagonista. "finale": false (niente "Vai col tango" in coda).
+>   3. Monta con il montaggio nuovo (solo clip vere, cinepresa che si muove da sola):
+>      python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce sitcom/episodi/epNN.json   (numeri dei file delle voci)
+>      python3 cartone/viaggio.py sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
+>      Istruzioni del json in cima a cartone/viaggio.py (esempio completo: sitcom/episodi/ep50.json). Clip disponibili e cosa mostrano:
+>      cartone/viaggio/catalogo.json. Usa "nome@fotogramma" per non ripetere la stessa clip dall'inizio. Controlla 4 fotogrammi e il volume (~-17 dB).
+>   4. CLIP NUOVE (Robi 30/12: "sfondi nuovi", "anche la cinepresa si muova"): quando la storia va in un posto nuovo (neve, mare, baita...)
+>      puoi fare AL MASSIMO 1 immagine di partenza + 3 clip nuove a puntata, SOLO se dopo restano almeno 9.000 crediti ElevenLabs
+>      (controlla con account_get_usage; ~7.700 servono alle voci fino al 20/1). Se non ci stanno, riusa la libreria e dillo a Robi.
+>      Ricetta (stessa dello stile delle clip esistenti): immagine gemini-3.1-flash-image 9:16 con riferimento al nodo mhCzr33N2gMp4kqgwwwh
+>      del flow uEXcTlZtfeLWPlvvgdRJ; clip veo-3.1-lite-generate-001, 4 s, 9:16, 720p, generate_audio false, connect_from = l'immagine,
+>      negative_prompt "3D, realistic, photo, text, subtitles, logo, watermark, extra characters, style change, morphing, extra fingers",
+>      NIENTE enhance_prompt. Nel prompt scrivi SEMPRE anche il movimento di macchina (es. "slow dolly-in", "camera tracks alongside the camper",
+>      "landscape scrolls past the window"). Scarica in cartone/viaggio/clip/ e aggiungile a catalogo.json (chi, tipo, dove, nota).
+>      Mai modelli più cari (Kling, Seedance, gemini-3-pro-image) senza il sì di Robi.
+>   5. Didascalia: riga 1 aggancio, poi "DECIDETE VOI · Puntata N · Titolo", 2 righe di trama, le due scelte 🅰️/🅱️, "Scrivete A o B nei
+>      commenti 👇 Vince la lettera più votata e domani alle 13 si parte da lì", "Segui @marconicreation", hashtag (#decidetevoi #cartonianimati
+>      #viaggio #camper #capra #italia #avventura #marconicreation). Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
+>   6. Se viaggio.py va in errore: rilancia senza le clip che danno problemi; se non va proprio, monta con cartone/episodio_cartone.py --veloce
+>      e le stesse battute, pubblica lo stesso e avvisa Robi.
+>   7. PILLOLA SERALE (parte C del PIANO 2027): resta, ma la domanda NON parla più di soldi/regali: una domanda sul viaggio o una scelta
+>      ("Tu dove porteresti Bronco?", "Montagna o mare?"), presa da una puntata DECIDETE VOI già uscita quando ce ne sono.
+
 > ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
 
 Ogni giorno alle 13:00 (Europe/Rome) lo scenario Make "Puntata sitcom 13:00" pubblica la puntata del giorno come REEL su
