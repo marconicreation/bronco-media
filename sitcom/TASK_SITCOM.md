@@ -29,15 +29,24 @@
 >      python3 cartone/viaggio.py sitcom/episodi/epNN.json sitcom/episodi/epNN.mp4 /tmp/voci_epNN
 >      Istruzioni del json in cima a cartone/viaggio.py (esempio completo: sitcom/episodi/ep50.json). Clip disponibili e cosa mostrano:
 >      cartone/viaggio/catalogo.json. Usa "nome@fotogramma" per non ripetere la stessa clip dall'inizio. Controlla 4 fotogrammi e il volume (~-17 dB).
->   4. CLIP NUOVE (Robi 30/12: "sfondi nuovi", "anche la cinepresa si muova"): quando la storia va in un posto nuovo (neve, mare, baita...)
->      puoi fare AL MASSIMO 1 immagine di partenza + 3 clip nuove a puntata, SOLO se dopo restano almeno 9.000 crediti ElevenLabs
->      (controlla con account_get_usage; ~7.700 servono alle voci fino al 20/1). Se non ci stanno, riusa la libreria e dillo a Robi.
->      Ricetta (stessa dello stile delle clip esistenti): immagine gemini-3.1-flash-image 9:16 con riferimento al nodo mhCzr33N2gMp4kqgwwwh
->      del flow uEXcTlZtfeLWPlvvgdRJ; clip veo-3.1-lite-generate-001, 4 s, 9:16, 720p, generate_audio false, connect_from = l'immagine,
->      negative_prompt "3D, realistic, photo, text, subtitles, logo, watermark, extra characters, style change, morphing, extra fingers",
->      NIENTE enhance_prompt. Nel prompt scrivi SEMPRE anche il movimento di macchina (es. "slow dolly-in", "camera tracks alongside the camper",
->      "landscape scrolls past the window"). Scarica in cartone/viaggio/clip/ e aggiungile a catalogo.json (chi, tipo, dove, nota).
->      Mai modelli più cari (Kling, Seedance, gemini-3-pro-image) senza il sì di Robi.
+>   4. POSTI NUOVI = PAESAGGI, NON CLIP (Robi 30/12 21:21 "da domani vai con la nuova linea", dopo le prove del finestrino a strati):
+>      i movimenti dei personaggi si RIUSANO dalla libreria; per un posto nuovo (neve, mare, baita...) cambia solo cosa si vede fuori.
+>      a) 1 PANORAMA largo del posto (circa 600 crediti): gemini-3.1-flash-image, aspect_ratio 16:9, solo paesaggio, niente personaggi,
+>         niente scritte, stesso stile acquerello disegnato a mano delle clip (riferimento al nodo mhCzr33N2gMp4kqgwwwh del flow uEXcTlZtfeLWPlvvgdRJ),
+>         con cielo in alto, montagne/orizzonte, campi o mare nel mezzo, terreno vicino in basso. Salvalo in cartone/viaggio/sfondi/<posto>.png.
+>         Nel json della puntata: "fuori": {"pano": "cartone/viaggio/sfondi/<posto>.png", "vicini": ["cartone/viaggio/sfondi/<albero>.png"]}
+>         -> nelle clip di Bronco al volante (b_parla, b_ride, b_camera) il paesaggio scorre A STRATI dietro i vetri (cartone/finestrino.py).
+>         "vicini" = 1-2 png con trasparenza (alberi, pali, cespugli) ritagliati dal panorama con rembg (gratis). Serve: pip install "rembg[cpu]".
+>      b) Per le scene da fuori: 0-2 immagini del posto con il camper (circa 600 crediti l'una), usate come inquadratura ferma
+>         ("clip": ["img:cartone/viaggio/sfondi/<posto>_camper.png"]): la cinepresa la muove da sola.
+>      c) CLIP VERE NUOVE solo per un'azione grossa che le immagini non possono fare (la capra che scappa, il camper nella neve):
+>         AL MASSIMO 1 a puntata. Ricetta: veo-3.1-lite-generate-001, 4 s, 9:16, 720p, generate_audio false, connect_from = immagine di partenza,
+>         negative_prompt "3D, realistic, photo, text, subtitles, logo, watermark, extra characters, style change, morphing, extra fingers",
+>         NIENTE enhance_prompt, e nel prompt SEMPRE il movimento di macchina ("slow dolly-in", "camera tracks alongside the camper").
+>         Scarica in cartone/viaggio/clip/ e aggiungila a catalogo.json (chi, tipo, dove, nota).
+>      In tutto MAI sotto 9.000 crediti ElevenLabs rimasti (controlla con account_get_usage; ~7.700 servono alle voci fino al 20/1):
+>      se non ci stanno, riusa panorami e clip che ci sono e dillo a Robi. Mai modelli più cari (Kling, Seedance, gemini-3-pro-image) senza il suo sì.
+>      Geremia da solo NON si stacca bene dallo sfondo: le sue clip restano com'erano (si vede il paesaggio vecchio, va bene così).
 >   5. Didascalia: riga 1 aggancio, poi "DECIDETE VOI · Puntata N · Titolo", 2 righe di trama, le due scelte 🅰️/🅱️, "Scrivete A o B nei
 >      commenti 👇 Vince la lettera più votata e domani alle 13 si parte da lì", "Segui @marconicreation", hashtag (#decidetevoi #cartonianimati
 >      #viaggio #camper #capra #italia #avventura #marconicreation). Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
