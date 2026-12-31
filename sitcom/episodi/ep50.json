@@ -7,17 +7,127 @@
   "testata": "DECIDETE VOI · PUNTATA 1",
   "finale": false,
   "voci": true,
-  "aggancio": {"chi": "GEREMIA", "testo": "Bronco... perché nel camper c'è una capra?!", "clip": ["du_capra", "g_urla"], "battute": 2},
+  "aggancio": {
+    "chi": "GEREMIA",
+    "testo": "Bronco... perché nel camper c'è una capra?!",
+    "clip": [
+      "du_capra",
+      "g_urla"
+    ],
+    "battute": 2
+  },
   "scene": [
-    {"chi": "BRONCO", "testo": "Era già dentro quando l'ho preso. Ormai è de famiglia!", "clip": ["b_parla", "capra_bela", "b_parla@50"], "effetti": [["swoosh", -0.12, -15], ["belato", 1.35, -6]], "battute": 2},
-    {"chi": "GEREMIA", "testo": "E questo rottame dovrebbe partire?!", "clip": ["g_parla", "du_litigano"], "battute": 2},
-    {"chi": "INSERTO", "testo": "...", "clip": ["camper_parte"], "durata": 3.6, "effetti": [["motore", 0.0, -5]]},
-    {"chi": "INSERTO", "testo": "...", "clip": ["du_sobbalzo"], "da": 30, "durata": 1.7, "scossa": true, "effetti": [["boing", 0.25, -9]]},
-    {"chi": "BRONCO", "testo": "Visto? Va come un treno!", "clip": ["b_ride", "du_guida"], "battute": 2},
-    {"chi": "INSERTO", "testo": "...", "clip": ["bivio"], "durata": 2.6, "effetti": [["swoosh", -0.12, -13]]},
-    {"chi": "GEREMIA", "testo": "E adesso, da che parte andiamo?", "clip": ["g_parla@40", "g_ascolta"], "battute": 2},
-    {"chi": "BRONCO", "testo": "Boh! Decidete voi.", "clip": ["b_camera"], "battute": 2}
+    {
+      "chi": "BRONCO",
+      "testo": "Era già dentro quando l'ho preso. Ormai è de famiglia!",
+      "clip": [
+        "b_parla",
+        "capra_bela",
+        "b_parla@50"
+      ],
+      "effetti": [
+        [
+          "swoosh",
+          -0.12,
+          -15
+        ],
+        [
+          "belato",
+          1.35,
+          -6
+        ]
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "GEREMIA",
+      "testo": "E questo rottame dovrebbe partire?!",
+      "clip": [
+        "g_parla",
+        "du_litigano"
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "INSERTO",
+      "testo": "...",
+      "clip": [
+        "camper_parte"
+      ],
+      "durata": 3.6,
+      "effetti": [
+        [
+          "motore",
+          0.0,
+          -5
+        ]
+      ]
+    },
+    {
+      "chi": "INSERTO",
+      "testo": "...",
+      "clip": [
+        "du_sobbalzo"
+      ],
+      "da": 30,
+      "durata": 1.7,
+      "scossa": true,
+      "effetti": [
+        [
+          "boing",
+          0.25,
+          -9
+        ]
+      ]
+    },
+    {
+      "chi": "BRONCO",
+      "testo": "Visto? Va come un treno!",
+      "clip": [
+        "b_ride",
+        "du_guida"
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "INSERTO",
+      "testo": "...",
+      "clip": [
+        "bivio"
+      ],
+      "durata": 2.6,
+      "effetti": [
+        [
+          "swoosh",
+          -0.12,
+          -13
+        ]
+      ]
+    },
+    {
+      "chi": "GEREMIA",
+      "testo": "E adesso, da che parte andiamo?",
+      "clip": [
+        "g_parla@40",
+        "g_ascolta"
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "BRONCO",
+      "testo": "Boh! Decidete voi.",
+      "clip": [
+        "b_camera"
+      ],
+      "battute": 2
+    }
   ],
-  "scelta": {"A": "NORD: montagna e neve", "B": "SUD: mare d'inverno", "sotto": "Scrivete A o B nei commenti\ndomani si parte!", "clip": "bivio", "durata": 4.0},
-  "didascalia": "Bronco ha comprato un camper vecchissimo... e dentro c'era già una capra 🐐🚐\n\nDECIDETE VOI · Puntata 1 · La partenza\nBronco e Geremia chiudono il bar e partono per l'Italia su un camper che cade a pezzi. Ogni puntata finisce con una scelta e la storia va avanti come decidete voi nei commenti.\n\nPrimo bivio: dove li mandiamo?\n🅰️ NORD: montagna e neve\n🅱️ SUD: mare d'inverno\n\nScrivete A o B nei commenti 👇 Vince la lettera più votata e domani alle 13 si parte da lì. Se nessuno vota, decide la monetina di Geremia 🪙\n\nSegui @marconicreation per non perdere la prossima tappa 🚐\n\n#decidetevoi #cartonianimati #viaggio #camper #capra #italia #avventura #marconicreation"
+  "scelta": {
+    "A": "NORD: montagna e neve",
+    "B": "SUD: mare d'inverno",
+    "sotto": "Scrivete A o B nei commenti\ndomani si parte!",
+    "clip": "bivio",
+    "durata": 4.0
+  },
+  "didascalia": "Una capra davanti alla porta di Bronco... e adesso è sul suo camper 🐐🚐\n\nDECIDETE VOI · Puntata 1 · La partenza\nBronco e Geremia chiudono il bar e partono per l'Italia su un camper che cade a pezzi. Ogni puntata finisce con una scelta e la storia va avanti come decidete voi nei commenti.\n\nPrimo bivio: dove li mandiamo?\n🅰️ NORD: montagna e neve\n🅱️ SUD: mare d'inverno\n\nScrivete A o B nei commenti 👇 Vince la lettera più votata e domani alle 13 si parte da lì. Se nessuno vota, decide la monetina di Geremia 🪙\n\nSegui @marconicreation per non perdere la prossima tappa 🚐\n\n#decidetevoi #cartonianimati #viaggio #camper #capra #italia #avventura #marconicreation"
 }
