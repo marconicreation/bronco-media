@@ -218,9 +218,9 @@ def render(scene, ep, out_mp4, voce):
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp]
     if voce:
         cmd += ['-i', voce, '-ss', str(canzone.INIZIO), '-i', canzone.FILE, '-filter_complex',
-                '[1:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=1.6,asplit[v1][v2];'
+                '[1:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=1.6,apad,asplit[v1][v2];'
                 '[2:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=0.30[m];'
-                '[m][v1]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[md][v2]amix=inputs=2:normalize=0,'
+                '[m][v1]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[md][v2]amix=inputs=2:duration=shortest:normalize=0,'
                 f'afade=t=out:st={TOT - 1.2:.2f}:d=1.2[a]', '-map', '0:v', '-map', '[a]']
     else:
         cmd += ['-ss', str(canzone.INIZIO), '-i', canzone.FILE, '-map', '0:v', '-map', '1:a', '-af', f'volume=0.6,afade=t=out:st={TOT - 1.2:.2f}:d=1.2']
@@ -258,6 +258,7 @@ def mixa(video, lista, out):
 
 if __name__ == '__main__':
     E.VELOCE['attivo'] = True
+    E.VELOCE.update(tempo=1.0, attacco=0.15, coda=0.75)   # Robi 31/12: "troppo veloce" -> voci a velocità normale
     J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 else None
     ep = json.load(open(J)); ep.setdefault('finale', False); ep.pop('cartello', None); ep.pop('loop', None)
     scene = E.scene_da_json(ep)

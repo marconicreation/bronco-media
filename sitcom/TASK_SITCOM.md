@@ -12,11 +12,14 @@
 > AGGIORNAMENTO Robi 31/12 8:23: NIENTE PIÙ VOTI per ora ("decidiamo noi, gli utenti più in là"): la strada la decide la scaletta
 > cartone/viaggio/SCALETTA.md (giro dei borghi più belli d'Italia dal Lazio fino all'isola Palmaria, ~125 puntate). Niente cartello A/B.
 > - **SERA DEL 30/12** (puntata del 31/12): normale, come sotto (Capodanno di Geremia). Quella puntata è la **Ep. 49** (la 50 esiste già).
-> - **SERA DEL 31/12**: la puntata del 1/1/2027 è GIÀ PRONTA e approvata: sitcom/episodi/ep50.json + ep50.mp4 ("La partenza").
+> - **SERA DEL 31/12**: la puntata del 1/1/2027 è GIÀ PRONTA e approvata (Robi 31/12 9:19 "vai metti"): sitcom/episodi/ep50.json + ep50.mp4 ("La capra alla porta").
 >   Al punto 2 la trovi e vai al punto 6 (scrivi la key "puntata" per 2027-01-01). NON rifarla, NON fare la barzelletta.
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
 >   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
 >      (puntata N del viaggio = numero episodio - 49). Se Robi ha cambiato la scaletta nel doc o in chat, vale la sua versione.
+>      ROBI DECIDE SCENEGGIATURA E BATTUTE (31/12): se c'è una sceneggiatura sua o corretta da lui per quella puntata, si usa QUELLA, parola per parola.
+>      Puntata 2 (Sperlonga, 2/1): https://claude.ai/artifact/6qxGt9aVxzdNmD7pxTajPx (leggi la versione di oggi, con le sue correzioni).
+>      AGGANCIO: la puntata comincia GIÀ nel borgo nuovo, senza annunci (il finale di ieri non l'ha svelato).
 >   2. Scrivi la puntata nuova (numero = ultimo + 1):
 >      a) SKETCH nel borgo del giorno: una gag con Bronco, Geremia e la capra (Geremia la detesta e punzecchia Bronco sul perché del viaggio,
 >         ma si affeziona piano piano; dalla puntata 12 del viaggio la capra si chiama ESTER). Il collare ha il disegno di tre isolette
@@ -25,9 +28,17 @@
 >         Controllala in rete la sera stessa (2 fonti): se non è sicura cambiala; se è una leggenda Bronco dice "si racconta che".
 >         Mai nomi di negozi, ristoranti o persone di oggi; personaggi storici sì, solo per fatti veri o leggende dette come leggende.
 >      c) CARTELLO DELLA TAPPA (testo Luckiest Guy): nome del borgo + provincia + regione, all'inizio o con la curiosità.
->      d) Chiusura "Prossima tappa" al posto del cartello A/B. Nel json: "scelta": {"tappa": "<BORGO DI DOMANI>", "dove": "<Provincia> · <Regione>",
->         "sotto": "domani alle 13", "clip": "bivio", "durata": 3.0} e il cartello del borgo di oggi: "luogo": {"nome": "<Borgo>",
->         "dove": "<Provincia> · <Regione>", "da": 0.3, "durata": 3.0}. Testata: "BRONCO IN CAMPER · PUNTATA N" (N = tappa del viaggio).
+>      d) FINALE (Robi 31/12): NON si svela la tappa di domani e NIENTE cartello "Prossima tappa"/"scelta" nel json. Ultima scena = STUFO narratore:
+>         {"chi": "STUFO", "testo": "E per voi? Dove andranno i nostri eroi? Indovina! Domani alle 13 lo sapremo!", "clip": ["bivio"], "battute": 3}
+>         con la voce GIÀ PRONTA (0 crediti): copia cartone/viaggio/voci/stufo_finale_indovina.mp3 come NN.mp3 di quella scena.
+>         Cartello del borgo di oggi: "luogo": {"nome": "<Borgo>", "dove": "<Provincia> · <Regione>", "da": 0.3, "durata": 3.0}.
+>         Testata: "BRONCO IN CAMPER · PUNTATA N" (N = tappa del viaggio).
+>      e) ECONOMIA (Robi 31/12, 30.000 crediti al mese): BOCCA SINCRONIZZATA SU UNA SOLA BATTUTA a puntata: disegno nuovo col personaggio
+>         a mezzo busto che guarda in camera + heygen-avatar6-turbo (connect_from = nodo immagine + nodo voce, ~600 crediti, una prova sola);
+>         poi la clip va a 24 fps, 720x1280, tagliata di (inizio parola - 0,15 s) e allungata a 96 fotogrammi, in cartone/viaggio/clip/ (esempio ep1_zerbino).
+>         Le altre battute su inquadrature dove la bocca non si vede: chi ascolta, la capra, la medaglietta, il paesaggio, voce fuori campo.
+>         Disegni nuovi con gemini-3.1-flash-lite-image (~400 crediti). Mai le clip du_* (volante dalla parte di Geremia).
+>         Voci riciclabili in cartone/viaggio/voci/ (es. Geremia "Ma chi te lo fa fare...", tagliata dalla puntata 1).
 >      25-40 s, 5-8 battute con le voci (eleven_v3, una chiamata per battuta, max ~450 caratteri in tutto compresa la curiosità), 2-3 INSERTI muti.
 >      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere di oggi o partiti.
 >      Tormentoni solo ogni tanto e solo dal protagonista. "finale": false (niente "Vai col tango" in coda).
@@ -55,7 +66,7 @@
 >      se non ci stanno, riusa panorami e clip che ci sono e dillo a Robi. Mai modelli più cari (Kling, Seedance, gemini-3-pro-image) senza il suo sì.
 >      Geremia da solo NON si stacca bene dallo sfondo: le sue clip restano com'erano (si vede il paesaggio vecchio, va bene così).
 >   5. Didascalia: riga 1 = IL POSTO ("📍 Portovenere (SP), Liguria"), poi una riga d'aggancio, 2 righe di trama, la curiosità in una riga,
->      una domanda vera ("Ci siete mai stati?"), "Prossima tappa: <borgo>", "Segui @marconicreation", se lo sfondo viene da una foto
+>      una domanda vera ("Ci siete mai stati?"), "E domani dove andranno? Indovinate!" (MAI il nome della tappa di domani), "Segui @marconicreation", se lo sfondo viene da una foto
 >      "Foto di partenza: <autore>, Wikimedia Commons" (senza link), hashtag: 2-3 DEL LUOGO (#<borgo> #<zona> #<regione>) +
 >      #borghiditalia #cartonianimati #camper #capra #marconicreation. Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
 >   6. Se viaggio.py va in errore: rilancia senza le clip che danno problemi; se non va proprio, monta con cartone/episodio_cartone.py --veloce
