@@ -23,6 +23,7 @@
 >   La routine delle 21:13 monta quella sceneggiatura con le correzioni di Robi; se alle 21:13 Robi non ha risposto, la monta com'è scritta (non si salta il giorno).
 >   FOTO MANCANTI (Robi 31/12 11:27): se per un disegno non c'è la foto vera, nel messaggio a Robi scrivi quale manca e il punto esatto: "semmai le trovo io".
 >   Le foto che manda Robi in chat vanno in cartone/viaggio/riferimenti/ (sfoca le persone riconoscibili) e si usano al posto di quelle di Openverse.
+>   FOTO GIÀ ARRIVATE DA ROBI (31/12): /mnt/project-files/format_decidete_voi/riferimenti/santagata_rupe.png (puntata 4, case sul bordo della rupe) e atrani_archi.png (puntata 5, chiesa sopra gli archi e spiaggia). Prese in rete, quindi NON vanno nel repo pubblico: per attaccarle a ElevenLabs mettile su un ramo temporaneo, usa l'URL raw, poi cancella subito il ramo.
 >   Robi: "ottima la connessione tra curiosità e sketch": quando si può, la pillola riprende la gag dello sketch (non obbligatorio).
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
 >   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
