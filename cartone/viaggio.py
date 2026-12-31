@@ -18,6 +18,8 @@ Nel json, ogni scena puo' avere:
 Nel json della puntata:
   "testata": "DECIDETE VOI · PUNTATA 1"
   "scelta": {"A": "NORD: montagna e neve", "B": "SUD: mare d'inverno", "sotto": "...", "clip": "bivio"}  -> cartello finale A/B
+  "scelta": {"tappa": "GAETA", "dove": "Latina · Lazio", "sotto": "domani alle 13", "clip": "bivio", "durata": 3.0}  -> PROSSIMA TAPPA (senza voto)
+  "luogo": {"nome": "Sperlonga", "dove": "Latina · Lazio", "da": 0.3, "durata": 3.0}  -> cartello del borgo nei primi secondi
   "finale": false          (niente "Vai col tango" in coda)"""
 import sys, os, json, math, random, subprocess, tempfile, shutil
 import numpy as np
@@ -108,7 +110,37 @@ def frame_clip(nome, inizio, k, t=0.0, fuori=None):
             print('finestrino non riuscito, clip com\'era:', e, file=sys.stderr); info(nome)['finestrini'] = None
     return fr[i]
 
+def cartello_tappa(bg, ch, t, testata):
+    """Chiusura senza voto (Robi 31/12): PROSSIMA TAPPA + nome del borgo."""
+    img = bg.copy(); d = ImageDraw.Draw(img)
+    e = min(1, t / 0.3); dy = int((1 - e) ** 2 * -260)
+    tit = ch.get('titolo', 'PROSSIMA TAPPA'); ft = 110
+    while ft > 56 and d.textlength(tit, font=font(ft)) > 960: ft -= 3
+    scritta(d, (540, 560 + dy), tit, font(ft), GIALLO, 11)
+    u = min(1, max(0, (t - 0.25) / 0.35)); x = int((1 - u) ** 2 * 1200)
+    d.rounded_rectangle((70 + x, 840, 1010 + x, 1180), 44, fill=(40, 120, 210), outline='white', width=8)
+    fz = 104
+    while fz > 50 and d.textlength(ch['tappa'], font=font(fz)) > 880: fz -= 3
+    scritta(d, (540 + x, 970), ch['tappa'], font(fz), 'white', 8)
+    if ch.get('dove'): scritta(d, (540 + x, 1100), ch['dove'], font(54), (255, 230, 190), 6)
+    d.multiline_text((540, 1430), ch.get('sotto', 'domani alle 13'), font=font(62), fill='white', anchor='mm', align='center', stroke_width=7, stroke_fill='black', spacing=14)
+    scritta(d, (540, 1790), '@marconicreation', font(52), (255, 230, 190), 5)
+    scritta(d, (540, 92), testata, font(44), 'white', 6)
+    return img
+
+def cartello_luogo(img, t, lu):
+    """Cartello del borgo nei primi secondi (Robi 31/12): nome + provincia/regione, entra da sinistra."""
+    t0 = lu.get('da', 0.3); dur = lu.get('durata', 3.0)
+    if not (t0 <= t < t0 + dur): return
+    d = ImageDraw.Draw(img); u = min(1, (t - t0) / 0.3, (t0 + dur - t) / 0.3); x = int((1 - u) ** 2 * -1100)
+    nome = lu['nome'].upper(); fz = 92
+    while fz > 50 and d.textlength(nome, font=font(fz)) > 860: fz -= 3
+    d.rounded_rectangle((60 + x, 200, 1020 + x, 420), 36, fill=(215, 70, 50), outline='white', width=7)
+    scritta(d, (540 + x, 280), nome, font(fz), 'white', 8)
+    if lu.get('dove'): scritta(d, (540 + x, 372), lu['dove'], font(50), (255, 235, 200), 6)
+
 def cartello_scelta(bg, ch, t, testata):
+    if ch.get('tappa'): return cartello_tappa(bg, ch, t, testata)
     img = bg.copy(); d = ImageDraw.Draw(img)
     e = min(1, t / 0.3); dy = int((1 - e) ** 2 * -260)
     scritta(d, (540, 470 + dy), 'DECIDETE VOI', font(132), GIALLO, 12)
@@ -177,6 +209,7 @@ def render(scene, ep, out_mp4, voce):
             x0 = max(0, min(w - cw, x0)); y0 = max(0, min(h - chh, y0))
             img = Image.fromarray(f[int(y0):int(y0 + chh), int(x0):int(x0 + cw)]).resize((1080, 1920), Image.LANCZOS)
             d = ImageDraw.Draw(img); scritta(d, (540, 92), testata, font(44), 'white', 6)
+            if ep.get('luogo'): cartello_luogo(img, t, ep['luogo'])
             EC.sottotitoli(img, t, PAROLE)
         enc.stdin.write(img.tobytes())
         if fr % 120 == 0: print(f'{fr}/{N}', flush=True)
