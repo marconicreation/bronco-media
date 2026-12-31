@@ -14,6 +14,8 @@
 > - **SERA DEL 30/12** (puntata del 31/12): normale, come sotto (Capodanno di Geremia). Quella puntata è la **Ep. 49** (la 50 esiste già).
 > - **SERA DEL 31/12**: la puntata del 1/1/2027 è GIÀ PRONTA e approvata (Robi 31/12 9:19 "vai metti"): sitcom/episodi/ep50.json + ep50.mp4 ("La capra alla porta").
 >   Al punto 2 la trovi e vai al punto 6 (scrivi la key "puntata" per 2027-01-01). NON rifarla, NON fare la barzelletta.
+> - **SERA DEL 1/1**: anche la puntata del 2/1 (Sperlonga) è GIÀ PRONTA e approvata (Robi 31/12 11:02): sitcom/episodi/ep51.json + ep51.mp4.
+>   Scrivi solo la key "puntata" per 2027-01-02 (didascalia nel json). NON rifarla. Dalla sera del 2/1 si riparte dalla tappa 3 (Gaeta).
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
 >   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
 >      (puntata N del viaggio = numero episodio - 49). Se Robi ha cambiato la scaletta nel doc o in chat, vale la sua versione.
@@ -33,12 +35,19 @@
 >         con la voce GIÀ PRONTA (0 crediti): copia cartone/viaggio/voci/stufo_finale_indovina.mp3 come NN.mp3 di quella scena.
 >         Cartello del borgo di oggi: "luogo": {"nome": "<Borgo>", "dove": "<Provincia> · <Regione>", "da": 0.3, "durata": 3.0}.
 >         Testata: "BRONCO IN CAMPER · PUNTATA N" (N = tappa del viaggio).
->      e) ECONOMIA (Robi 31/12, 30.000 crediti al mese): BOCCA SINCRONIZZATA SU UNA SOLA BATTUTA a puntata: disegno nuovo col personaggio
->         a mezzo busto che guarda in camera + heygen-avatar6-turbo (connect_from = nodo immagine + nodo voce, ~600 crediti, una prova sola);
->         poi la clip va a 24 fps, 720x1280, tagliata di (inizio parola - 0,15 s) e allungata a 96 fotogrammi, in cartone/viaggio/clip/ (esempio ep1_zerbino).
->         Le altre battute su inquadrature dove la bocca non si vede: chi ascolta, la capra, la medaglietta, il paesaggio, voce fuori campo.
->         Disegni nuovi con gemini-3.1-flash-lite-image (~400 crediti). Mai le clip du_* (volante dalla parte di Geremia).
+>      e) ECONOMIA (Robi 31/12 9:33, card "Borgo ogni giorno + extra", ~860 crediti/giorno, ~26.000/mese): NIENTE BOCCA SINCRONIZZATA.
+>         Trucco del FUORI CAMPO: chi parla si vede di spalle, da lontano, o si vede chi ascolta / la capra / il posto.
+>         OGNI GIORNO 1 disegno nuovo del BORGO (gemini-3.1-flash-lite-image 9:16, ~400 cr), anche coi personaggi di spalle o piccoli.
+>         A GIORNI ALTERNI 1 disegno in più per una scena nuova (~400). UN MOVIMENTO NUOVO (clip Veo Lite 4 s, ~730) AL MASSIMO 1 A SETTIMANA,
+>         solo se la storia lo chiede. Voci ~160 a puntata. Mai le clip du_* (volante dalla parte di Geremia): usa du_sobbalzo_specchio.
 >         Voci riciclabili in cartone/viaggio/voci/ (es. Geremia "Ma chi te lo fa fare...", tagliata dalla puntata 1).
+>      f) LA CURIOSITÀ È UNA PILLOLA (Robi 31/12): ALLA FINE dello sketch, subito prima di Stufo, staccata come l'Almanacco:
+>         INSERTO di 2,6 s con "pillola": true, il cartello "LO SAPEVATE? · LA PILLOLA DI BRONCO · <BORGO> · <PROVINCIA, REGIONE>"
+>         (come cartone/viaggio/sfondi/ep2_lo_sapevate.jpg) e l'effetto ["sapevate", 0.0, 0] (gong forte + glissato d'arpa); poi la scena di
+>         Bronco fuori campo sul disegno del posto, anche lei con "pillola": true. Il montaggio da solo: toglie la canzone e mette l'arpa,
+>         colori seppia e scritta LO SAPEVATE? in alto. Bronco NON dice "Lo sapete?" (c'è il cartello): comincia subito col fatto, voce
+>         eleven_v4 calma da documentario ([softly, like a calm documentary narrator]). Disegni dei posti: se Robi manda foto, usale come riferimento.
+>         Esempio completo: sitcom/episodi/ep51.json (voci in cartone/viaggio/voci/ep51/).
 >      25-40 s, 5-8 battute con le voci (eleven_v3, una chiamata per battuta, max ~450 caratteri in tutto compresa la curiosità), 2-3 INSERTI muti.
 >      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere di oggi o partiti.
 >      Tormentoni solo ogni tanto e solo dal protagonista. "finale": false (niente "Vai col tango" in coda).

@@ -162,6 +162,19 @@ def cartello_scelta(bg, ch, t, testata):
     scritta(d, (540, 92), testata, font(44), 'white', 6)
     return img
 
+_VIGNETTA = {}
+def tono_pillola(img):
+    """Pillola "LO SAPEVATE?": altro tono, come un documentario d'epoca (colori caldi seppia + vignettatura)."""
+    import numpy as np
+    a = np.asarray(img).astype(np.float32)
+    g = a @ np.array([0.299, 0.587, 0.114], np.float32)
+    sep = np.stack([g * 1.07 + 18, g * 0.93 + 8, g * 0.72], -1)
+    a = a * 0.35 + sep * 0.65
+    if 'v' not in _VIGNETTA:
+        yy, xx = np.mgrid[0:1920, 0:1080]; r = np.sqrt(((xx - 540) / 540) ** 2 + ((yy - 960) / 960) ** 2)
+        _VIGNETTA['v'] = np.clip(1.25 - 0.55 * r, 0.45, 1)[..., None].astype(np.float32)
+    return Image.fromarray(np.clip(a * _VIGNETTA['v'], 0, 255).astype('uint8'))
+
 def render(scene, ep, out_mp4, voce):
     REG = regia(scene, ep.get('numero', 0)); PAROLE = EC.parole_a_tempo(scene)
     testata = ep.get('testata', f"DECIDETE VOI · EP. {ep['numero']}")
@@ -208,7 +221,9 @@ def render(scene, ep, out_mp4, voce):
             y0 = (h - chh) * py + math.cos(t * 77) * scuoti + math.cos(t * 1.7) * mano + math.sin(t * 17.3) * mano * 0.5
             x0 = max(0, min(w - cw, x0)); y0 = max(0, min(h - chh, y0))
             img = Image.fromarray(f[int(y0):int(y0 + chh), int(x0):int(x0 + cw)]).resize((1080, 1920), Image.LANCZOS)
+            if sc and sc.get('pillola'): img = tono_pillola(img)
             d = ImageDraw.Draw(img); scritta(d, (540, 92), testata, font(44), 'white', 6)
+            if sc and sc.get('pillola'): scritta(d, (540, 170), 'LO SAPEVATE?', font(64), (255, 214, 0), 7)
             if ep.get('luogo'): cartello_luogo(img, t, ep['luogo'])
             EC.sottotitoli(img, t, PAROLE)
         enc.stdin.write(img.tobytes())
@@ -219,7 +234,7 @@ def render(scene, ep, out_mp4, voce):
     if voce:
         cmd += ['-i', voce, '-ss', str(canzone.INIZIO), '-i', canzone.FILE, '-filter_complex',
                 '[1:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=1.6,apad,asplit[v1][v2];'
-                '[2:a]aformat=channel_layouts=stereo:sample_rates=44100,volume=0.30[m];'
+                f"[2:a]aformat=channel_layouts=stereo:sample_rates=44100,volume='{volume_canzone(scene)}':eval=frame[m];"
                 '[m][v1]sidechaincompress=threshold=0.05:ratio=6:attack=20:release=300[md];[md][v2]amix=inputs=2:duration=shortest:normalize=0,'
                 f'afade=t=out:st={TOT - 1.2:.2f}:d=1.2[a]', '-map', '0:v', '-map', '[a]']
     else:
@@ -227,6 +242,18 @@ def render(scene, ep, out_mp4, voce):
     cmd += ['-t', f'{TOT:.3f}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out_mp4]
     subprocess.run(cmd, check=True); os.remove(tmp)
     return REG
+
+def pillola_tempi(scene):
+    """Inizio e fine della pillola (scene con "pillola": true), o None."""
+    p = [x for x in scene if x.get('pillola')]
+    return (p[0]['_t0'], p[-1]['_t0'] + p[-1]['_dur']) if p else None
+
+def volume_canzone(scene):
+    """La canzone tace durante la pillola (al suo posto c'è la musica della pillola)."""
+    pt = pillola_tempi(scene)
+    if not pt: return '0.30'
+    a, b = pt
+    return f'0.30*(1-between(t,{a:.2f},{b:.2f}))+0.30*between(t,{a - 0.3:.2f},{a:.2f})*({a:.2f}-t)/0.3+0.30*between(t,{b:.2f},{b + 0.4:.2f})*(t-{b:.2f})/0.4-0.30*between(t,{b:.2f},{b + 0.4:.2f})'
 
 def effetti(scene, REG):
     """Swoosh sui cambi di scena, colpo quando Geremia urla, effetti scritti nel json, risata dopo l'ultima battuta di Bronco."""
@@ -237,7 +264,9 @@ def effetti(scene, REG):
         if s['chi'] == 'GEREMIA' and EC.urla(testo): out.append((t + 0.12, 'colpo', -11))
         if s['chi'] == 'CARTELLO': out.append((t + 0.05, 'campanello', -8))
         for nome, dt, db in s.get('effetti', []): out.append((t + dt, nome, db))
-    fb = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_voce')]
+    pt = pillola_tempi(scene)
+    if pt: out.append((pt[0] + 1.6, 'pillola_musica', -7, pt[1] - pt[0] - 1.6))   # musica della pillola, si ferma col ritorno allo sketch
+    fb = [s for s in scene if s['chi'] == 'BRONCO' and s.get('_voce') and not s.get('pillola')]
     if fb:
         s = fb[-1]; fine = s['_t0'] + E.attacco() + E.durata(s['_voce'])
         out += [(fine - 0.1, 'risata_media', -9)]
@@ -246,11 +275,12 @@ def effetti(scene, REG):
 def mixa(video, lista, out):
     if not lista: shutil.copy(video, out); return
     ins, filt = ['-i', video], []
-    for j, (t, nome, db) in enumerate(lista, 1):
+    for j, (t, nome, db, *lung) in enumerate(lista, 1):
         p = os.path.join(SUONI, nome + '.mp3')
         if not os.path.exists(p): p = os.path.join(E.EFFETTI, nome + '.mp3')
         ins += ['-i', p]; ms = int(max(0, t) * 1000)
-        filt.append(f'[{j}:a]aformat=channel_layouts=stereo:sample_rates=44100,volume={db}dB,adelay={ms}|{ms}[e{j}]')
+        taglio = f'atrim=0:{lung[0]:.2f},afade=t=out:st={max(0, lung[0] - 0.4):.2f}:d=0.4,' if lung else ''
+        filt.append(f'[{j}:a]aformat=channel_layouts=stereo:sample_rates=44100,{taglio}volume={db}dB,adelay={ms}|{ms}[e{j}]')
     mix = '[0:a]' + ''.join(f'[e{j}]' for j in range(1, len(lista) + 1))
     filt.append(f'{mix}amix=inputs={len(lista) + 1}:duration=first:normalize=0,volume=2dB,alimiter=limit=0.89:level=false[a]')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + ins + ['-filter_complex', ';'.join(filt), '-map', '0:v', '-map', '[a]',
@@ -265,7 +295,7 @@ if __name__ == '__main__':
     grezze = ([ep['aggancio']] if ep.get('aggancio') else []) + ep['scene']
     scene = [s for s in scene if s['chi'] != 'CARTELLO']
     for s, g in zip(scene, grezze):
-        for k in ('clip', 'durata', 'effetti', 'da', 'scossa', 'fuori'):
+        for k in ('clip', 'durata', 'effetti', 'da', 'scossa', 'fuori', 'pillola'):
             if k in g: s[k] = g[k]
     if ep.get('scelta'): scene.append({'chi': 'CARTELLO', 'righe': [], 'testo': '', 'battute': ep['scelta'].get('durata', 4.0) / E.BAR})
     T = tempfile.mkdtemp()
