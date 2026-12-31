@@ -1,0 +1,111 @@
+{
+ "numero": 51,
+ "titolo": "Le tre isole di Sperlonga",
+ "data": "2027-01-02",
+ "format": "BRONCO IN CAMPER",
+ "protagonista": "GEREMIA",
+ "testata": "BRONCO IN CAMPER · PUNTATA 2",
+ "finale": false,
+ "voci": true,
+ "scene": [
+  {
+   "chi": "INSERTO",
+   "testo": "...",
+   "clip": [
+    "du_sobbalzo_specchio"
+   ],
+   "durata": 1.8,
+   "effetti": [
+    [
+     "motore",
+     0.0,
+     -7
+    ],
+    [
+     "boing",
+     0.5,
+     -9
+    ]
+   ]
+  },
+  {
+   "chi": "GEREMIA",
+   "testo": "Tre isole! Come sulla medaglietta! Siamo arrivati!",
+   "clip": [
+    "img:cartone/viaggio/sfondi/ep2_sperlonga.jpg"
+   ],
+   "battute": 2
+  },
+  {
+   "chi": "BRONCO",
+   "testo": "La signora dice de no.",
+   "clip": [
+    "capra_bela@20"
+   ],
+   "effetti": [
+    [
+     "belato",
+     0.0,
+     -7
+    ]
+   ],
+   "battute": 2
+  },
+  {
+   "chi": "GEREMIA",
+   "testo": "E che ne sa una capra?!",
+   "clip": [
+    "g_urla"
+   ],
+   "battute": 2
+  },
+  {
+   "chi": "BRONCO",
+   "testo": "Più de te, sicuro.",
+   "clip": [
+    "b_ride"
+   ],
+   "battute": 2
+  },
+  {
+   "chi": "INSERTO",
+   "testo": "...",
+   "clip": [
+    "img:cartone/viaggio/sfondi/ep2_lo_sapevate.jpg"
+   ],
+   "durata": 2.6,
+   "effetti": [
+    [
+     "sapevate",
+     0.0,
+     0
+    ]
+   ],
+   "pillola": true
+  },
+  {
+   "chi": "BRONCO",
+   "testo": "Qui a Sperlonga c'era la villa dell'imperatore Tiberio. Una sera, mentre cenava nella grotta... crollò il soffitto. E lui se la cavò.",
+   "clip": [
+    "img:cartone/viaggio/sfondi/ep2_grotta_tiberio.jpg"
+   ],
+   "battute": 2,
+   "pillola": true
+  },
+  {
+   "chi": "STUFO",
+   "testo": "E per voi? Dove andranno i nostri eroi? Indovina! Domani alle 13 lo sapremo!",
+   "clip": [
+    "bivio"
+   ],
+   "battute": 3
+  }
+ ],
+ "luogo": {
+  "nome": "Sperlonga",
+  "dove": "Latina · Lazio",
+  "da": 1.9,
+  "durata": 2.8
+ },
+ "didascalia": "📍 Sperlonga, Latina · Lazio\nGeremia vede tre isole e crede di essere già arrivato... la capra non è d'accordo 🐐🏝️\n\nBRONCO IN CAMPER · Puntata 2 · Le tre isole di Sperlonga\nPrima tappa del viaggio per riportare la capra a casa. E alla fine la pillola di Bronco: lo sapevate cosa successe all'imperatore Tiberio nella grotta di Sperlonga?\n\nVoi ci siete mai stati a Sperlonga? 👇\n\nE domani dove andranno i nostri eroi? Indovinate! Alle 13 lo sapremo 🚐\n\nSegui @marconicreation per non perdere il viaggio\n\n#sperlonga #broncoincamper #borghiditalia #lazio #cartonianimati #camper #capra #marconicreation"
+}
