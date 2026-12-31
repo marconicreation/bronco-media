@@ -18,6 +18,9 @@
 >   Scrivi solo la key "puntata" per 2027-01-02 (didascalia nel json). NON rifarla. Dalla sera del 2/1 si riparte dalla tappa 3 (Gaeta).
 > - **SCENEGGIATURE GIÀ APPROVATE DA ROBI** (usa QUELLE battute e scene, non riscriverle; leggi il doc con Claude Docs):
 >   puntata 3 Gaeta (sera del 2/1): https://claude.ai/artifact/CY7tH2kuETdPdozDPoC6L9 (approvata 31/12 11:07).
+>   puntata 4 Sant'Agata de' Goti (sera del 3/1): https://claude.ai/artifact/VVYNxngGFYjjcXhE4jm3xj (approvata 31/12 11:23; disegni solo da foto vere, se manca la foto del ponte niente disegno extra).
+>   DAL 4/1: alle 20:30 un'attività porta a Robi la sceneggiatura di domani (puntata 5 Atrani: https://claude.ai/artifact/Wb46R1WEWwv6mdzwXkLknN).
+>   La routine delle 21:13 monta quella sceneggiatura con le correzioni di Robi; se alle 21:13 Robi non ha risposto, la monta com'è scritta (non si salta il giorno).
 >   Robi: "ottima la connessione tra curiosità e sketch": quando si può, la pillola riprende la gag dello sketch (non obbligatorio).
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
 >   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
