@@ -8,25 +8,28 @@
 > - Le righe più sotto che parlano di regalo, tazze, Etsy o link sono STORIA (novembre-dicembre 2026): non usarle.
 
 > **NUOVO FORMATO "DECIDETE VOI" (Robi 30/12/2026, sì a Ep. 50 alle 20:30): VALE PRIMA DI TUTTO IL RESTO, ANCHE DEL PIANO 2027.**
-> Bronco e Geremia hanno chiuso il bar e girano l'Italia su un vecchio camper con una capra. Ogni puntata finisce con una scelta A/B
-> che il pubblico vota nei commenti; la puntata dopo segue la scelta vincente. Robi: "non lesinare con la regia, tutti i giorni".
+> Bronco e Geremia hanno chiuso il bar e girano l'Italia su un vecchio camper con una capra. Robi: "non lesinare con la regia, tutti i giorni".
+> AGGIORNAMENTO Robi 31/12 8:23: NIENTE PIÙ VOTI per ora ("decidiamo noi, gli utenti più in là"): la strada la decide la scaletta
+> cartone/viaggio/SCALETTA.md (giro dei borghi più belli d'Italia dal Lazio fino all'isola Palmaria, ~125 puntate). Niente cartello A/B.
 > - **SERA DEL 30/12** (puntata del 31/12): normale, come sotto (Capodanno di Geremia). Quella puntata è la **Ep. 49** (la 50 esiste già).
 > - **SERA DEL 31/12**: la puntata del 1/1/2027 è GIÀ PRONTA e approvata: sitcom/episodi/ep50.json + ep50.mp4 ("La partenza").
 >   Al punto 2 la trovi e vai al punto 6 (scrivi la key "puntata" per 2027-01-01). NON rifarla, NON fare la barzelletta.
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
->   1. Conta i voti dell'ultima puntata DECIDETE VOI: commenti con "A" o "B" (anche "a", "🅰️", "nord"...) su Instagram (Windsor, instagram),
->      TikTok (Windsor tiktok_organic o Metricool) e Facebook (Metricool). Somma tutto. Pari o zero voti = "la monetina di Geremia"
->      (scegli a caso e dillo nella puntata). Scrivi i numeri a Robi nel messaggio serale.
->   2. Scrivi la puntata nuova (numero = ultimo + 1) che segue la scelta vincente. Apertura: "Avete scelto A!" (o B) detto dal protagonista.
->      LA STORIA (Robi 31/12): il viaggio serve a RIPORTARE A CASA LA CAPRA. Leggi SEMPRE cartone/viaggio/STORIA.md prima di scrivere:
->      ogni puntata = una tappa con un indizio sul paese della capra, qualunque cosa abbiano votato. La puntata 2 (1/1 sera, per il 2/1)
->      racconta il flashback (capra trovata davanti alla porta di Bronco, medaglietta con indirizzo illeggibile "...ANO").
->      SEGUI la scaletta cartone/viaggio/SCALETTA.md (30 puntate, Robi la rivede giorno per giorno).
->      Idee di partenza (in parte superate da STORIA.md): /mnt/project-files/format_decidete_voi/prime_3_puntate.md.
->      25-40 s, 5-8 battute di Bronco e Geremia con le voci (eleven_v3, una chiamata per battuta, max ~350 caratteri in tutto), 2-3 INSERTI
->      muti (paesaggio, camper, capra) e sempre il cartello finale "scelta" con due opzioni A/B corte e chiare.
->      Una mini-storia si chiude ogni 3-4 puntate e ne parte un'altra. La capra resta (il nome lo sceglie il pubblico con un voto).
->      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere o partiti.
+>   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
+>      (puntata N del viaggio = numero episodio - 49). Se Robi ha cambiato la scaletta nel doc o in chat, vale la sua versione.
+>   2. Scrivi la puntata nuova (numero = ultimo + 1):
+>      a) SKETCH nel borgo del giorno: una gag con Bronco, Geremia e la capra (Geremia la detesta e punzecchia Bronco sul perché del viaggio,
+>         ma si affeziona piano piano; dalla puntata 12 del viaggio la capra si chiama ESTER). Il collare ha il disegno di tre isolette
+>         (Palmaria, Tino, Tinetto): MAI dire che sono quelle prima della svolta di Carloforte (puntata 29 del viaggio).
+>      b) CURIOSITÀ VERA alla fine, detta da BRONCO, che dice con precisione dove sono ("Siamo a <borgo>, provincia di <...>, in <regione>").
+>         Controllala in rete la sera stessa (2 fonti): se non è sicura cambiala; se è una leggenda Bronco dice "si racconta che".
+>         Mai nomi di negozi, ristoranti o persone di oggi; personaggi storici sì, solo per fatti veri o leggende dette come leggende.
+>      c) CARTELLO DELLA TAPPA (testo Luckiest Guy): nome del borgo + provincia + regione, all'inizio o con la curiosità.
+>      d) Chiusura "Prossima tappa" al posto del cartello A/B. Nel json: "scelta": {"tappa": "<BORGO DI DOMANI>", "dove": "<Provincia> · <Regione>",
+>         "sotto": "domani alle 13", "clip": "bivio", "durata": 3.0} e il cartello del borgo di oggi: "luogo": {"nome": "<Borgo>",
+>         "dove": "<Provincia> · <Regione>", "da": 0.3, "durata": 3.0}. Testata: "BRONCO IN CAMPER · PUNTATA N" (N = tappa del viaggio).
+>      25-40 s, 5-8 battute con le voci (eleven_v3, una chiamata per battuta, max ~450 caratteri in tutto compresa la curiosità), 2-3 INSERTI muti.
+>      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere di oggi o partiti.
 >      Tormentoni solo ogni tanto e solo dal protagonista. "finale": false (niente "Vai col tango" in coda).
 >   3. Monta con il montaggio nuovo (solo clip vere, cinepresa che si muove da sola):
 >      python3 sitcom/ritagli/episodio_pupazzi.py --battute --veloce sitcom/episodi/epNN.json   (numeri dei file delle voci)
@@ -51,13 +54,14 @@
 >      In tutto MAI sotto 9.000 crediti ElevenLabs rimasti (controlla con account_get_usage; ~7.700 servono alle voci fino al 20/1):
 >      se non ci stanno, riusa panorami e clip che ci sono e dillo a Robi. Mai modelli più cari (Kling, Seedance, gemini-3-pro-image) senza il suo sì.
 >      Geremia da solo NON si stacca bene dallo sfondo: le sue clip restano com'erano (si vede il paesaggio vecchio, va bene così).
->   5. Didascalia: riga 1 aggancio, poi "DECIDETE VOI · Puntata N · Titolo", 2 righe di trama, le due scelte 🅰️/🅱️, "Scrivete A o B nei
->      commenti 👇 Vince la lettera più votata e domani alle 13 si parte da lì", "Segui @marconicreation", hashtag (#decidetevoi #cartonianimati
->      #viaggio #camper #capra #italia #avventura #marconicreation). Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
+>   5. Didascalia: riga 1 = IL POSTO ("📍 Portovenere (SP), Liguria"), poi una riga d'aggancio, 2 righe di trama, la curiosità in una riga,
+>      una domanda vera ("Ci siete mai stati?"), "Prossima tappa: <borgo>", "Segui @marconicreation", se lo sfondo viene da una foto
+>      "Foto di partenza: <autore>, Wikimedia Commons" (senza link), hashtag: 2-3 DEL LUOGO (#<borgo> #<zona> #<regione>) +
+>      #borghiditalia #cartonianimati #camper #capra #marconicreation. Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
 >   6. Se viaggio.py va in errore: rilancia senza le clip che danno problemi; se non va proprio, monta con cartone/episodio_cartone.py --veloce
 >      e le stesse battute, pubblica lo stesso e avvisa Robi.
 >   7. PILLOLA SERALE (parte C del PIANO 2027): resta, ma la domanda NON parla più di soldi/regali: una domanda sul viaggio o una scelta
->      ("Tu dove porteresti Bronco?", "Montagna o mare?"), presa da una puntata DECIDETE VOI già uscita quando ce ne sono.
+>      ("Qual è il borgo più bello che avete visto?", "Conoscete <borgo>?"), presa da una tappa già uscita.
 
 > ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
 

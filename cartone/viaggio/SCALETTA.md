@@ -1,58 +1,63 @@
-# Decidete voi: scaletta delle prime 30 puntate
+# Bronco e Geremia in camper: il giro dei borghi (scaletta, Robi 31/12/2026 8:23)
 
-Copia per la routine. Versione di Robi da commentare: https://claude.ai/artifact/Md4YKXgPMDHub2eDMzMPU1
-La routine segue QUESTO file; se Robi cambia qualcosa nel doc, va riportato qui.
+Doc di Robi (versione da commentare): https://claude.ai/artifact/Md4YKXgPMDHub2eDMzMPU1
+La routine segue QUESTO file; se Robi cambia qualcosa nel doc o in chat, riportalo qui.
+Puntata N del viaggio = numero episodio - 49 (Ep. 50 = puntata 1 del 1/1/2027). Una al giorno.
+Ogni curiosità va controllata in rete la sera prima (2 fonti). Le leggende si dicono come leggende.
 
-Versione 1 del 31/12/2026, da rivedere insieme puntata per puntata.
+## Prime 30 puntate
+| N. | Data | Borgo | Sketch | Curiosità di Bronco |
+|---|---|---|---|---|
+| 1 | 1/1 | Torsquadrettara (Lazio) | Già pronta: la capra nel camper, si parte. La monetina di Geremia dice: Sperlonga. | — |
+| 2 | 2/1 | Sperlonga (LT, Lazio) | Flashback: la capra davanti alla porta di Bronco si mangia lo zerbino. Sul collare tre isolette, nessun indirizzo. Geremia: "Ma chi te lo fa fare?" | In una grotta sul mare c'era la villa dell'imperatore Tiberio. |
+| 3 | 3/1 | Gaeta (LT, Lazio) | La capra infila la zampa nell'impronta nella roccia e non la tira più fuori. | Montagna Spaccata: la leggenda della "mano del turco". |
+| 4 | 4/1 | Sant'Agata de' Goti (BN, Campania) | Camper sul bordo della rupe, Geremia non guarda giù. | Borgo su una rupe di tufo tra due torrenti. |
+| 5 | 5/1 | Atrani (SA, Campania) | Il camper non entra nei vicoli, a piedi con la capra. | Uno dei comuni più piccoli d'Italia per superficie. |
+| 6 | 6/1 | Furore (SA, Campania) | Epifania: Geremia con lo scialle scambiato per la Befana. | "Il paese che non c'è": case sparse, niente piazza, un fiordo. |
+| 7 | 7/1 | Ravello (SA, Campania) | Bronco romantico, la capra rovina la foto. | La Terrazza dell'Infinito (sfondo ispirato, senza statue). |
+| 8 | 8/1 | Roscigno Vecchia (SA, Campania) | Paese vuoto: Geremia ha paura e si stringe alla capra senza accorgersene. | Abbandonato per le frane, "la Pompei del Novecento". |
+| 9 | 9/1 | Craco (MT, Basilicata) | Geremia vuole lasciare qui la capra, poi torna a prenderla. | Paese fantasma su una rupe, svuotato da una frana negli anni Sessanta. |
+| 10 | 10/1 | Castelmezzano (PZ, Basilicata) | Geremia appeso al cavo con la capra in braccio. | Il Volo dell'Angelo, cavo d'acciaio fino al paese di fronte. |
+| 11 | 11/1 | Pietrapertosa (PZ, Basilicata) | Una signora (inventata) grida "Ester! Sei tornata!" e vuole la capra. | Comune più alto della Basilicata. |
+| 12 | 12/1 | Pietrapertosa | Non è lei (alla sua mancava un pezzo di corno), il nome resta: ESTER. Geremia: "Ester resta con noi!", poi si vergogna. | Il quartiere più antico si chiama Arabata. |
+| 13 | 13/1 | Alberobello (BA, Puglia) | Ester sale su un trullo. | I simboli bianchi dipinti sui tetti dei trulli. |
+| 14 | 14/1 | Locorotondo (BA, Puglia) | Bronco gira in tondo e si perde. | Centro storico rotondo, case con tetto a punta (cummerse). |
+| 15 | 15/1 | Ostuni (BR, Puglia) | Ester nera di fango tra le case bianche. | La "città bianca" dipinta a calce. |
+| 16 | 16/1 | Otranto (LE, Puglia) | Geremia all'alba per vedere il sole per primo in Italia. | Punta Palascìa, punto più a est d'Italia. |
+| 17 | 17/1 | Santa Maria di Leuca (LE, Puglia) | Sant'Antonio Abate: Geremia porta Ester alla benedizione degli animali "per caso". | Dove finisce il tacco d'Italia, "de finibus terrae". |
+| 18 | 18/1 | Tropea (VV, Calabria) | Bronco fa il bagno a gennaio, Geremia gli tiene l'asciugamano. | Santa Maria dell'Isola sopra uno scoglio. |
+| 19 | 19/1 | Scilla (RC, Calabria) | Geremia vede un "mostro": è Ester con le alghe in testa. | Chianalea e il mito del mostro Scilla. |
+| 20 | 20/1 | Gerace (RC, Calabria) | Bronco conta le chiese e perde il conto. | "La città delle cento chiese". |
+| 21 | 21/1 | Castelmola (ME, Sicilia) | Primo traghetto: Geremia sta male, Ester no. | Borgo sulla rupe sopra Taormina. |
+| 22 | 22/1 | Montalbano Elicona (ME, Sicilia) | Al castello Bronco si crede un re. | Ha vinto il concorso "Borgo dei Borghi". |
+| 23 | 23/1 | Cefalù (PA, Sicilia) | Ester fa il bagno nel lavatoio. | Il lavatoio medievale col fiume sotterraneo. |
+| 24 | 24/1 | Erice (TP, Sicilia) | Nella nebbia Geremia perde Ester e la cerca disperato, poi fa finta di niente. | Borgo in cima al monte, spesso nella nebbia. |
+| 25 | 25/1 | Scopello (TP, Sicilia) | Bronco vuole pescare, Ester mangia la rete. | Faraglioni e antica tonnara. |
+| 26 | 26/1 | Marzamemi (SR, Sicilia) | Sketch in piazza al tramonto. | Borgo di pescatori nato intorno a una tonnara. |
+| 27 | 27/1 | Noto (SR, Sicilia) | Bronco in posa davanti a ogni chiesa. | Ricostruita dopo il terremoto del 1693, barocca. |
+| 28 | 28/1 | In nave verso la Sardegna | Notte in nave. Geremia: "Dimmi la verità, perché siamo partiti?" | Da Palermo una nave arriva fino a Cagliari. |
+| 29 | 29/1 | Carloforte (SU, Sardegna) | SVOLTA: un vecchio pescatore guarda il collare: "Queste isole sono in Liguria". | Si parla il tabarchino, dialetto ligure arrivato con pescatori partiti da Pegli. |
+| 30 | 30/1 | Bosa (OR, Sardegna) | Bronco vorrebbe correre in Liguria, Geremia (sorpresa) dice "Con calma". | Case colorate lungo il fiume Temo. |
 
-## La storia in breve
-- **L'inizio:** a Torsquadrettara (il quartiere di Bronco, che nella storia sta in mezzo al Lazio) una capra compare davanti alla porta di Bronco e salta sul suo camper. Al collo ha una medaglietta consumata: l'indirizzo non si legge, si vedono solo le ultime lettere **"...ANO"**. Bronco si mette in testa di riportarla al suo padrone.
-- **Geremia** la capra non la sopporta e punzecchia Bronco a ogni tappa: "Ma chi te lo fa fare?", "Dimmi la verità, perché siamo partiti?". Piano piano però si affeziona, senza mai ammetterlo.
-- **Il nome:** fino alla puntata 12 è "la capra" (Geremia la chiama "la bestia"). Nella 12 una signora del posto la pretende, convinta che sia la sua vecchia capra Ester, morta da tempo. Scopre che non è lei, ma il nome resta: da lì è **Ester**.
-- **Il percorso:** borghi antichi veri. Si parte verso Nord o Sud come vota il pubblico nella puntata 1. Più avanti il voto può far deviare quanto vuole: la storia resta la stessa.
+## Il resto del giro (una tappa al giorno)
+31-34 Sardegna: Castelsardo, Posada, Gavoi, nave per Civitavecchia
+35-40 Lazio (Tuscia): Tuscania, Civita di Bagnoregio, Calcata, Sutri, Bomarzo, Caprarola
+41-46 Umbria: Orvieto, Bevagna, Spello, Montefalco, Gubbio, Norcia
+47-52 Abruzzo: Santo Stefano di Sessanio, Rocca Calascio, Scanno, Pescocostanzo, Pacentro, Sulmona
+53-55 Molise: Agnone, Scapoli, Frosolone
+56-61 Marche: Gradara, Corinaldo, Offida, Mondavio, Genga (Frasassi), San Leo
+62-66 Emilia-Romagna: Brisighella, Dozza, Bobbio, Castell'Arquato, Vigoleno
+67-74 Toscana: Pitigliano, Sorano, Pienza, Montepulciano, Monteriggioni, San Gimignano, Volterra, Barga
+75-80 Veneto: Arquà Petrarca, Asolo, Marostica, Cison di Valmarino, Borghetto sul Mincio, Burano
+81-84 Friuli-Venezia Giulia: Venzone, Cividale del Friuli, Poffabro, Sappada
+85-90 Trentino-Alto Adige: Canale di Tenno, Rango, Glorenza, Chiusa, Castelrotto
+91-96 Lombardia: Monte Isola, Sabbioneta, Tremezzo, Bienno, Gromo, Tremosine
+97-99 Valle d'Aosta: Bard, Etroubles, Arnad
+100-106 Piemonte: Orta San Giulio, Neive, Ricetto di Candelo, Vogogna, Usseaux, Garessio
+107-125 Liguria: Dolceacqua, Apricale, Triora, Cervo, Noli, Finalborgo, Zuccarello, Laigueglia, Camogli, San Fruttuoso, Moneglia,
+        Varese Ligure, Monterosso, Vernazza, Corniglia, Manarola, Riomaggiore, Tellaro, Lerici, Portovenere
+        (Portovenere: "Si racconta che Byron abbia attraversato il golfo a nuoto fino a Lerici... ma nessuno l'ha mai visto")
+126 Isola Palmaria: il finale (era piena di capre selvatiche). Come finisce lo decide Robi più avanti.
 
-## Regole per ogni puntata
-1. Si apre con "Avete scelto A!" (o B) e si arriva nel posto votato con una gag.
-2. **Una curiosità vera** sul posto, detta in modo buffo da Bronco o Geremia. Va controllata in rete il giorno stesso: se non è sicura, non si dice.
-3. **Un indizio** sul paese di Ester, qualunque cosa abbiano votato.
-4. **Un passo di Geremia** verso la capra (una frecciata, oppure un piccolo segno di affetto).
-5. Si chiude con la scelta A/B. Le scelte alternano "dove andiamo" e "cosa facciamo", così la storia non segue solo la strada.
-
-**Se il voto va da un'altra parte:** il posto cambia, ma la cosa che succede in quella puntata resta.
-
-## Le 30 puntate (strada Nord, se vince la A)
-
-| N. | Data | Titolo | Posto | Cosa succede (curiosità · indizio · Geremia) | Scelta A/B |
-|---|---|---|---|---|---|
-| 1 | ven 1/1 | La partenza | Torsquadrettara | Già pronta: capra nel camper, si parte. | Nord neve / Sud mare |
-| 2 | sab 2/1 | Il collare | Civita di Bagnoregio (Lazio) | Flashback: la capra davanti alla porta che mangia lo zerbino. Medaglietta con "...ANO". Curiosità: in paese si entra solo da un lungo ponte a piedi, e il borgo sta su una rupe di tufo che si sbriciola. La capra non vuole passare il ponte. Geremia: "Ma chi te lo fa fare?" | Dormire nel camper / chiedere un letto in paese |
-| 3 | dom 3/1 | La prima notte | Lago di Bolsena | La capra russa e si mangia le tende. Curiosità: è un lago nato da un vulcano. Indizio: sul retro della medaglietta c'è il disegno consumato di un castello. | Seguire i castelli / seguire i laghi |
-| 4 | lun 4/1 | Scale senza fine | Orvieto (Umbria) | Curiosità: il Pozzo di San Patrizio ha due scale a chiocciola, chi scende non incontra mai chi sale. Bronco e Geremia si perdono, la capra ritrova la strada da sola. | Chiedere ai pastori / chiedere al bar del paese |
-| 5 | mar 5/1 | L'albero sulla montagna | Gubbio | Curiosità: sul monte dietro la città ogni inverno si accende un albero di Natale fatto di luci (da verificare che sia ancora acceso il 5/1). Indizio: un pastore dice che collari come quello si usavano "di là dalle montagne". | Passare le montagne / restare in Umbria |
-| 6 | mer 6/1 | La Befana | Urbania (Marche) | Epifania: Urbania è la "casa della Befana" e fa la festa dal 2 al 6 gennaio (da verificare). Geremia viene scambiato per la Befana. Prima frecciata di Bronco a Geremia, finalmente. | Grotte / mare d'inverno |
-| 7 | gio 7/1 | Nella pancia della terra | Grotte di Frasassi | Curiosità: una sala è così grande che ci starebbe dentro un duomo (da verificare). La capra si perde nel buio. Geremia la chiama per primo, poi fa finta di niente. | Tornare sugli Appennini / andare verso sud |
-| 8 | ven 8/1 | La sciarpa | Norcia | Neve. La capra trema, Geremia di nascosto le mette la sua sciarpa. Bronco lo vede ma non dice niente. Indizio: la capra mangia solo erbe di montagna. | Abruzzo / Marche |
-| 9 | sab 9/1 | Il borgo di pietra | Santo Stefano di Sessanio (Abruzzo) | Curiosità: borgo medievale tutto in pietra sotto il Gran Sasso. Indizio: in un'osteria c'è una foto con una capra uguale, ma è sbiadita. | Salire al castello / scendere al lago |
-| 10 | dom 10/1 | Il castello in cima | Rocca Calascio | Curiosità: è uno dei castelli più alti d'Italia (da verificare la quota). Il camper non sale e la capra trascina tutti. Geremia: "Dimmi la verità: perché siamo partiti?" Bronco non risponde. | Altopiano innevato / paese del lago |
-| 11 | lun 11/1 | Il piccolo Tibet | Campo Imperatore | Curiosità: lo chiamano "il piccolo Tibet". Bufera di neve, il camper resta bloccato e passano la notte stretti con la capra. | Chiedere aiuto in paese / aspettare |
-| 12 | mar 12/1 | Ester | Scanno | Curiosità: il lago visto dall'alto ha la forma di un cuore. Arriva una signora del posto, inventata, che grida "Ester! Sei tornata!" e vuole prendersi la capra. | Lasciarla alla signora / dimostrare che non è sua |
-| 13 | mer 13/1 | Non è lei | Scanno | La signora capisce che non è la sua Ester (alla sua mancava un pezzo di corno), ma il nome resta. Geremia la difende a muso duro: "Ester resta con noi!". Poi si vergogna. | Ripartire subito / restare a cena dalla signora |
-| 14 | gio 14/1 | Confetti | Sulmona | Curiosità: è la città dei confetti, ci fanno anche i fiori di confetti. Ester se ne mangia una vetrina. Indizio: ricompare una lettera della medaglietta, ora si legge "...IANO". | Molise / Puglia |
-| 15 | ven 15/1 | Le campane | Agnone (Molise) | Curiosità: c'è una fonderia di campane antichissima (da verificare). Al suono delle campane Ester si agita come se fosse a casa: grande indizio. | Seguire il suono delle campane / seguire la mappa |
-| 16 | sab 16/1 | Il falso allarme | col voto | "È questo il paese!" Festa, Bronco piange, e invece no. Geremia di nascosto è sollevato. | col voto |
-| 17 | dom 17/1 | Sant'Antonio | col voto | Il 17/1 è Sant'Antonio Abate, protettore degli animali: in tanti paesi si benedicono gli animali e si accendono falò. Ester riceve la benedizione, Geremia fa finta di essere lì per caso. | col voto |
-| 18 | lun 18/1 | Il camper si ferma | col voto | Il camper si rompe. Ester scappa e torna con un pezzo del motore di un trattore. | col voto |
-| 19 | mar 19/1 | Geremia parla da solo | col voto | Di notte Geremia parla con Ester convinto che nessuno lo senta. Bronco sente tutto. | col voto |
-| 20 | mer 20/1 | La cartolina | col voto | Indizio forte: una vecchia cartolina con il castello disegnato sulla medaglietta. Qui decidiamo insieme il paese finale. | col voto |
-| 21-25 | 21-25/1 | La strada giusta | col voto | Un indizio al giorno. Puntata 22: Ester sparisce e Geremia la cerca disperato, senza più nasconderlo. Puntata 24: Bronco finalmente risponde: "Siamo partiti perché tu dal bar non uscivi più". | col voto |
-| 26-28 | 26-28/1 | Quasi a casa | col voto | Il paese "...IANO" è vicino. Geremia rallenta apposta: sbaglia strada, perde le chiavi... | col voto |
-| 29 | ven 29/1 | Il paese | il paese finale | Arrivano. Il padrone esiste ed è felice di rivederla. | — |
-| 30 | sab 30/1 | Ester sceglie | il paese finale | Ester non scende dal camper. Ultima scelta del pubblico: A) la lasciano a casa, B) se la tengono e si riparte per un nuovo viaggio. | Lasciarla / tenerla |
-
-## Se vince la B (strada Sud)
-Stesse puntate, con questi posti al posto dei primi: Sperlonga (paese bianco sul mare), Gaeta (la Montagna Spaccata), poi la Ciociaria e il Molise. Ci si ricongiunge alla puntata 15 (Agnone e le campane).
-
-## Posti veri: cosa si può fare
-- Nominare paesi veri e raccontare cose vere sul posto **si può senza permesso**: sono fatti pubblici.
-- **Da evitare:** cose inventate spacciate per vere, nomi di negozi, ristoranti o persone vere, loghi, prese in giro pesanti degli abitanti.
-- **I disegni:** gli sfondi devono essere "ispirati" al posto (vicoli, rupe, lago) e non copie fedeli di monumenti o musei famosi. In Italia la riproduzione dei beni culturali dello Stato per uso commerciale può richiedere un'autorizzazione ([Codice dei beni culturali, art. 108](https://www.brocardi.it/codice-dei-beni-culturali-e-del-paesaggio/parte-seconda/titolo-ii/capo-i/sezione-ii/art108.html); [linee guida del 2024](https://archiviodistatolaquila.cultura.gov.it/fileadmin/risorse/DOCUMENTI/Allegato_Linee_guida_DM_108_21032024.pdf)). Con un cartone, senza vendite e con sfondi di fantasia, il rischio è molto basso.
+Filo di Geremia: verso la 60 Ester si perde davvero e Geremia non nasconde più quanto ci tiene; verso la 100 Bronco risponde
+"Siamo partiti perché tu dal bar non uscivi più".

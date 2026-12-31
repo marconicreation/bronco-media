@@ -1,26 +1,16 @@
-# DECIDETE VOI: la storia sotto il viaggio (Robi 31/12/2026)
+# Bronco e Geremia in camper: la storia (Robi 31/12/2026)
 
-La scaletta puntata per puntata è in cartone/viaggio/SCALETTA.md: seguila sempre.
+Scaletta tappa per tappa: cartone/viaggio/SCALETTA.md. Seguila sempre.
 
-## La storia
-- A Torsquadrettara (quartiere di Bronco, nella storia sta in mezzo al Lazio) una capra compare davanti alla porta di
-  Bronco e salta sul suo camper. Al collo ha una medaglietta consumata: l'indirizzo non si legge, solo "...ANO".
-  Bronco vuole riportarla al suo padrone. (Ep. 50 "La partenza" la mostra già nel camper; la puntata 2 racconta il flashback.)
-- Geremia NON sopporta la capra e punzecchia sempre Bronco sul perché del viaggio ("Ma chi te lo fa fare?",
-  "Dimmi la verità, perché siamo partiti?"). Col tempo si affeziona, senza ammetterlo (piccoli segni).
-- Il NOME: fino alla puntata 12 è "la capra" (Geremia: "la bestia"). Nella 12 una signora del posto (inventata) la
-  pretende convinta che sia la sua vecchia capra Ester, morta. Non è lei, ma il nome resta: da lì è ESTER.
-  (Scelta di Robi: il nome NON lo vota il pubblico.)
-- Il percorso: borghi antichi VERI, una tappa al giorno, la direzione la decide il voto A/B. Se il voto devia,
-  cambia il posto ma resta quello che succede nella puntata.
-- Indizi che si sommano: retro della medaglietta con un castello disegnato, le lettere che ricompaiono ("...IANO"),
-  Ester che si agita al suono delle campane, una vecchia cartolina. Paese finale: da decidere con Robi verso la puntata 20.
-- Finale (puntate 29-30): trovano il padrone, ma Ester non scende dal camper; ultimo voto: lasciarla o tenerla e ripartire.
-
-## Posti veri
-- Si possono nominare paesi veri e dire curiosità VERE: controllale in rete il giorno stesso, se non sono sicure non dirle.
-- Mai nomi di negozi, ristoranti o persone vere, niente loghi, niente prese in giro pesanti degli abitanti.
-- Sfondi "ispirati" al posto, non copie fedeli di monumenti o musei famosi (art. 108 Codice beni culturali).
-
-## Regole di sempre
-Niente bar, soldi, prezzi, barzellette, link, partiti. Tormentoni solo ogni tanto e solo dal protagonista.
+- Una capra compare davanti alla porta di Bronco a Torsquadrettara (Lazio) e salta sul suo camper. Sul collare NON c'è un indirizzo:
+  solo il disegno di tre isolette (Palmaria, Tino e Tinetto, davanti a Portovenere). Chi non le conosce non può capirlo.
+  Bronco si mette in testa di riportarla al padrone.
+- Geremia la detesta e punzecchia sempre Bronco sul perché del viaggio; piano piano si affeziona, senza ammetterlo.
+- Nome: "la capra" fino alla puntata 11-12, quando una signora la pretende scambiandola per la sua vecchia capra Ester, morta.
+  Non è lei, ma il nome resta: ESTER (scelta di Robi, non si vota).
+- Puntata 29 (Carloforte, dialetto ligure): un vecchio pescatore riconosce le isole liguri. Prima di allora MAI dire quali sono.
+- Finale all'isola Palmaria (piena di capre). Come finisce: da decidere con Robi.
+- Per ora NIENTE VOTI: decide la scaletta. Ogni puntata: sketch nel borgo + curiosità vera detta da Bronco con il luogo preciso +
+  cartello del borgo + "Prossima tappa". Didascalia con il posto nella prima riga e 2-3 hashtag del luogo.
+- Posti veri: curiosità vere e verificate; mai negozi, ristoranti o persone di oggi; opere famose solo piccole sullo sfondo.
+- Sempre vietati: bar, soldi, prezzi, barzellette, link, partiti. Tormentoni solo ogni tanto e solo dal protagonista.
