@@ -48,8 +48,14 @@
 >         INSERTO di 2,6 s con "pillola": true, il cartello "LO SAPEVATE? · LA PILLOLA DI BRONCO · <BORGO> · <PROVINCIA, REGIONE>"
 >         (come cartone/viaggio/sfondi/ep2_lo_sapevate.jpg) e l'effetto ["sapevate", 0.0, 0] (gong forte + glissato d'arpa); poi la scena di
 >         Bronco fuori campo sul disegno del posto, anche lei con "pillola": true. Il montaggio da solo: toglie la canzone e mette l'arpa,
->         colori seppia e scritta LO SAPEVATE? in alto. Bronco NON dice "Lo sapete?" (c'è il cartello): comincia subito col fatto, voce
->         eleven_v4 calma da documentario ([softly, like a calm documentary narrator]). Disegni dei posti: se Robi manda foto, usale come riferimento.
+>         colori seppia e scritta LO SAPEVATE? in alto. Bronco NON dice "Lo sapete?" (c'è il cartello): comincia subito col fatto. VOCE SQUILLANTE
+>         ED ENERGICA come nel resto della puntata (Robi 31/12 11:11: "non lesinare energia, anche se c'è l'arpa"): eleven_v3 come le altre
+>         battute, MAI voce calma/sussurrata da documentario.
+>         FEDELTÀ DEI LUOGHI (Robi 31/12 11:11, regola fissa): "esigo la fedeltà dei luoghi", niente posti inventati dall'IA. Ogni disegno di
+>         un borgo si fa SOLO partendo da una FOTO VERA del punto preciso come riferimento (creative_attach_reference_file + prompt "ricrea
+>         esattamente questo posto, stessi edifici, stessa forma"), poi si controlla il risultato confrontandolo con la foto. Foto: quelle di
+>         Robi o quelle con licenza libera in cartone/viaggio/riferimenti/. Senza foto vera del posto NON si disegna il borgo: si riusa un
+>         disegno già fatto e lo si scrive nel messaggio a Robi.
 >         Esempio completo: sitcom/episodi/ep51.json (voci in cartone/viaggio/voci/ep51/).
 >      25-40 s, 5-8 battute con le voci (eleven_v3, una chiamata per battuta, max ~450 caratteri in tutto compresa la curiosità), 2-3 INSERTI muti.
 >      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere di oggi o partiti.
