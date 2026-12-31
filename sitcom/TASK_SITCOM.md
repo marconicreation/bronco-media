@@ -18,7 +18,10 @@
 >      TikTok (Windsor tiktok_organic o Metricool) e Facebook (Metricool). Somma tutto. Pari o zero voti = "la monetina di Geremia"
 >      (scegli a caso e dillo nella puntata). Scrivi i numeri a Robi nel messaggio serale.
 >   2. Scrivi la puntata nuova (numero = ultimo + 1) che segue la scelta vincente. Apertura: "Avete scelto A!" (o B) detto dal protagonista.
->      Idee già pronte per le prime puntate: /mnt/project-files/format_decidete_voi/prime_3_puntate.md (copia anche in memoria del thread).
+>      LA STORIA (Robi 31/12): il viaggio serve a RIPORTARE A CASA LA CAPRA. Leggi SEMPRE cartone/viaggio/STORIA.md prima di scrivere:
+>      ogni puntata = una tappa con un indizio sul paese della capra, qualunque cosa abbiano votato. La puntata 2 (1/1 sera, per il 2/1)
+>      deve far trovare la medaglietta "SE MI TROVATE RIPORTATEMI A CASA: ...ANO". Non dire mai il nome segreto del paese prima del finale.
+>      Idee di partenza (in parte superate da STORIA.md): /mnt/project-files/format_decidete_voi/prime_3_puntate.md.
 >      25-40 s, 5-8 battute di Bronco e Geremia con le voci (eleven_v3, una chiamata per battuta, max ~350 caratteri in tutto), 2-3 INSERTI
 >      muti (paesaggio, camper, capra) e sempre il cartello finale "scelta" con due opzioni A/B corte e chiare.
 >      Una mini-storia si chiude ogni 3-4 puntate e ne parte un'altra. La capra resta (il nome lo sceglie il pubblico con un voto).
