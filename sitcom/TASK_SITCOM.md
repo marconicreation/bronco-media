@@ -33,12 +33,16 @@
 >         con la voce GIÀ PRONTA (0 crediti): copia cartone/viaggio/voci/stufo_finale_indovina.mp3 come NN.mp3 di quella scena.
 >         Cartello del borgo di oggi: "luogo": {"nome": "<Borgo>", "dove": "<Provincia> · <Regione>", "da": 0.3, "durata": 3.0}.
 >         Testata: "BRONCO IN CAMPER · PUNTATA N" (N = tappa del viaggio).
->      e) ECONOMIA (Robi 31/12, 30.000 crediti al mese): BOCCA SINCRONIZZATA SU UNA SOLA BATTUTA a puntata: disegno nuovo col personaggio
->         a mezzo busto che guarda in camera + heygen-avatar6-turbo (connect_from = nodo immagine + nodo voce, ~600 crediti, una prova sola);
->         poi la clip va a 24 fps, 720x1280, tagliata di (inizio parola - 0,15 s) e allungata a 96 fotogrammi, in cartone/viaggio/clip/ (esempio ep1_zerbino).
->         Le altre battute su inquadrature dove la bocca non si vede: chi ascolta, la capra, la medaglietta, il paesaggio, voce fuori campo.
->         Disegni nuovi con gemini-3.1-flash-lite-image (~400 crediti). Mai le clip du_* (volante dalla parte di Geremia).
+>      e) ECONOMIA (Robi 31/12 9:33, card "Borgo ogni giorno + extra", ~860 crediti/giorno, ~26.000/mese): NIENTE BOCCA SINCRONIZZATA.
+>         Trucco del FUORI CAMPO: chi parla si vede di spalle, da lontano, o si vede chi ascolta / la capra / il posto.
+>         OGNI GIORNO 1 disegno nuovo del BORGO (gemini-3.1-flash-lite-image 9:16, ~400 cr), anche coi personaggi di spalle o piccoli.
+>         A GIORNI ALTERNI 1 disegno in più per una scena nuova (~400). UN MOVIMENTO NUOVO (clip Veo Lite 4 s, ~730) AL MASSIMO 1 A SETTIMANA,
+>         solo se la storia lo chiede. Voci ~160 a puntata. Mai le clip du_* (volante dalla parte di Geremia): usa du_sobbalzo_specchio.
 >         Voci riciclabili in cartone/viaggio/voci/ (es. Geremia "Ma chi te lo fa fare...", tagliata dalla puntata 1).
+>      f) LA CURIOSITÀ È UNA PILLOLA (Robi 31/12): a metà sketch, come una pubblicità che interrompe: INSERTO di 1,6 s con il cartello
+>         "LO SAPEVATE? · LA PILLOLA DI BRONCO · <BORGO> · <PROVINCIA, REGIONE>" (fallo come cartone/viaggio/sfondi/ep2_lo_sapevate.jpg:
+>         sfondo sfocato + riquadro rosso Luckiest Guy) con l'effetto "sapevate", poi Bronco fuori campo sul disegno del posto, poi lo sketch riprende.
+>         Esempio completo: puntata 2, sitcom/episodi/ep51.json se c'è, altrimenti /mnt/project-files/format_decidete_voi/puntate/puntata2_sperlonga.json.
 >      25-40 s, 5-8 battute con le voci (eleven_v3, una chiamata per battuta, max ~450 caratteri in tutto compresa la curiosità), 2-3 INSERTI muti.
 >      VIETATO: bar, soldi, prezzi, scontrini, economia, barzellette, link, "metti like/tagga", nomi di persone vere di oggi o partiti.
 >      Tormentoni solo ogni tanto e solo dal protagonista. "finale": false (niente "Vai col tango" in coda).
