@@ -258,6 +258,7 @@ def mixa(video, lista, out):
 
 if __name__ == '__main__':
     E.VELOCE['attivo'] = True
+    E.VELOCE.update(tempo=1.0, attacco=0.15, coda=0.75)   # Robi 31/12: "troppo veloce" -> voci a velocità normale
     J, OUT = sys.argv[1], sys.argv[2]; VOCI = sys.argv[3] if len(sys.argv) > 3 else None
     ep = json.load(open(J)); ep.setdefault('finale', False); ep.pop('cartello', None); ep.pop('loop', None)
     scene = E.scene_da_json(ep)
