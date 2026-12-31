@@ -16,6 +16,9 @@
 >   Al punto 2 la trovi e vai al punto 6 (scrivi la key "puntata" per 2027-01-01). NON rifarla, NON fare la barzelletta.
 > - **SERA DEL 1/1**: anche la puntata del 2/1 (Sperlonga) è GIÀ PRONTA e approvata (Robi 31/12 11:02): sitcom/episodi/ep51.json + ep51.mp4.
 >   Scrivi solo la key "puntata" per 2027-01-02 (didascalia nel json). NON rifarla. Dalla sera del 2/1 si riparte dalla tappa 3 (Gaeta).
+> - **SCENEGGIATURE GIÀ APPROVATE DA ROBI** (usa QUELLE battute e scene, non riscriverle; leggi il doc con Claude Docs):
+>   puntata 3 Gaeta (sera del 2/1): https://claude.ai/artifact/CY7tH2kuETdPdozDPoC6L9 (approvata 31/12 11:07).
+>   Robi: "ottima la connessione tra curiosità e sketch": quando si può, la pillola riprende la gag dello sketch (non obbligatorio).
 > - **DAL 1/1 SERA IN POI, OGNI GIORNO** (non solo lun/mer/ven: la parte A e B del PIANO 2027 NON valgono più):
 >   1. Apri cartone/viaggio/SCALETTA.md e cartone/viaggio/STORIA.md: prendi la tappa successiva all'ultima puntata uscita
 >      (puntata N del viaggio = numero episodio - 49). Se Robi ha cambiato la scaletta nel doc o in chat, vale la sua versione.
