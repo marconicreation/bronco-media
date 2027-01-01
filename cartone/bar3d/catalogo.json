@@ -1,0 +1,182 @@
+{
+ "b3_parla": {
+  "chi": "BRONCO",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco spiega gesticolando"
+ },
+ "b3_mani_alzate": {
+  "chi": "BRONCO",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco alza le mani: \"ma che dici?\""
+ },
+ "b3_indica": {
+  "chi": "BRONCO",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco indica chi guarda"
+ },
+ "b3_gratta": {
+  "chi": "BRONCO",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco si gratta la testa, perplesso"
+ },
+ "b3_ascolta": {
+  "chi": "BRONCO",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco ascolta e annuisce"
+ },
+ "b3_ride": {
+  "chi": "BRONCO",
+  "tipo": "ride",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco ride di gusto"
+ },
+ "b3_sorpreso": {
+  "chi": "BRONCO",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco sobbalza (zoom di colpo)"
+ },
+ "g3_parla": {
+  "chi": "GEREMIA",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia parla agitando la mano"
+ },
+ "g3_pugno": {
+  "chi": "GEREMIA",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia sbatte il pugno sul bancone (1,6 s)"
+ },
+ "g3_no": {
+  "chi": "GEREMIA",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia scuote la testa"
+ },
+ "g3_ascolta": {
+  "chi": "GEREMIA",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia ascolta, sospettoso"
+ },
+ "g3_ride": {
+  "chi": "GEREMIA",
+  "tipo": "ride",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia sghignazza"
+ },
+ "g3_sorpreso": {
+  "chi": "GEREMIA",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Geremia sobbalza (zoom di colpo)"
+ },
+ "sp_bronco_parla": {
+  "chi": "BRONCO",
+  "tipo": "parla",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "dietro Geremia, Bronco parla"
+ },
+ "sp_bronco_ride": {
+  "chi": "DUO",
+  "tipo": "ascolta",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "Bronco ride, Geremia scuote la testa"
+ },
+ "du_largo_parla": {
+  "chi": "DUO",
+  "tipo": "azione",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "largo: Bronco parla, Geremia al bancone"
+ },
+ "du_largo_g": {
+  "chi": "DUO",
+  "tipo": "azione",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "largo: Geremia protesta, Bronco ascolta"
+ },
+ "du_ridono": {
+  "chi": "DUO",
+  "tipo": "ride",
+  "da": 0,
+  "a": 47,
+  "dove": "bar3d",
+  "w": 720,
+  "h": 1280,
+  "nota": "finale: ridono tutti e due"
+ }
+}

@@ -5,8 +5,46 @@
   "finale": false,
   "loop": true,
   "scene": [
-    {"chi": "GEREMIA", "testo": "Bronco! Un caffè al prezzo di una volta!", "clip": ["g3_pugno"], "effetti": [["colpo", 1.55, -8]], "battute": 2},
-    {"chi": "BRONCO", "testo": "Subito! Però te lo servo in bianco e nero.", "clip": ["b3_mani_alzate", "g3_no"], "battute": 2},
-    {"chi": "BRONCO", "testo": "Come le foto di una volta!", "clip": ["b3_ride", "du_ridono"], "effetti": [["risata_media", 0.9, -8]], "battute": 2}
+    {
+      "chi": "GEREMIA",
+      "testo": "Bronco! Un caffè al prezzo di una volta!",
+      "clip": [
+        "g3_pugno",
+        "b3_sorpreso"
+      ],
+      "effetti": [
+        [
+          "colpo",
+          1.55,
+          -8
+        ]
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "BRONCO",
+      "testo": "Subito! Però te lo servo in bianco e nero.",
+      "clip": [
+        "b3_mani_alzate",
+        "g3_no"
+      ],
+      "battute": 2
+    },
+    {
+      "chi": "BRONCO",
+      "testo": "Come le foto di una volta!",
+      "clip": [
+        "b3_ride",
+        "du_ridono"
+      ],
+      "effetti": [
+        [
+          "risata_media",
+          0.9,
+          -8
+        ]
+      ],
+      "battute": 2
+    }
   ]
 }
