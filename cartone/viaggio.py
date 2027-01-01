@@ -28,7 +28,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'ritagli')); sys.path.insert(0, os.path.join(REPO, 'sitcom', 'musica'))
 import episodio_pupazzi as E
 import episodio_cartone as EC
-LIB = os.path.join(HERE, 'viaggio'); CLIPDIR = os.path.join(LIB, 'clip'); SUONI = os.path.join(LIB, 'suoni')
+LIB = os.path.join(HERE, os.environ.get('LIBRERIA', 'viaggio'));   # LIBRERIA=bar3d -> battute 3D del bar (cartone/bar3d)
+CLIPDIR = os.path.join(LIB, 'clip'); SUONI = os.path.join(HERE, 'viaggio', 'suoni')
 CAT = json.load(open(os.path.join(LIB, 'catalogo.json')))
 FPS = 24; MAXP = 1.5
 MOSSE = ['avanti', 'destra', 'indietro', 'sinistra', 'su', 'avanti', 'giu']
@@ -49,7 +50,7 @@ def fotogrammi(nome):
         if len(_fr) >= 4: _fr.pop(next(iter(_fr)))
         raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', os.path.join(CLIPDIR, nome + '.mp4'), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                              capture_output=True, check=True).stdout
-        out = list(np.frombuffer(raw, np.uint8).reshape(-1, 1280, 720, 3))
+        c = info(nome); out = list(np.frombuffer(raw, np.uint8).reshape(-1, c.get('h', 1280), c.get('w', 720), 3))
         _fr[nome] = out
     return _fr[nome]
 
