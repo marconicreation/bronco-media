@@ -19,9 +19,10 @@ if os.environ.get('BLEND'): bpy.ops.wm.open_mainfile(filepath=os.environ['BLEND'
 os.makedirs(OUT, exist_ok=True)
 
 sc = bpy.context.scene
-FPS, N = 24, 96
+FPS, N = 24, int(os.environ.get('FOTOGRAMMI', 48))   # 2 s bastano: il montaggio usa pezzi di max 1,5 s (e va avanti e indietro)
 sc.render.fps = FPS; sc.frame_start = 1; sc.frame_end = N
-sc.render.resolution_x, sc.render.resolution_y = 1080, 1920; sc.render.resolution_percentage = 100
+W3, H3 = (720, 1280) if os.environ.get('RISOLUZIONE', '720') == '720' else (1080, 1920)
+sc.render.resolution_x, sc.render.resolution_y = W3, H3; sc.render.resolution_percentage = 100
 sc.timeline_markers.clear()
 
 # Bartolomeo e' uscito di scena (Robi 28/12): niente lui nelle inquadrature
@@ -166,13 +167,13 @@ def anima(nome):
                 if g == 'ride': ap = 0.8 + 0.2 * math.sin(t * 2 * math.pi * 4.5)
                 BOCCA.scale = (BOCCA_S[0] * (1 + 0.3 * ap), BOCCA_S[1], BOCCA_S[2] * (1 + 6 * ap)); BOCCA.keyframe_insert('scale', frame=f)
         # cinepresa: piano piano in avanti, oppure di colpo se qualcuno sobbalza
-        u = liscio(t, 0.0, 0.25) if urto else liscio(t, 0, 4)
+        u = liscio(t, 0.0, 0.25) if urto else liscio(t, 0, N / FPS)
         o.data.lens = l0 + (l1 - l0) * u; o.data.keyframe_insert('lens', frame=f)
 
 def catalogo():
     cat = {}
     for n, (cam, gb, gg, lz, chi, tipo, nota) in SCENE.items():
-        cat[n] = {'chi': chi, 'tipo': tipo, 'da': 0, 'a': N - 1, 'dove': 'bar3d', 'w': 1080, 'h': 1920, 'nota': nota}
+        cat[n] = {'chi': chi, 'tipo': tipo, 'da': 0, 'a': N - 1, 'dove': 'bar3d', 'w': W3, 'h': H3, 'nota': nota}
     json.dump(cat, open(os.path.join(OUT, 'catalogo.json'), 'w'), ensure_ascii=False, indent=1)
 
 if MODO == 'anteprima':
@@ -180,6 +181,9 @@ if MODO == 'anteprima':
 else:
     try: sc.render.engine = 'BLENDER_EEVEE_NEXT'
     except TypeError: sc.render.engine = 'BLENDER_EEVEE'
+    ee = sc.eevee; ee.taa_render_samples = int(os.environ.get('CAMPIONI', 16))   # meno campioni = molto piu' veloce sul Mac M1
+    for k in ('use_raytracing', 'use_shadow_jitter_viewport'):
+        if hasattr(ee, k) and os.environ.get('RAGGI') != '1': setattr(ee, k, False)
     sc.render.image_settings.file_format = 'FFMPEG'
     sc.render.ffmpeg.format = 'MPEG4'; sc.render.ffmpeg.codec = 'H264'; sc.render.ffmpeg.constant_rate_factor = 'HIGH'
     sc.render.ffmpeg.audio_codec = 'NONE'
