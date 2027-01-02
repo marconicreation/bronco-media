@@ -1,0 +1,23 @@
+{
+ "numero": 52,
+ "titolo": "La mano di Gaeta",
+ "data": "2027-01-03",
+ "format": "BRONCO IN CAMPER",
+ "protagonista": "GEREMIA",
+ "testata": "BRONCO IN CAMPER · PUNTATA 3",
+ "finale": false,
+ "voci": true,
+ "scene": [
+  {"chi": "INSERTO", "testo": "...", "clip": ["du_sobbalzo_specchio@30"], "durata": 1.6, "effetti": [["motore", 0.0, -7]]},
+  {"chi": "GEREMIA", "testo": "Tira fuori 'sta zampa, capra testarda!", "clip": ["img:cartone/viaggio/sfondi/ep3_gaeta_mano.jpg"], "effetti": [["belato", 1.2, -8]], "battute": 2},
+  {"chi": "BRONCO", "testo": "Lasciala stare, Geremì. Sta a controllà se la leggenda è vera.", "clip": ["b_ride"], "battute": 2},
+  {"chi": "GEREMIA", "testo": "Quale leggenda?!", "clip": ["g_urla"], "battute": 2},
+  {"chi": "GEREMIA", "testo": "Bronco... adesso è la mia mano che non esce!", "clip": ["img:cartone/viaggio/sfondi/ep3_gaeta_mano.jpg"], "effetti": [["boing", 0.0, -8], ["belato", 0.3, -7]], "battute": 2},
+  {"chi": "BRONCO", "testo": "Allora è vera.", "clip": ["capra_bela@40"], "battute": 2},
+  {"chi": "INSERTO", "testo": "...", "clip": ["img:cartone/viaggio/sfondi/ep3_lo_sapevate.jpg"], "durata": 2.6, "effetti": [["sapevate", 0.0, 0]], "pillola": true},
+  {"chi": "BRONCO", "testo": "Qui a Gaeta la montagna è spaccata in tre. Nella roccia c'è un'impronta di mano: si racconta che un marinaio turco non credeva al miracolo, appoggiò la mano... e la roccia diventò morbida come la cera!", "clip": ["img:cartone/viaggio/sfondi/ep3_gaeta_mano.jpg"], "battute": 2, "pillola": true},
+  {"chi": "STUFO", "testo": "E per voi? Dove andranno i nostri eroi? Indovina! Domani alle 13 lo sapremo!", "clip": ["bivio"], "battute": 3}
+ ],
+ "luogo": {"nome": "Gaeta", "dove": "Latina · Lazio", "da": 1.7, "durata": 2.8},
+ "didascalia": "📍 Gaeta, Latina · Lazio\nLa capra infila la zampa nella roccia della Montagna Spaccata... e Geremia ci rimette la mano 🐐✋\n\nBRONCO IN CAMPER · Puntata 3 · La mano di Gaeta\nGeremia tira, la zampa esce... e adesso chi resta incastrato? Alla fine la pillola di Bronco: la leggenda della mano del turco.\n\nVoi ci credete alla leggenda della mano del turco? 👇\n\nE domani dove andranno i nostri eroi? Indovinate! Alle 13 lo sapremo 🚐\n\nSegui @marconicreation per non perdere il viaggio\n\nDisegno ispirato a foto di Fiore S. Barbato (CC BY-SA)\n\n#gaeta #rivieradulisse #lazio #borghiditalia #broncoincamper"
+}
