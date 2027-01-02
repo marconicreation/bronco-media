@@ -61,3 +61,39 @@ Ogni curiosità va controllata in rete la sera prima (2 fonti). Le leggende si d
 
 Filo di Geremia: verso la 60 Ester si perde davvero e Geremia non nasconde più quanto ci tiene; verso la 100 Bronco risponde
 "Siamo partiti perché tu dal bar non uscivi più".
+
+## Hashtag del luogo (Robi 2/1/2027: "sono importanti")
+Nella didascalia della puntata e della pillola: SEMPRE questi 3 per primi, poi #borghiditalia #broncoincamper (5 in tutto, mai di più:
+Instagram conta al massimo 5 hashtag). Per le tappe dopo la 30 la routine li sceglie con la stessa regola
+(#<borgo> #<zona famosa o provincia> #<regione>, senza accenti) e li aggiunge qui.
+| N. | Borgo | Hashtag del luogo |
+|---|---|---|
+| 1 | Torsquadrettara (paese inventato) | #lazio #italia #viaggioinitalia |
+| 2 | Sperlonga | #sperlonga #rivieradulisse #lazio |
+| 3 | Gaeta | #gaeta #rivieradulisse #lazio |
+| 4 | Sant'Agata de' Goti | #santagatadegoti #sannio #campania |
+| 5 | Atrani | #atrani #costieraamalfitana #campania |
+| 6 | Furore | #furore #costieraamalfitana #campania |
+| 7 | Ravello | #ravello #costieraamalfitana #campania |
+| 8 | Roscigno Vecchia | #roscignovecchia #cilento #campania |
+| 9 | Craco | #craco #matera #basilicata |
+| 10 | Castelmezzano | #castelmezzano #dolomitilucane #basilicata |
+| 11-12 | Pietrapertosa | #pietrapertosa #dolomitilucane #basilicata |
+| 13 | Alberobello | #alberobello #valleditria #puglia |
+| 14 | Locorotondo | #locorotondo #valleditria #puglia |
+| 15 | Ostuni | #ostuni #cittabianca #puglia |
+| 16 | Otranto | #otranto #salento #puglia |
+| 17 | Santa Maria di Leuca | #santamariadileuca #salento #puglia |
+| 18 | Tropea | #tropea #costadeglidei #calabria |
+| 19 | Scilla | #scilla #costaviola #calabria |
+| 20 | Gerace | #gerace #locride #calabria |
+| 21 | Castelmola | #castelmola #taormina #sicilia |
+| 22 | Montalbano Elicona | #montalbanoelicona #nebrodi #sicilia |
+| 23 | Cefalù | #cefalu #palermo #sicilia |
+| 24 | Erice | #erice #trapani #sicilia |
+| 25 | Scopello | #scopello #trapani #sicilia |
+| 26 | Marzamemi | #marzamemi #valdinoto #sicilia |
+| 27 | Noto | #noto #valdinoto #sicilia |
+| 28 | In nave verso la Sardegna | #traghetto #mediterraneo #sardegna |
+| 29 | Carloforte | #carloforte #isoladisanpietro #sardegna |
+| 30 | Bosa | #bosa #planargia #sardegna |

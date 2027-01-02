@@ -91,12 +91,18 @@
 >      Geremia da solo NON si stacca bene dallo sfondo: le sue clip restano com'erano (si vede il paesaggio vecchio, va bene così).
 >   5. Didascalia: riga 1 = IL POSTO ("📍 Portovenere (SP), Liguria"), poi una riga d'aggancio, 2 righe di trama, la curiosità in una riga,
 >      una domanda vera ("Ci siete mai stati?"), "E domani dove andranno? Indovinate!" (MAI il nome della tappa di domani), "Segui @marconicreation", se lo sfondo viene da una foto
->      "Foto di partenza: <autore>, Wikimedia Commons" (senza link), hashtag: 2-3 DEL LUOGO (#<borgo> #<zona> #<regione>) +
->      #borghiditalia #cartonianimati #camper #capra #marconicreation. Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
+>      "Foto di partenza: <autore>, Wikimedia Commons" (senza link), poi gli HASHTAG.
+>      HASHTAG DEL LUOGO (Robi 2/1/2027: "sono importanti", regola fissa): SEMPRE 5 hashtag in tutto, in quest'ordine:
+>      i 3 DEL LUOGO per primi (#<borgo> #<zona famosa o provincia> #<regione>, già pronti in cartone/viaggio/SCALETTA.md,
+>      sezione "Hashtag del luogo") + #borghiditalia #broncoincamper. Mai più di 5: Instagram dal dic. 2025 ne conta al massimo 5
+>      e quelli dopo il quinto si perdono. Niente accenti né apostrofi negli hashtag (#cefalu, #santagatadegoti).
+>      Gli stessi 5 vanno anche nella PILLOLA SERALE del viaggio (punto 7) e nel campo "didascalia" di epNN.json.
+>      Poi punti 5-7 della routine (push, key "puntata", messaggio a Robi).
 >   6. Se viaggio.py va in errore: rilancia senza le clip che danno problemi; se non va proprio, monta con cartone/episodio_cartone.py --veloce
 >      e le stesse battute, pubblica lo stesso e avvisa Robi.
 >   7. PILLOLA SERALE (parte C del PIANO 2027): resta, ma la domanda NON parla più di soldi/regali: una domanda sul viaggio o una scelta
 >      ("Qual è il borgo più bello che avete visto?", "Conoscete <borgo>?"), presa da una tappa già uscita.
+>      Hashtag della pillola: i 3 DEL LUOGO di quella tappa + #borghiditalia #broncoincamper (5 in tutto, come al punto 5).
 
 > ATTENZIONE (Robi 1/12/2026): il testo del compito serale delle 21:13 dice ancora "Sciabadù da solo su inquadratura fissa". È SUPERATO: vale la regola TORMENTONI qui sotto (Sciabadù, Oro e Vai col tango solo ogni tanto e solo dal protagonista).
 

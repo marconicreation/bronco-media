@@ -11,6 +11,6 @@ Scaletta tappa per tappa: cartone/viaggio/SCALETTA.md. Seguila sempre.
 - Puntata 29 (Carloforte, dialetto ligure): un vecchio pescatore riconosce le isole liguri. Prima di allora MAI dire quali sono.
 - Finale all'isola Palmaria (piena di capre). Come finisce: da decidere con Robi.
 - Per ora NIENTE VOTI: decide la scaletta. Ogni puntata: sketch nel borgo + curiosità vera detta da Bronco con il luogo preciso +
-  cartello del borgo + "Prossima tappa". Didascalia con il posto nella prima riga e 2-3 hashtag del luogo.
+  cartello del borgo + "Prossima tappa". Didascalia con il posto nella prima riga e i 3 hashtag del luogo per primi (5 hashtag in tutto, vedi SCALETTA.md).
 - Posti veri: curiosità vere e verificate; mai negozi, ristoranti o persone di oggi; opere famose solo piccole sullo sfondo.
 - Sempre vietati: bar, soldi, prezzi, barzellette, link, partiti. Tormentoni solo ogni tanto e solo dal protagonista.
